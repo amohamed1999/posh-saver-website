@@ -1,4 +1,4 @@
-import SavingsSpotlight_Image from "@/public/assets/images/SavingsSpotlight_img.jpg"
+import SavingsSpotlight_Image from "@/public/assets/images/SavingsSpotlight_img.jpg";
 
 const SavingsSpotlightData = {
   coverImage: SavingsSpotlight_Image,

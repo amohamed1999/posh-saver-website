@@ -36,58 +36,60 @@
   --font-roboto-40-semibold: normal normal 600 40px/40px Roboto, sans-serif;
   --font-roboto-35-semibold: normal normal 600 35px/35px Roboto, sans-serif;
   --font-bigshoulders-35-semibold:
-    normal normal 600 35px/35px "Big Shoulders Text", sans-serif;
+    normal normal 600 35px/35px "BigShouldersText", sans-serif;
   --font-bigshoulders-31-semibold:
-    normal normal 600 31px/31px "Big Shoulders Text", sans-serif;
+    normal normal 600 31px/31px "BigShouldersText", sans-serif;
   --font-helvetica-30-semibold:
     normal normal 600 30px/54px Helvetica, sans-serif;
   --font-opensans-30-regular:
-    normal normal 400 30px/30px "Open Sans", sans-serif;
+    normal normal 400 30px/30px "OpenSans", sans-serif;
   --font-happyicons-30-regular: normal normal 400 30px/30px "Happy Icons";
   --font-hugeicons-30-regular: normal normal 400 30px/30px "Huge Icons";
   --font-bigshoulders-29-semibold:
-    normal normal 600 29px/29px "Big Shoulders Text", sans-serif;
+    normal normal 600 29px/29px "BigShouldersText", sans-serif;
   --font-montserrat-28-semibold:
     normal normal 600 28px/28px Montserrat, sans-serif;
   --font-bigshoulders-26-semibold:
-    normal normal 600 26px/26px "Big Shoulders Text", sans-serif;
+    normal normal 600 26px/26px "BigShouldersText", sans-serif;
   --font-robotoslab-25-semibold:
-    normal normal 600 25px/62.5px "Roboto Slab", sans-serif;
+    normal normal 600 25px/62.5px "RobotoSlab", sans-serif;
   --font-roboto-25-semibold: normal normal 600 25px/25px Roboto, sans-serif;
   --font-opensans-22-regular:
-    normal normal 400 22px/22px "Open Sans", sans-serif;
+    normal normal 400 22px/22px "OpenSans", sans-serif;
   --font-roboto-20-semibold: normal normal 600 20px/20px Roboto, sans-serif;
   --font-roboto-20-regular: normal normal 400 20px/36px Roboto, sans-serif;
   --font-roboto-20-semibold-alt: normal normal 600 20px/20px Roboto, sans-serif;
   --font-opensans-15-regular:
-    normal normal 400 15px/27px "Open Sans", sans-serif;
+    normal normal 400 15px/27px "OpenSans", sans-serif;
   --font-roboto-15-semibold: normal normal 600 15px/20px Roboto, sans-serif;
   --font-roboto-15-semibold-alt: normal normal 600 15px/21px Roboto, sans-serif;
   --font-opensans-14-regular:
-    normal normal 400 14px/25.2px "Open Sans", sans-serif;
+    normal normal 400 14px/25.2px "OpenSans", sans-serif;
   --font-fontawesome-14-black: normal normal 900 14px/14px "Font Awesome 5 Free";
   --font-opensans-14-regular-alt:
-    normal normal 400 14px/14px "Open Sans", sans-serif;
+    normal normal 400 14px/14px "OpenSans", sans-serif;
   --font-roboto-14-semibold: normal normal 600 14px/19.6px Roboto, sans-serif;
-  --font-poppins-14-regular: normal normal 400 14px/25.2px Poppins, sans-serif;
+  --font-poppins-14-regular:
+    normal normal 400 14px/25.2px PoppinsRegular, sans-serif;
   --font-opensans-14-regular-wide:
-    normal normal 400 14px/33px "Open Sans", sans-serif;
+    normal normal 400 14px/33px "OpenSans", sans-serif;
   --font-opensans-14-regular-tight:
-    normal normal 400 14px/24px "Open Sans", sans-serif;
+    normal normal 400 14px/24px "OpenSans", sans-serif;
   --font-opensans-14-regular-condensed:
-    normal normal 400 14px/0px "Open Sans", sans-serif;
-  --font-poppins-14-medium: normal normal 500 14px/25.2px Poppins, sans-serif;
+    normal normal 400 14px/0px "OpenSans", sans-serif;
+  --font-poppins-14-medium:
+    normal normal 500 14px/25.2px PoppinsMedium, sans-serif;
   --font-opensans-13-regular:
-    normal normal 400 13px/23.4px "Open Sans", sans-serif;
+    normal normal 400 13px/23.4px "OpenSans", sans-serif;
   --font-fontawesome-12-black: normal normal 900 12px/12px "Font Awesome 5 Free";
   --font-opensans-12-regular-wide:
-    normal normal 400 12px/60px "Open Sans", sans-serif;
+    normal normal 400 12px/60px "OpenSans", sans-serif;
   --font-opensans-12-regular-medium:
-    normal normal 400 12px/40px "Open Sans", sans-serif;
+    normal normal 400 12px/40px "OpenSans", sans-serif;
   --font-opensans-12-regular-tight:
-    normal normal 400 12px/14.4px "Open Sans", sans-serif;
+    normal normal 400 12px/14.4px "OpenSans", sans-serif;
   --font-opensans-12-regular:
-    normal normal 400 12px/12px "Open Sans", sans-serif;
+    normal normal 400 12px/12px "OpenSans", sans-serif;
   --font-sans-10-regular: normal normal 400 10px / normal sans-serif;
 
   /* border radii */

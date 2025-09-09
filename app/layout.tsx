@@ -1,15 +1,47 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import localFont from "next/font/local";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const OpenSans = localFont({
+  src: "../public/fonts/Open_Sans/OpenSans-VariableFont_wdth,wght.ttf",
+  variable: "--font-OpenSans",
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const BigShouldersText = localFont({
+  src: "../public/fonts/Big_Shoulders/static/BigShoulders-Regular.ttf",
+  variable: "--font-BigShouldersText",
+  display: "swap",
+});
+
+const Roboto = localFont({
+  src: "../public/fonts/Roboto/Roboto-VariableFont_wdth,wght.ttf",
+  variable: "--font-Roboto",
+  display: "swap",
+});
+
+const RobotoSlab = localFont({
+  src: "../public/fonts/Roboto_Slab/RobotoSlab-VariableFont_wght.ttf",
+  variable: "--font-RobotoSlab",
+  display: "swap",
+});
+
+const PoppinsRegular = localFont({
+  src: "../public/fonts/Poppins/Poppins-Regular.ttf",
+  variable: "--font-PoppinsRegular",
+  display: "swap",
+});
+
+const PoppinsMedium = localFont({
+  src: "../public/fonts/Poppins/Poppins-Medium.ttf",
+  variable: "--font-PoppinsMedium",
+  display: "swap",
+});
+
+const Montserrat = localFont({
+  src: "../public/fonts/Montserrat/Montserrat-VariableFont_wght.ttf",
+  variable: "--font-Montserrat",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -24,7 +56,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body
+        className={`${OpenSans.variable} ${BigShouldersText.variable} ${Roboto.variable} ${RobotoSlab.variable} ${PoppinsRegular.variable} ${PoppinsMedium.variable} ${Montserrat.variable}`}
+      >
         {children}
       </body>
     </html>

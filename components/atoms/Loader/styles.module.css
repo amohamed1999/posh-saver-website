@@ -10,11 +10,12 @@
 }
 
 .container {
-  animation: rotate 2s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
   width: 100%;
   height: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+
+  animation: rotate 2s linear infinite;
 }
