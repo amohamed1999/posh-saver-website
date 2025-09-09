@@ -1,0 +1,114 @@
+.text {
+  word-break: break-word;
+  margin: 0;
+}
+
+/* font classes */
+.roboto40Semibold {
+  font: var(--font-roboto-40-semibold);
+}
+.roboto35Semibold {
+  font: var(--font-roboto-35-semibold);
+}
+.bigshoulders35Semibold {
+  font: var(--font-bigshoulders-35-semibold);
+}
+.bigshoulders31Semibold {
+  font: var(--font-bigshoulders-31-semibold);
+}
+.helvetica30Semibold {
+  font: var(--font-helvetica-30-semibold);
+}
+.opensans30Regular {
+  font: var(--font-opensans-30-regular);
+}
+.happyicons30Regular {
+  font: var(--font-happyicons-30-regular);
+}
+.hugeicons30Regular {
+  font: var(--font-hugeicons-30-regular);
+}
+.bigshoulders29Semibold {
+  font: var(--font-bigshoulders-29-semibold);
+}
+.montserrat28Semibold {
+  font: var(--font-montserrat-28-semibold);
+}
+.bigshoulders26Semibold {
+  font: var(--font-bigshoulders-26-semibold);
+}
+.robotoslab25Semibold {
+  font: var(--font-robotoslab-25-semibold);
+}
+.roboto25Semibold {
+  font: var(--font-roboto-25-semibold);
+}
+.opensans22Regular {
+  font: var(--font-opensans-22-regular);
+}
+.roboto20Semibold {
+  font: var(--font-roboto-20-semibold);
+}
+.roboto20Regular {
+  font: var(--font-roboto-20-regular);
+}
+.roboto20SemiboldAlt {
+  font: var(--font-roboto-20-semibold-alt);
+}
+.opensans15Regular {
+  font: var(--font-opensans-15-regular);
+}
+.roboto15Semibold {
+  font: var(--font-roboto-15-semibold);
+}
+.roboto15SemiboldAlt {
+  font: var(--font-roboto-15-semibold-alt);
+}
+.opensans14Regular {
+  font: var(--font-opensans-14-regular);
+}
+.fontawesome14Black {
+  font: var(--font-fontawesome-14-black);
+}
+.opensans14RegularAlt {
+  font: var(--font-opensans-14-regular-alt);
+}
+.roboto14Semibold {
+  font: var(--font-roboto-14-semibold);
+}
+.poppins14Regular {
+  font: var(--font-poppins-14-regular);
+}
+.opensans14RegularWide {
+  font: var(--font-opensans-14-regular-wide);
+}
+.opensans14RegularTight {
+  font: var(--font-opensans-14-regular-tight);
+}
+.opensans14RegularCondensed {
+  font: var(--font-opensans-14-regular-condensed);
+}
+.poppins14Medium {
+  font: var(--font-poppins-14-medium);
+}
+.opensans13Regular {
+  font: var(--font-opensans-13-regular);
+}
+.fontawesome12Black {
+  font: var(--font-fontawesome-12-black);
+}
+.opensans12RegularWide {
+  font: var(--font-opensans-12-regular-wide);
+}
+.opensans12RegularMedium {
+  font: var(--font-opensans-12-regular-medium);
+}
+.opensans12RegularTight {
+  font: var(--font-opensans-12-regular-tight);
+}
+.opensans12Regular {
+  font: var(--font-opensans-12-regular);
+}
+.sans10Regular {
+  font: var(--font-sans-10-regular);
+}

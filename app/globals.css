@@ -1,33 +1,152 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* colors */
+  --color-malibu: #6ec1e4;
+  --color-blue-light: #13aff0;
+  --color-botanical-night: #1b3e36;
+  --color-black-pearl: #122924e8;
+  --color-black-pearl-2: #122924f2;
+  --color-black-pearl-3: #122924ba;
+  --color-black-pearl-4: #122924ab;
+  --color-black-pearl-5: #122924;
+  --color-black-pearl-6: #102925;
+  --color-foggy-day: #e4e4dc;
+  --color-grasshopper: #7e8a49;
+  --color-cotton-field: #f2f0e9;
+  --color-gold-rush: #c0ad7324;
+  --color-gold-rush-2: #c0ad73;
+  --color-ginger-beer: #bf8139;
+  --color-mushroom-risotto: #d8cec7;
+  --color-white: #ffffff;
+  --color-emptiness: #fcfcfc;
+  --color-doctor: #f9f9f9;
+  --color-beluga: #f1f1f1;
+  --color-night-rendezvous: #69727d;
+  --color-blackwater: #54595f;
+  --color-trout: #555555;
+  --color-armadillo: #4a4a4a;
+  --color-carbon: #333333;
+  --color-lead: #222222;
+  --color-eigengrau: #1b1b1b;
+  --color-black: #00000066;
+  --color-black-2: #000000e6;
+  --color-black-3: #00000000;
+  --color-black-4: #000000;
+
+  /* typography */
+  --font-roboto-40-semibold: normal normal 600 40px/40px Roboto, sans-serif;
+  --font-roboto-35-semibold: normal normal 600 35px/35px Roboto, sans-serif;
+  --font-bigshoulders-35-semibold:
+    normal normal 600 35px/35px "Big Shoulders Text", sans-serif;
+  --font-bigshoulders-31-semibold:
+    normal normal 600 31px/31px "Big Shoulders Text", sans-serif;
+  --font-helvetica-30-semibold:
+    normal normal 600 30px/54px Helvetica, sans-serif;
+  --font-opensans-30-regular:
+    normal normal 400 30px/30px "Open Sans", sans-serif;
+  --font-happyicons-30-regular: normal normal 400 30px/30px "Happy Icons";
+  --font-hugeicons-30-regular: normal normal 400 30px/30px "Huge Icons";
+  --font-bigshoulders-29-semibold:
+    normal normal 600 29px/29px "Big Shoulders Text", sans-serif;
+  --font-montserrat-28-semibold:
+    normal normal 600 28px/28px Montserrat, sans-serif;
+  --font-bigshoulders-26-semibold:
+    normal normal 600 26px/26px "Big Shoulders Text", sans-serif;
+  --font-robotoslab-25-semibold:
+    normal normal 600 25px/62.5px "Roboto Slab", sans-serif;
+  --font-roboto-25-semibold: normal normal 600 25px/25px Roboto, sans-serif;
+  --font-opensans-22-regular:
+    normal normal 400 22px/22px "Open Sans", sans-serif;
+  --font-roboto-20-semibold: normal normal 600 20px/20px Roboto, sans-serif;
+  --font-roboto-20-regular: normal normal 400 20px/36px Roboto, sans-serif;
+  --font-roboto-20-semibold-alt: normal normal 600 20px/20px Roboto, sans-serif;
+  --font-opensans-15-regular:
+    normal normal 400 15px/27px "Open Sans", sans-serif;
+  --font-roboto-15-semibold: normal normal 600 15px/20px Roboto, sans-serif;
+  --font-roboto-15-semibold-alt: normal normal 600 15px/21px Roboto, sans-serif;
+  --font-opensans-14-regular:
+    normal normal 400 14px/25.2px "Open Sans", sans-serif;
+  --font-fontawesome-14-black: normal normal 900 14px/14px "Font Awesome 5 Free";
+  --font-opensans-14-regular-alt:
+    normal normal 400 14px/14px "Open Sans", sans-serif;
+  --font-roboto-14-semibold: normal normal 600 14px/19.6px Roboto, sans-serif;
+  --font-poppins-14-regular: normal normal 400 14px/25.2px Poppins, sans-serif;
+  --font-opensans-14-regular-wide:
+    normal normal 400 14px/33px "Open Sans", sans-serif;
+  --font-opensans-14-regular-tight:
+    normal normal 400 14px/24px "Open Sans", sans-serif;
+  --font-opensans-14-regular-condensed:
+    normal normal 400 14px/0px "Open Sans", sans-serif;
+  --font-poppins-14-medium: normal normal 500 14px/25.2px Poppins, sans-serif;
+  --font-opensans-13-regular:
+    normal normal 400 13px/23.4px "Open Sans", sans-serif;
+  --font-fontawesome-12-black: normal normal 900 12px/12px "Font Awesome 5 Free";
+  --font-opensans-12-regular-wide:
+    normal normal 400 12px/60px "Open Sans", sans-serif;
+  --font-opensans-12-regular-medium:
+    normal normal 400 12px/40px "Open Sans", sans-serif;
+  --font-opensans-12-regular-tight:
+    normal normal 400 12px/14.4px "Open Sans", sans-serif;
+  --font-opensans-12-regular:
+    normal normal 400 12px/12px "Open Sans", sans-serif;
+  --font-sans-10-regular: normal normal 400 10px / normal sans-serif;
+
+  /* border radii */
+  --border-radius-1: 3px;
+  --border-radius-2: 2px;
+  --border-radius-3: 10%;
+  --border-radius-4: 4px;
+  --border-radius-5: 8px;
+  --border-radius-6: 10px;
+
+  /* shadows */
+  --shadow-1: rgba(0, 0, 0, 0.1) 0px 2px 6px;
+
+  /* motion */
+  --transition-1: all 0.3s ease 0s;
+  --transition-2: all 0.3s ease-in-out 0s;
+  --transition-3: padding 0.4s ease-in-out 0s;
+  --transition-4: all 0.4s ease-in-out 0s;
+  --transition-5: opacity 0.15s linear 0s;
+  --transition-6: opacity 1s ease 0s;
+  --transition-7: width 0.3s ease 0s;
+  --transition-8: all 0.3s cubic-bezier(0.5, 0.12, 0.46, 0.88) 0s;
+  --transition-9: background 0.3s ease 0s;
+  --transition-10: border-radius 0.3s ease 0s;
+  --transition-11: opacity 0.3s ease 0s;
+  --transition-12: border 0.3s ease 0s;
+  --transition-13: box-shadow 0.3s ease 0s;
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
+} */
+
+html {
+  scroll-behavior: smooth;
 }
 
 html,
 body {
-  max-width: 100vw;
   overflow-x: hidden;
+  max-width: 100vw;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  color: var(--color-gold-rush);
+
+  background: var(--color-black-pearl);
 }
 
 * {
   box-sizing: border-box;
-  padding: 0;
   margin: 0;
+  padding: 0;
 }
 
 a {
@@ -39,4 +158,194 @@ a {
   html {
     color-scheme: dark;
   }
+}
+
+/* color classes */
+.malibu {
+  color: var(--color-malibu);
+}
+.blueLight {
+  color: var(--color-blue-light);
+}
+.botanicalNight {
+  color: var(--color-botanical-night);
+}
+.blackPearl {
+  color: var(--color-black-pearl);
+}
+.blackPearl2 {
+  color: var(--color-black-pearl-2);
+}
+.blackPearl3 {
+  color: var(--color-black-pearl-3);
+}
+.blackPearl4 {
+  color: var(--color-black-pearl-4);
+}
+.blackPearl5 {
+  color: var(--color-black-pearl-5);
+}
+.blackPearl6 {
+  color: var(--color-black-pearl-6);
+}
+.foggyDay {
+  color: var(--color-foggy-day);
+}
+.grasshopper {
+  color: var(--color-grasshopper);
+}
+.cottonField {
+  color: var(--color-cotton-field);
+}
+.goldRush {
+  color: var(--color-gold-rush);
+}
+.goldRush2 {
+  color: var(--color-gold-rush-2);
+}
+.gingerBeer {
+  color: var(--color-ginger-beer);
+}
+.mushroomRisotto {
+  color: var(--color-mushroom-risotto);
+}
+.white {
+  color: var(--color-white);
+}
+.emptiness {
+  color: var(--color-emptiness);
+}
+.doctor {
+  color: var(--color-doctor);
+}
+.beluga {
+  color: var(--color-beluga);
+}
+.nightRendezvous {
+  color: var(--color-night-rendezvous);
+}
+.blackwater {
+  color: var(--color-blackwater);
+}
+.trout {
+  color: var(--color-trout);
+}
+.armadillo {
+  color: var(--color-armadillo);
+}
+.carbon {
+  color: var(--color-carbon);
+}
+.lead {
+  color: var(--color-lead);
+}
+.eigengrau {
+  color: var(--color-eigengrau);
+}
+.black {
+  color: var(--color-black);
+}
+.black2 {
+  color: var(--color-black-2);
+}
+.black3 {
+  color: var(--color-black-3);
+}
+.black4 {
+  color: var(--color-black-4);
+}
+
+/* background color classes */
+.bgMalibu {
+  background-color: var(--color-malibu);
+}
+.bgBlueLight {
+  background-color: var(--color-blue-light);
+}
+.bgBotanicalNight {
+  background-color: var(--color-botanical-night);
+}
+.bgBlackPearl {
+  background-color: var(--color-black-pearl);
+}
+.bgBlackPearl2 {
+  background-color: var(--color-black-pearl-2);
+}
+.bgBlackPearl3 {
+  background-color: var(--color-black-pearl-3);
+}
+.bgBlackPearl4 {
+  background-color: var(--color-black-pearl-4);
+}
+.bgBlackPearl5 {
+  background-color: var(--color-black-pearl-5);
+}
+.bgBlackPearl6 {
+  background-color: var(--color-black-pearl-6);
+}
+.bgFoggyDay {
+  background-color: var(--color-foggy-day);
+}
+.bgGrasshopper {
+  background-color: var(--color-grasshopper);
+}
+.bgCottonField {
+  background-color: var(--color-cotton-field);
+}
+.bgGoldRush {
+  background-color: var(--color-gold-rush);
+}
+.bgGoldRush2 {
+  background-color: var(--color-gold-rush-2);
+}
+.bgGingerBeer {
+  background-color: var(--color-ginger-beer);
+}
+.bgMushroomRisotto {
+  background-color: var(--color-mushroom-risotto);
+}
+.bgWhite {
+  background-color: var(--color-white);
+}
+.bgEmptiness {
+  background-color: var(--color-emptiness);
+}
+.bgDoctor {
+  background-color: var(--color-doctor);
+}
+.bgBeluga {
+  background-color: var(--color-beluga);
+}
+.bgNightRendezvous {
+  background-color: var(--color-night-rendezvous);
+}
+.bgBlackwater {
+  background-color: var(--color-blackwater);
+}
+.bgTrout {
+  background-color: var(--color-trout);
+}
+.bgArmadillo {
+  background-color: var(--color-armadillo);
+}
+.bgCarbon {
+  background-color: var(--color-carbon);
+}
+.bgLead {
+  background-color: var(--color-lead);
+}
+.bgEigengrau {
+  background-color: var(--color-eigengrau);
+}
+.bgBlack {
+  background-color: var(--color-black);
+}
+.bgBlack2 {
+  background-color: var(--color-black-2);
+}
+.bgBlack3 {
+  background-color: var(--color-black-3);
+}
+.bgBlack4 {
+  background-color: var(--color-black-4);
 }
