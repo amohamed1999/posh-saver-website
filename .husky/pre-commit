@@ -12,7 +12,7 @@ npm run remove-logs ||
 npm run fix-lint ||
 (
     echo '🤢🤮🤢🤮 Your lint looks disgusting. 🤢🤮🤢🤮
-            ESlint Fix Failed. Run npm run check-lint, then try again';
+        ESlint Fix Failed. Run npm run check-lint, then try again';
     false;
 )
 
@@ -20,7 +20,7 @@ npm run fix-lint ||
 npm run fix-style ||
 (
     echo '🤢🤮🤢🤮 Your Style looks disgusting. 🤢🤮🤢🤮
-             Style Fix Failed.';
+        Style Fix Failed.';
     false;
 )
 
@@ -28,7 +28,7 @@ npm run fix-style ||
 npm run format ||
 (
     echo '🤢🤮🤢🤮 Your Format looks disgusting. 🤢🤮🤢🤮
-            Format Fix Failed. Run npm run format, add changes and try commit again.';
+        Format Fix Failed. Run npm run format, add changes and try commit again.';
     false;
 )
 
@@ -36,23 +36,23 @@ npm run format ||
 npm run check-format ||
 (
     echo '🤢🤮🤢🤮 Its FOKING RAW - Your formating looks disgusting. 🤢🤮🤢🤮
-            Prettier Check Failed. Run npm run format, add changes and try commit again.';
+        Prettier Check Failed. Run npm run format, add changes and try commit again.';
     false;
 )
 
 # Check ESLint Standards
 npm run check-lint ||
 (
-        echo '😤🏀👋😤 Get that weak shit out of here! 😤🏀👋😤 
-                ESLint Check Failed. Make the required changes listed above, add changes and try to commit again.'
-        false; 
+    echo '😤🏀👋😤 Get that weak shit out of here! 😤🏀👋😤 
+        ESLint Check Failed. Make the required changes listed above, add changes and try to commit again.'
+    false; 
 )
 
 # Check tsconfig standards
 npm run check-types ||
 (
     echo '🤡😂❌🤡 Failed Type check. 🤡😂❌🤡
-            Are you seriously trying to write that? Make the changes required above.'
+        Are you seriously trying to write that? Make the changes required above.'
     false;
 )
 
@@ -62,10 +62,12 @@ echo '🤔🤔🤔🤔... Alright.... Code looks good to me... Trying to build n
 npm run build ||
 (
     echo '❌👷🔨❌ Better call Bob... Because your build failed ❌👷🔨❌
-            Next build failed: View the errors above to see why. 
+        Next build failed: View the errors above to see why. 
     '
     false;
 )
+
+git add .
 
 # If everything passes... Now we can commit
 echo '✅✅✅✅ You win this time... I am committing this now. ✅✅✅✅'
