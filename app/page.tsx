@@ -6,7 +6,6 @@ export default function Home() {
   return (
     <div className={styles.page}>
 
-      <SavingsSpotlight/>
       
       <main className={styles.main}>
         <Image
@@ -16,7 +15,8 @@ export default function Home() {
           width={180}
           height={38}
           priority
-        />
+          />
+          <SavingsSpotlight/>
         <ol>
           <li>
             Get started by editing <code>app/page.tsx</code>.

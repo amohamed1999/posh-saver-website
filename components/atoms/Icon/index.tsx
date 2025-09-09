@@ -1,6 +1,6 @@
 import iconList from "./list";
 import { IconProps } from "./types";
-import styles from "./styles.module.scss";
+import styles from "./styles.module.css";
 
 export default function Icon({
   name,
