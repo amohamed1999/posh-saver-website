@@ -9,7 +9,7 @@ export default function ImageAtom({
   alt,
   src,
   borderRadius,
-  stylesContainer,
+  className,
   objectFit,
 }: {
   width: number;
@@ -17,7 +17,7 @@ export default function ImageAtom({
   alt: string;
   src: string | StaticImageData;
   borderRadius?: string;
-  stylesContainer?: string;
+  className?: string;
   objectFit?: Property.ObjectFit;
 }) {
   const [newWidth, setNewWidth] = useState<string>(width + "px");
@@ -47,7 +47,10 @@ export default function ImageAtom({
   }, [width, height]);
   return (
     <Image
-      className={stylesContainer}
+      className={className}
+      loading="lazy"
+      width={width}
+      height={height}
       alt={alt}
       src={src}
       style={{

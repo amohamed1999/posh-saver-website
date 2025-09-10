@@ -10,7 +10,7 @@ type FilterFunc<OptionType> = (
   inputValue: string,
   option?: OptionType
 ) => boolean;
-export interface SelectionInputAtomProps {
+export interface DropdownInputAtomProps {
   className?: string;
   containerStyle?: string;
   size?: "small" | "large";

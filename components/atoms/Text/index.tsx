@@ -9,11 +9,11 @@ export default function Text({
   ...props
 }: TextProps) {
   return (
-    <p
+    <span
       {...props}
       className={`${styles[variant]} ${className} ${styles.text} ${color}`}
     >
       {children}
-    </p>
+    </span>
   );
 }

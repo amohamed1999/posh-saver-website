@@ -1,5 +1,4 @@
 .text {
-  margin: 0;
   word-break: break-word;
 }
 
@@ -75,6 +74,9 @@
 }
 .roboto14Semibold {
   font: var(--font-roboto-14-semibold);
+}
+.poppins18Regular {
+  font: var(--font-poppins-18-regular);
 }
 .poppins14Regular {
   font: var(--font-poppins-14-regular);

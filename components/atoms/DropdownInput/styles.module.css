@@ -20,8 +20,18 @@
   height: 40px;
 }
 
+.inputWithIconContainer :global(.ant-select-selection-placeholder) {
+  font-family: sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  color: var(--color-gold-rush-2) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.83px !important;
+  white-space: nowrap !important;
+}
+
 .inputWithIconContainer :global(.ant-select-selection-item) {
-  font-size: var(--font-3);
+  font-size: var(--font-opensans-12-regular-wide);
   color: var(--color-carbon);
 }
 
@@ -32,7 +42,13 @@
 
 .inputWithIconContainer :global(.ant-select-selector) {
   overflow: auto;
+  overflow: hidden !important;
+
+  padding-inline-start: 0 !important;
   border: none !important;
+  border: none !important;
+
+  background: transparent !important;
 }
 
 .prefixIcon {

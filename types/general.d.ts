@@ -25,6 +25,7 @@ type TextVariant =
   | "fontawesome14Black"
   | "opensans14RegularAlt"
   | "roboto14Semibold"
+  | "poppins18Regular"
   | "poppins14Regular"
   | "opensans14RegularWide"
   | "opensans14RegularTight"

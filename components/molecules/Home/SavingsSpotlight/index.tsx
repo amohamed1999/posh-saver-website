@@ -21,7 +21,7 @@ const SavingsSpotlight = () => {
           {SavingsSpotlightData?.title}
         </Text>
 
-        <Text variant="poppins14Regular" color="white" className={styles.text}>
+        <Text variant="poppins18Regular" color="white" className={styles.description}>
           {SavingsSpotlightData?.description}
         </Text>
       </div>

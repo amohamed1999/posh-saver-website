@@ -27,7 +27,7 @@ const getSvgFilesRecursively = (dir, parentFolder = "") => {
         getSvgFilesRecursively(filePath, path.basename(filePath))
       );
     } else if (file.endsWith(".svg")) {
-      const relativePath = path.relative("src", filePath).replace(/\\/g, "/");
+      const relativePath = path.relative("", filePath).replace(/\\/g, "/");
       const iconName = path.basename(file, ".svg");
       const folderPrefix = parentFolder ? `${parentFolder}_` : "";
       results.push({ iconName, relativePath, folderPrefix });
@@ -51,7 +51,7 @@ const generateIconListFile = () => {
       prefixedIconName.replace(/[-\s]/g, "_")
     ); // Convert to snake case for import
     const camelCaseKey = toCamelCase(prefixedIconName); // Convert to camel case for the key
-    imports += `import ${importName} from "${relativePath}";\n`;
+    imports += `import ${importName} from "@/${relativePath}";\n`;
     iconListContent += `  ${camelCaseKey}: ${importName},\n`;
   });
 
