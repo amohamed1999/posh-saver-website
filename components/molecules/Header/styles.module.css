@@ -88,15 +88,52 @@
   padding: 0 22px;
 
   text-decoration: none;
+
+  &:hover {
+    .navigationText::after {
+      -moz-transform: scaleX(1);
+      -webkit-transform: scaleX(1);
+      transform: scaleX(1);
+      visibility: visible;
+    }
+  }
 }
 
 .navigationText {
+  position: relative;
+
   font-family: sans-serif;
   font-weight: 600;
   text-align: center;
   text-transform: uppercase;
   letter-spacing: 0.83px;
   white-space: nowrap;
+
+  &::after {
+    content: "";
+
+    position: absolute;
+    bottom: -30%;
+    left: 0;
+    transform-origin: bottom left;
+    -moz-transform: scaleX(0);
+    -webkit-transform: scaleX(0);
+    transform: scaleX(0);
+
+    display: block;
+
+    width: 100%;
+    height: 2px;
+
+    visibility: hidden;
+    background-color: var(--color-gold-rush-2);
+
+    -webkit-transition: all 0.25s ease-out;
+    -moz-transition: all 0.25s ease-out;
+    -ms-transition: all 0.25s ease-out;
+    -o-transition: all 0.25s ease-out;
+    transition: all 0.25s ease-out;
+  }
 }
 
 .dropdownContainer {
