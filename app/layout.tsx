@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import localFont from "next/font/local";
+import { Header } from "../components/molecules";
 
 const OpenSans = localFont({
   src: "../public/fonts/Open_Sans/OpenSans-VariableFont_wdth,wght.ttf",
@@ -59,6 +60,7 @@ export default function RootLayout({
       <body
         className={`${OpenSans.variable} ${BigShouldersText.variable} ${Roboto.variable} ${RobotoSlab.variable} ${PoppinsRegular.variable} ${PoppinsMedium.variable} ${Montserrat.variable}`}
       >
+        <Header />
         {children}
       </body>
     </html>

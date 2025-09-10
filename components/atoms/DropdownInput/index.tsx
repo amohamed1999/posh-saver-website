@@ -1,12 +1,12 @@
 import { Select } from "antd";
-import { SelectionInputAtomProps } from "./types";
+import { DropdownInputAtomProps } from "./types";
 import styles from "./styles.module.css";
 import Text from "../Text";
 import Icon from "../Icon";
 import { useMemo } from "react";
 import debounce from "@/utils/debounce";
 
-export default function SelectionInput({
+export default function DropdownInput({
   className,
   containerStyle,
   onChange,
@@ -29,9 +29,7 @@ export default function SelectionInput({
   prefixIcon,
   prefixIconSize = 16.52,
   ...props
-}: SelectionInputAtomProps) {
-  const id = `selectInput${Math.random()}`;
-
+}: DropdownInputAtomProps) {
   const translatedOptions = useMemo(
     () =>
       options?.map((option) => ({
@@ -48,10 +46,7 @@ export default function SelectionInput({
   );
 
   return (
-    <div
-      className={`${containerStyle} ${prefixIcon ? styles.withPrefix : ""}`}
-      id={id}
-    >
+    <div className={`${containerStyle} ${prefixIcon ? styles.withPrefix : ""}`}>
       {!!label && (
         <Text
           variant="opensans14Regular"
@@ -80,12 +75,6 @@ export default function SelectionInput({
           className={`${styles.selectInput}  ${styles[mode]} ${
             errorMsg ? styles.hasError : ""
           } `}
-          getPopupContainer={(trigger: HTMLElement | null) => {
-            return (
-              (trigger?.parentNode as HTMLElement) ??
-              document.getElementById(id)
-            );
-          }}
           placeholder={placeholder || "SELECT"}
           onChange={onChange}
           value={value}
@@ -98,7 +87,7 @@ export default function SelectionInput({
           filterOption={onFilter}
           onInputKeyDown={onInputKeyDown}
           defaultActiveFirstOption={!showSearch}
-          suffixIcon={<Icon name="file" size={7} />}
+          suffixIcon={<Icon name="angleDownGold" size={12} />}
           optionFilterProp="label"
           allowClear
           {...props}

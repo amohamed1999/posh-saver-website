@@ -1,0 +1,126 @@
+.header {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  height: 240px;
+
+  background-color: var(--color-blackPearl6);
+}
+
+.logoSection {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 180px;
+}
+
+.logoDesktop,
+.logoMobile {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.logoDesktop {
+  display: block;
+  max-width: 873px;
+  max-height: 120px;
+}
+
+.logoMobile {
+  display: none;
+  max-width: 623px;
+  max-height: 120px;
+}
+
+@media (max-width: 1080px) {
+  .logoDesktop {
+    display: none;
+  }
+  .logoMobile {
+    display: block;
+  }
+}
+
+.navigationSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 60px;
+
+  background-color: var(--color-blackPearl6);
+}
+
+.navigationList {
+  display: flex;
+  gap: 0;
+  align-items: center;
+  justify-content: center;
+
+  height: 100%;
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.navigationItem {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.navigationLink {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+
+  height: 100%;
+  padding: 0 22px;
+
+  text-decoration: none;
+}
+
+.navigationText {
+  font-family: sans-serif;
+  font-weight: 600;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.83px;
+  white-space: nowrap;
+}
+
+.dropdownContainer {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.dropdownWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 100%;
+  padding: 0 22px;
+}
+
+.navigationDropdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 100%;
+  border: none;
+
+  background: transparent;
+}

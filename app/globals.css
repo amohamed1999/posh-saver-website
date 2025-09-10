@@ -119,13 +119,6 @@
   --transition-13: box-shadow 0.3s ease 0s;
 }
 
-/* @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-} */
-
 html {
   scroll-behavior: smooth;
 }
@@ -137,10 +130,11 @@ body {
 }
 
 body {
+  min-height: 110vh;
+
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  color: var(--color-gold-rush);
 
   background: var(--color-black-pearl);
 }
