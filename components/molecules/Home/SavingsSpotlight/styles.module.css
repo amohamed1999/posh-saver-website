@@ -8,6 +8,8 @@
   border-right: 4px solid var(--color-gold-rush-2);
   border-left: 4px solid var(--color-gold-rush-2);
   border-radius: 100px 0px 100px 0px;
+
+  margin-block: 100px;
 }
 
 .imageContainer {
@@ -37,7 +39,7 @@
   text-align: center;
 }
 
-.description{
+.description {
   white-space: pre-line;
 }
 
@@ -45,6 +47,7 @@
   .container {
     border-right: 4px solid var(--color-gold-rush-2);
     border-left: 0;
+    margin: 0;
   }
 
   .imageContainer {
@@ -52,5 +55,12 @@
   }
   .contentContainer {
     flex: 1;
+  }
+
+  .title {
+    font: var(--font-bigshoulders-26-semibold);
+  }
+  .description {
+    font: var(--font-poppins-14-regular);
   }
 }

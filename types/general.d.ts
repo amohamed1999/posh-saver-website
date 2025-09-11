@@ -3,6 +3,7 @@ type Status = "success" | "error" | "warning" | "inProgress" | "default";
 type TextVariant =
   | "roboto40Semibold"
   | "roboto35Semibold"
+  | "bigshoulders39Semibold"
   | "bigshoulders35Semibold"
   | "bigshoulders31Semibold"
   | "helvetica30Semibold"
