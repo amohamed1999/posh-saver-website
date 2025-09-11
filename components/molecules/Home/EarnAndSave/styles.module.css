@@ -31,7 +31,6 @@
 
   display: flex;
   justify-content: space-evenly;
-  gap: 24px;
 }
 
 .content {
@@ -41,6 +40,9 @@
   align-items: center;
   gap: 20px;
   padding: 24px;
+
+  flex: 0 0 50%;
+  text-align: center;
 }
 
 .mainInfo {
