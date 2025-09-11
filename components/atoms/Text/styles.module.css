@@ -3,6 +3,9 @@
 }
 
 /* font classes */
+.roboto69Semibold {
+  font: var(--font-roboto-69-semibold);
+}
 .roboto40Semibold {
   font: var(--font-roboto-40-semibold);
 }
@@ -38,6 +41,12 @@
 }
 .bigshoulders26Semibold {
   font: var(--font-bigshoulders-26-semibold);
+}
+.robotoslab36Semibold {
+  font: var(--font-robotoslab-36-semibold);
+}
+.roboto28Semibold {
+  font: var(--font-robotoslab-28-semibold);
 }
 .robotoslab25Semibold {
   font: var(--font-robotoslab-25-semibold);

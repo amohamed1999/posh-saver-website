@@ -2,12 +2,15 @@ import Text from "@/components/atoms/Text";
 import VideoMolecule from "../VideoMolecule";
 import styles from "./styles.module.css";
 import Link from "next/link";
-import { mainBanner } from "@/constants/dummyData/homeData";
+import { mainBannerData } from "@/constants/dummyData/homeData";
 
 const MainBanner = () => {
   return (
     <div className={styles.container}>
-      <VideoMolecule videoSource={mainBanner?.videoSource} />
+      <VideoMolecule
+        videoSource={mainBannerData?.videoSource}
+        customContainer={styles.videoContainer}
+      />
 
       <div className={styles.content}>
         <Text
@@ -15,7 +18,7 @@ const MainBanner = () => {
           color="goldRush2"
           className={styles.title}
         >
-          {mainBanner?.title}
+          {mainBannerData?.title}
         </Text>
 
         <Link href={"#"} className={styles.linkBtn}>
@@ -25,14 +28,14 @@ const MainBanner = () => {
               color="blackPearl5"
               className={styles.defaultText}
             >
-              {mainBanner?.defaultText}
+              {mainBannerData?.defaultText}
             </Text>
             <Text
               variant="roboto20Semibold"
               color="white"
               className={styles.hoverText}
             >
-              {mainBanner?.hoverText}
+              {mainBannerData?.hoverText}
             </Text>
           </div>
         </Link>

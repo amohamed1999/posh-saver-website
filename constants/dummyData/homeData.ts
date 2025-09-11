@@ -16,12 +16,32 @@ const SavingsSpotlightData = {
          One membership. Endlessly rewarding. `,
 };
 
-const mainBanner = {
+const mainBannerData = {
   title:
-    " Earn 25% Back on Every Luxury Purchase & Fine Dining Experience Worldwide",
+    "Earn 25% Back on Every Luxury Purchase & Fine Dining Experience Worldwide",
   defaultText: "By Invitation Only",
   hoverText: "Join Now",
-  videoSource: "/assets/images/Home_main.mp4",
+  videoSource: "/assets/videos/Home_main.mp4",
 };
 
-export { mainBanner, SavingsSpotlightData };
+const EarnAndSaveData = {
+  videoSource: "/assets/videos/Home_EarnAndSaveData.mp4",
+  data: [
+    {
+      id: 1,
+      title: "Shop, Dine",
+      subtitle: "& Earn",
+      percentage: 25,
+      category: "on Fashion & Restaurants",
+    },
+    {
+      id: 2,
+      title: "Select, Redeem",
+      subtitle: "& Save",
+      percentage: 25,
+      category: "on Travel & Lifestyle",
+    },
+  ],
+};
+
+export { mainBannerData, SavingsSpotlightData, EarnAndSaveData };

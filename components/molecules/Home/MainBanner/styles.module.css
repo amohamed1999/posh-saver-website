@@ -2,6 +2,14 @@
   position: relative;
 }
 
+.videoContainer {
+  min-height: 700px;
+}
+
+.videoContainer video {
+  min-height: 700px;
+}
+
 .content {
   position: absolute;
   width: 100%;

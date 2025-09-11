@@ -2,6 +2,7 @@ type Status = "success" | "error" | "warning" | "inProgress" | "default";
 
 type TextVariant =
   | "roboto40Semibold"
+  | "roboto69Semibold"
   | "roboto35Semibold"
   | "bigshoulders39Semibold"
   | "bigshoulders35Semibold"
@@ -13,7 +14,9 @@ type TextVariant =
   | "bigshoulders29Semibold"
   | "montserrat28Semibold"
   | "bigshoulders26Semibold"
+  | "robotoslab36Semibold"
   | "robotoslab25Semibold"
+  | "roboto28Semibold"
   | "roboto25Semibold"
   | "opensans22Regular"
   | "roboto20Semibold"
