@@ -8,7 +8,7 @@ const SavingsSpotlight = () => {
       <div
         className={styles.imageContainer}
         style={{
-          backgroundImage: `url(${SavingsSpotlightData.coverImage.src})`,
+          backgroundImage: `url(${SavingsSpotlightData.coverImage})`,
         }}
       />
 
