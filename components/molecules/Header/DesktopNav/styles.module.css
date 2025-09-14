@@ -1,0 +1,24 @@
+.navigationList {
+  display: flex;
+  gap: 1px;
+  align-items: center;
+  justify-content: center;
+
+  height: 100%;
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+@media (max-width: 1080px) {
+  .navigationList {
+    display: none;
+  }
+}
+
+.navigationItem {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}

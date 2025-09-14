@@ -1,0 +1,167 @@
+.mobileNavContainer {
+  display: none;
+}
+
+@media (max-width: 1080px) {
+  .mobileNavContainer {
+    display: block;
+  }
+}
+
+.mobileMenuOpenBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobileMenuBtnText {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+
+  font-family: sans-serif !important;
+  font-weight: 600 !important;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.mobileMenu {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background-color: var(--color-black-2);
+}
+
+.mobileMenu:popover-open {
+  overflow-y: scroll;
+}
+
+html:has(.mobileMenu:popover-open) {
+  overflow: hidden;
+}
+
+.mobileMenuContent {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+}
+
+.mobileMenuCloseBtn {
+  position: absolute;
+  inset-block-start: 14px;
+  inset-inline-end: 14px;
+  padding: 5px;
+
+  &:hover {
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+  }
+}
+
+.navLinksContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.navLinksContainer {
+  width: 100%;
+  max-width: 177.7px;
+
+  :global(.ant-collapse-item),
+  :global(.ant-collapse-header) {
+    all: unset;
+
+    font-family: sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    line-height: 1.8 !important;
+    color: var(--color-white) !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    white-space: nowrap !important;
+
+    &::after {
+      all: unset !important;
+    }
+  }
+
+  :global(.ant-collapse-header) {
+    display: flex !important;
+    justify-content: center !important;
+    margin: auto !important;
+  }
+
+  :global(
+    .ant-collapse.ant-collapse-icon-position-end
+      > .ant-collapse-item
+      > .ant-collapse-header
+      .ant-collapse-expand-icon
+  ) {
+    padding-inline-start: 8px !important;
+    span {
+      padding-inline-start: 0 !important;
+      font-size: 24px !important;
+      font-weight: 400 !important;
+    }
+  }
+
+  :global(.ant-collapse-content-box) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 3px 0 !important;
+    padding-block: 0 !important;
+
+    font-family: sans-serif !important;
+    font-size: 13px !important;
+    color: var(--color-white) !important;
+
+    a {
+      padding: 3px 0 !important;
+    }
+
+    a:hover {
+      color: var(--color-white) !important;
+      opacity: 0.6 !important;
+      transition: opacity 0.3s ease !important;
+    }
+  }
+}
+
+.navLink {
+  display: flex;
+  justify-content: center;
+}
+
+.navLink:hover,
+.navLinksContainer :global(.ant-collapse-header):hover {
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+.navLinkText {
+  all: unset;
+
+  padding-block: 12px !important;
+
+  font: var(--font-opensans-15-regular) !important;
+  line-height: 1.8 !important;
+  color: var(--color-white) !important;
+
+  &::after {
+    all: unset !important;
+  }
+}

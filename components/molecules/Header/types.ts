@@ -1,15 +1,8 @@
-import { optionType } from "@/components/atoms/DropdownInput/types";
+import { MenuProps } from "antd";
 
 export interface NavigationItem {
   id: string;
   label: string;
-  options?: optionType[];
+  items?: MenuProps["items"];
   href?: string;
-  onClick?: () => void;
-}
-
-export interface HeaderProps {
-  navigationItems?: NavigationItem[];
-  logoAlt?: string;
-  className?: string;
 }

@@ -1,0 +1,146 @@
+.inputWithIconContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.inputWithIconContainer.small {
+  height: 32px;
+}
+
+.inputWithIconContainer.large {
+  height: 40px;
+}
+
+/* .inputWithIconContainer :global(.ant-dropdown-trigger) {
+  cursor: pointer !important;
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+
+  font: var(--font-opensans-12-regular) !important;
+  font-family: sans-serif !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  white-space: nowrap !important;
+
+  padding: 0 22px !important;
+
+  color: var(--color-gold-rush-2) !important;
+
+  &::after {
+    content: "" !important;
+
+    position: absolute !important;
+    bottom: -30% !important;
+    left: 0 !important;
+    transform-origin: bottom left !important;
+    -moz-transform: scaleX(0) !important;
+    -webkit-transform: scaleX(0) !important;
+    transform: scaleX(0) !important;
+
+    display: block !important;
+
+    width: 100% !important;
+    height: 2px !important;
+
+    visibility: hidden !important;
+    background-color: var(--color-gold-rush-2) !important;
+
+    -webkit-transition: all 0.25s ease-out !important;
+    -moz-transition: all 0.25s ease-out !important;
+    -ms-transition: all 0.25s ease-out !important;
+    -o-transition: all 0.25s ease-out !important;
+    transition: all 0.25s ease-out !important;
+  }
+}
+
+.inputWithIconContainer:hover :global(.ant-dropdown-trigger) {
+  &::after {
+    -moz-transform: scaleX(1) !important;
+    -webkit-transform: scaleX(1) !important;
+    transform: scaleX(1) !important;
+    visibility: visible !important;
+  }
+} */
+
+.inputWithIconContainer:hover :global(.ant-dropdown) {
+  background-color: red !important;
+}
+
+.prefixIcon {
+  position: absolute;
+  z-index: 100;
+  top: 50%;
+  left: 25px;
+  transform: translate(-50%, -50%);
+}
+
+.navigationLink {
+  cursor: pointer;
+
+  display: flex;
+  gap: 8px;
+  align-items: center;
+
+  height: 100%;
+  padding: 0 22px;
+
+  text-decoration: none;
+
+  &:hover {
+    .navigationText::after {
+      -moz-transform: scaleX(1);
+      -webkit-transform: scaleX(1);
+      transform: scaleX(1);
+      visibility: visible;
+    }
+  }
+}
+
+.navigationText {
+  cursor: pointer;
+
+  position: relative;
+
+  display: flex;
+  gap: 4px;
+  align-items: center;
+
+  font-family: sans-serif !important;
+  font-weight: 600 !important;
+  color: var(--color-gold-rush-2) !important;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  white-space: nowrap;
+
+  &::after {
+    content: "";
+
+    position: absolute;
+    bottom: -30%;
+    left: 0;
+    transform-origin: bottom left;
+    -moz-transform: scaleX(0);
+    -webkit-transform: scaleX(0);
+    transform: scaleX(0);
+
+    display: block;
+
+    width: 100%;
+    height: 2px;
+
+    visibility: hidden;
+    background-color: var(--color-gold-rush-2);
+
+    -webkit-transition: all 0.25s ease-out;
+    -moz-transition: all 0.25s ease-out;
+    -ms-transition: all 0.25s ease-out;
+    -o-transition: all 0.25s ease-out;
+    transition: all 0.25s ease-out;
+  }
+}

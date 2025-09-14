@@ -1,109 +1,121 @@
 "use client";
-import Link from "next/link";
-import { HeaderProps } from "./types";
-import Text from "@/components/atoms/Text";
-import DropdownInput from "@/components/atoms/DropdownInput";
 import styles from "./styles.module.css";
 import Image from "next/image";
+import { NavigationItem } from "./types";
+import Link from "next/link";
+import MobileNav from "./MobileNav";
+import DesktopNav from "./DesktopNav";
 
-const defaultNavigationItems = [
+export const defaultNavigationItems: NavigationItem[] = [
   { id: "about", label: "About", href: "/about" },
   { id: "how-it-works", label: "How it works", href: "/how-it-works" },
   {
     id: "memberships",
     label: "Memberships",
-    href: "/memberships",
-    options: [
-      { value: "basic", label: "Basic Plan" },
-      { value: "premium", label: "Premium Plan" },
-      { value: "enterprise", label: "Enterprise Plan" },
+    href: "#",
+    items: [
+      {
+        key: "MembershipTiers",
+        label: <Link href="/memberships">Membership Tiers</Link>,
+      },
+      {
+        key: "MembershipComparison",
+        label: <Link href="/membership-comparison">Membership Comparison</Link>,
+      },
+      {
+        key: "HowToJoin",
+        label: <Link href="/how-to-become-a-member">How to Join?</Link>,
+      },
+      {
+        key: "WhentoRenew?",
+        label: <Link href="/when-to-renew">When to Renew?</Link>,
+      },
+      {
+        key: "HowWhenToRenewYourMembership",
+        label: (
+          <Link href="/how-when-to-renew-your-membership">How to Renew?</Link>
+        ),
+      },
     ],
   },
   {
     id: "earning-credit",
     label: "Earning Credit",
-    href: "/earning-credit",
-    options: [
-      { value: "referrals", label: "Referrals" },
-      { value: "purchases", label: "Purchases" },
-      { value: "reviews", label: "Reviews" },
+    href: "#",
+    items: [
+      {
+        key: "HowToEarnCredit",
+        label: <Link href="/how-to-earn-credit">How to Earn Credit?</Link>,
+      },
+      {
+        key: "WhereToEarnCredit",
+        label: <Link href="/where-to-earn-credit">Where To Earn Credit?</Link>,
+      },
+      {
+        key: "WhenToEarnCredit",
+        label: <Link href="/when-to-receive-credit">When To Earn Credit?</Link>,
+      },
+      {
+        key: "UnacceptedReceipts",
+        label: <Link href="/unaccepted-receipts">Unaccepted Receipts</Link>,
+      },
+      {
+        key: "EarningCreditExample",
+        label: <Link href="/example">Earning Credit Example</Link>,
+      },
     ],
   },
   {
     id: "redeeming-credit",
     label: "Redeeming Credit",
-    href: "/redeeming-credit",
-    options: [
-      { value: "gift-cards", label: "Gift Cards" },
-      { value: "discounts", label: "Discounts" },
-      { value: "cash-back", label: "Cash Back" },
+    href: "#",
+    items: [
+      {
+        key: "HowToRedeem",
+        label: <Link href="/how-to-redeem">How to Redeem?</Link>,
+      },
+      {
+        key: "WhereToRedeem",
+        label: <Link href="/where-you-can-redeem">Where To Redeem?</Link>,
+      },
+      {
+        key: "WhenToRedeem",
+        label: <Link href="/when-to-redeem">When to Redeem?</Link>,
+      },
+      {
+        key: "RedemptionExample",
+        label: <Link href="/redemption-example">Redemption Example</Link>,
+      },
     ],
   },
   { id: "edusaving", label: "EDUSAVING", href: "/edusaving" },
 ];
 
-export default function Header({
-  navigationItems = defaultNavigationItems,
-  logoAlt = "Posh Saver",
-  className,
-}: HeaderProps) {
-  const handleNavigationClick = (item: (typeof navigationItems)[0]) => {
-    if (item.onClick) {
-      item.onClick();
-    }
-  };
-
+export default function Header() {
   return (
-    <header className={`${styles.header} ${className || ""}`}>
+    <header className={styles.header}>
       {/* Logo Section */}
-      <div className={styles.logoSection}>
+      <Link href="/" className={styles.logoSection}>
         <Image
           src="/assets/images/logo-desktop.png"
-          alt={logoAlt}
+          alt="Posh Saver"
           width={873}
           height={120}
           className={styles.logoDesktop}
         />
         <Image
           src="/assets/images/logo-mobile.png"
-          alt={logoAlt}
+          alt="Posh Saver"
           width={623}
           height={120}
           className={styles.logoMobile}
         />
-      </div>
+      </Link>
 
       {/* Navigation Section */}
       <nav className={styles.navigationSection}>
-        <ul className={styles.navigationList}>
-          {navigationItems.map((item) => (
-            <li key={item.id} className={styles.navigationItem}>
-              {item.options ? (
-                <DropdownInput
-                  options={item.options}
-                  placeholder={item.label}
-                  size="small"
-                  className={styles.navigationDropdown}
-                  containerStyle={styles.dropdownWrapper}
-                />
-              ) : (
-                <Link
-                  href={item.href || "#"}
-                  className={styles.navigationLink}
-                  onClick={() => handleNavigationClick(item)}
-                >
-                  <Text
-                    variant="opensans12Regular"
-                    color="goldRush2"
-                    className={styles.navigationText}
-                  >
-                    {item.label}
-                  </Text>
-                </Link>
-              )}
-            </li>
-          ))}
-        </ul>
+        <DesktopNav />
+        <MobileNav />
       </nav>
     </header>
   );
