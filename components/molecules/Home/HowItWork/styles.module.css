@@ -14,7 +14,6 @@
 
   margin-block: 100px;
   margin-inline: 150px;
-  padding: 30px;
   border-right: 4px solid var(--color-gold-rush-2);
   border-left: 4px solid var(--color-gold-rush-2);
   border-radius: 100px 0px 100px 0px;
@@ -34,6 +33,7 @@
   flex: 0 0 60%;
   flex-direction: column;
   gap: 50px;
+  padding: 30px;
 }
 
 .title {

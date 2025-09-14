@@ -82,4 +82,42 @@ const howItWorkData = {
   ],
 };
 
-export { mainBannerData, SavingsSpotlightData, EarnAndSaveData, howItWorkData };
+const creditGloballyData = {
+  coverImage: "/assets/images/credit-coverImage.jpg",
+  title: "Where To Earn Credit Globally?",
+  steps: [
+    {
+      id: 1,
+      icon: "/assets/icons/step1.svg",
+      title: "Fine Jewellery & Watches",
+    },
+    {
+      id: 2,
+      title: "Luxury Brands & Fine Dining",
+    },
+    {
+      id: 3,
+      title: "Luxury Outlets & Department Stores",
+    },
+    {
+      id: 4,
+      title: "High Street Brands",
+    },
+    {
+      id: 5,
+      title: "Casual Restaurants & Delivery",
+    },
+    {
+      id: 6,
+      title: "Casual Restaurants & Delivery",
+    },
+  ],
+};
+
+export {
+  mainBannerData,
+  SavingsSpotlightData,
+  EarnAndSaveData,
+  howItWorkData,
+  creditGloballyData,
+};

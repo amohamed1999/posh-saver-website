@@ -6,6 +6,7 @@ type TextVariant =
   | "roboto35Semibold"
   | "bigshoulders39Semibold"
   | "bigshoulders45Semibold"
+  | "bigshoulders40Semibold"
   | "bigshoulders35Semibold"
   | "bigshoulders31Semibold"
   | "helvetica30Semibold"
