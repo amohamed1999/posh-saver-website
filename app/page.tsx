@@ -1,5 +1,6 @@
 import { MainBanner, SavingsSpotlight } from "@/components/molecules";
 import EarnAndSave from "@/components/molecules/Home/EarnAndSave";
+import EarnCreditGlobally from "@/components/molecules/Home/EarnCreditGlobally";
 import HowItWork from "@/components/molecules/Home/HowItWork";
 
 export default function Home() {
@@ -9,6 +10,7 @@ export default function Home() {
       <SavingsSpotlight />
       <EarnAndSave />
       <HowItWork />
+      <EarnCreditGlobally />
     </main>
   );
 }
