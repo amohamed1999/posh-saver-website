@@ -37,6 +37,8 @@
   --font-roboto-35-semibold: normal normal 600 35px/35px Roboto, sans-serif;
   --font-bigshoulders-39-semibold:
     normal normal 600 39px/39px "BigShouldersText", sans-serif;
+  --font-bigshoulders-45-semibold:
+    normal normal 600 45px/45px "BigShouldersText", sans-serif;
   --font-bigshoulders-35-semibold:
     normal normal 600 35px/35px "BigShouldersText", sans-serif;
   --font-bigshoulders-31-semibold:
@@ -62,6 +64,7 @@
   --font-roboto-25-semibold: normal normal 600 25px/25px Roboto, sans-serif;
   --font-opensans-22-regular:
     normal normal 400 22px/22px "OpenSans", sans-serif;
+  --font-roboto-18-semibold: normal normal 600 18px/18px Roboto, sans-serif;
   --font-roboto-20-semibold: normal normal 600 20px/20px Roboto, sans-serif;
   --font-roboto-20-regular: normal normal 400 20px/36px Roboto, sans-serif;
   --font-roboto-20-semibold-alt: normal normal 600 20px/20px Roboto, sans-serif;

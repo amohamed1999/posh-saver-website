@@ -15,6 +15,9 @@
 .bigshoulders39Semibold {
   font: var(--font-bigshoulders-39-semibold);
 }
+.bigshoulders45Semibold {
+  font: var(--font-bigshoulders-45-semibold);
+}
 .bigshoulders35Semibold {
   font: var(--font-bigshoulders-35-semibold);
 }
@@ -56,6 +59,9 @@
 }
 .opensans22Regular {
   font: var(--font-opensans-22-regular);
+}
+.roboto18Semibold {
+  font: var(--font-roboto-18-semibold);
 }
 .roboto20Semibold {
   font: var(--font-roboto-20-semibold);

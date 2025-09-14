@@ -1,6 +1,7 @@
 import Text from "@/components/atoms/Text";
 import styles from "./styles.module.css";
 import { howItWorkData } from "@/constants/dummyData/homeData";
+import Image from "next/image";
 
 const HowItWork = () => {
   return (
@@ -13,30 +14,44 @@ const HowItWork = () => {
       <div className={`${styles.container}`}>
         <div className={styles.contentContainer}>
           <Text
-            variant="bigshoulders35Semibold"
+            variant="bigshoulders45Semibold"
             color="goldRush2"
             className={styles.title}
           >
             {howItWorkData?.title}
           </Text>
 
-          <Text
-            variant="poppins18Regular"
-            color="white"
-            className={styles.description}
-          >
-            {howItWorkData?.description}
-          </Text>
+          <div className={styles.stepContainer}>
+            {howItWorkData?.steps?.map((item, index) => (
+              <div key={index} className={styles.stepWrapper}>
+                <Image
+                  src={item?.icon}
+                  width={66}
+                  height={66}
+                  alt="how it work step"
+                />
+
+                <div className={styles.stepInfo}>
+                  <Text
+                    variant="roboto18Semibold"
+                    color="white"
+                    className={styles.description}
+                  >
+                    {item?.title}
+                  </Text>
+                  <Text
+                    variant="poppins14Regular"
+                    color="white"
+                    className={styles.description}
+                  >
+                    {item?.subtitle}
+                  </Text>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
 
-        {/* <div className={styles.imageContainer}>
-        <Image
-          src={howItWorkData?.workImage}
-          width={200}
-          height={200}
-          alt=""
-        />
-      </div> */}
         <div
           className={styles.imageContainer}
           style={{
