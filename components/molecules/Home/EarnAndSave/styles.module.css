@@ -1,0 +1,83 @@
+.container {
+  position: relative;
+  overflow: hidden;
+  min-height: 500px;
+}
+
+.videoContainer {
+  position: absolute;
+  top: 0;
+  inset-inline-start: 0;
+
+  width: 100%;
+  height: 100%;
+}
+
+.overlayout {
+  position: absolute;
+  z-index: 1;
+  top: 0%;
+
+  width: 100%;
+  height: 100%;
+
+  opacity: 0.75;
+  background-color: #c0ad73;
+}
+
+.contentWrapper {
+  position: absolute;
+  z-index: 1;
+  top: 0%;
+
+  display: flex;
+  justify-content: space-evenly;
+
+  width: 100%;
+  height: 100%;
+}
+
+.content {
+  display: flex;
+  flex: 0 0 50%;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-evenly;
+
+  padding: 24px;
+
+  text-align: center;
+}
+
+.mainInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+.divider {
+  width: 50%;
+  height: 1px;
+}
+
+@media (max-width: 768px) {
+  .contentWrapper {
+    flex-direction: column;
+  }
+
+  .content {
+    justify-content: center;
+  }
+
+  .percentage {
+    font: var(--font-roboto-40-semibold);
+  }
+
+  .title,
+  .category {
+    font: var(--font-roboto-25-semibold);
+  }
+}

@@ -3,11 +3,20 @@
 }
 
 /* font classes */
+.roboto69Semibold {
+  font: var(--font-roboto-69-semibold);
+}
 .roboto40Semibold {
   font: var(--font-roboto-40-semibold);
 }
 .roboto35Semibold {
   font: var(--font-roboto-35-semibold);
+}
+.bigshoulders39Semibold {
+  font: var(--font-bigshoulders-39-semibold);
+}
+.bigshoulders45Semibold {
+  font: var(--font-bigshoulders-45-semibold);
 }
 .bigshoulders35Semibold {
   font: var(--font-bigshoulders-35-semibold);
@@ -36,6 +45,12 @@
 .bigshoulders26Semibold {
   font: var(--font-bigshoulders-26-semibold);
 }
+.robotoslab36Semibold {
+  font: var(--font-robotoslab-36-semibold);
+}
+.roboto28Semibold {
+  font: var(--font-robotoslab-28-semibold);
+}
 .robotoslab25Semibold {
   font: var(--font-robotoslab-25-semibold);
 }
@@ -44,6 +59,9 @@
 }
 .opensans22Regular {
   font: var(--font-opensans-22-regular);
+}
+.roboto18Semibold {
+  font: var(--font-roboto-18-semibold);
 }
 .roboto20Semibold {
   font: var(--font-roboto-20-semibold);
@@ -74,6 +92,9 @@
 }
 .roboto14Semibold {
   font: var(--font-roboto-14-semibold);
+}
+.poppins18Regular {
+  font: var(--font-poppins-18-regular);
 }
 .poppins14Regular {
   font: var(--font-poppins-14-regular);

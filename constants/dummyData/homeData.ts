@@ -1,0 +1,85 @@
+const SavingsSpotlightData = {
+  coverImage: "/assets/images/SavingsSpotlight_img.jpg",
+  title: "Where Posh Living Meets Smart Saving",
+  description: `Posh Saver is a one-of-a-kind exclusive membership that elevates the way you save on everyday shopping and dining. 
+
+          As a member, you receive an instant 25% discount—credited directly to your Posh Saver wallet—on every invoice.
+
+        Whether you’re investing in luxurious jewelry, watches, and iconic fashion from Hermès, Louis Vuitton, Chanel, and countless other luxury brands, or shopping at popular high-street retailers, Posh Saver makes every purchase more rewarding. From Michelin-starred and fine dining restaurants to your favourite coffee spot on the go, your lifestyle earns back in every moment.
+          
+         Every transaction, all year round, gives you 25% back—redeemable across millions of destinations spanning luxury, lifestyle, and everyday experiences, both locally and globally.
+
+         You already pay full price. Why not save and reinvest 25% in what you love?
+
+         One membership. Endlessly rewarding. `,
+};
+
+const mainBannerData = {
+  title:
+    "Earn 25% Back on Every Luxury Purchase & Fine Dining Experience Worldwide",
+  defaultText: "By Invitation Only",
+  hoverText: "Join Now",
+  videoSource: "/assets/videos/Home_main.mp4",
+};
+
+const EarnAndSaveData = {
+  videoSource: "/assets/videos/Home_EarnAndSaveData.mp4",
+  data: [
+    {
+      id: 1,
+      title: "Shop, Dine",
+      subtitle: "& Earn",
+      percentage: 25,
+      category: "on Fashion & Restaurants",
+    },
+    {
+      id: 2,
+      title: "Select, Redeem",
+      subtitle: "& Save",
+      percentage: 25,
+      category: "on Travel & Lifestyle",
+    },
+  ],
+};
+
+const howItWorkData = {
+  coverImage: "/assets/images/living-room.jpg",
+  workImage: "/assets/images/stylish-woman.png",
+  title: "HOW IT WORKS?",
+  steps: [
+    {
+      id: 1,
+      icon: "/assets/icons/step1.svg",
+      title: "Join Posh Saver (By Invitation Only)",
+      subtitle:
+        "Subscribe to unlock 25% Credit on your Shopping & Dining invoices.",
+    },
+    {
+      id: 2,
+      icon: "/assets/icons/step2.svg",
+      title: "Shop & Dine Worldwide (Based on membership type)",
+      subtitle: "Indulge in your favourites, wherever and whenever you choose.",
+    },
+    {
+      id: 3,
+      icon: "/assets/icons/step3.svg",
+      title: "Capture & Send (No Alcohol or Tobaco)",
+      subtitle: "Share photos of your receipts via WhatsApp.",
+    },
+    {
+      id: 4,
+      icon: "/assets/icons/step4.svg",
+      title: "Earn 25% Credit",
+      subtitle: "Receive 25% credit back in your Posh Saver wallet.",
+    },
+    {
+      id: 5,
+      icon: "/assets/icons/step5.svg",
+      title: "Redeem Worldwide with Posh Saver",
+      subtitle:
+        "Use your wallet to cover 25% of the total cost on millions of travel and lifestyle experiences worldwide.",
+    },
+  ],
+};
+
+export { mainBannerData, SavingsSpotlightData, EarnAndSaveData, howItWorkData };
