@@ -27,44 +27,6 @@
   white-space: nowrap;
 }
 
-.mobileMenu {
-  width: 100%;
-  height: 100%;
-  border: none;
-  background-color: var(--color-black-2);
-}
-
-.mobileMenu:popover-open {
-  overflow-y: scroll;
-}
-
-html:has(.mobileMenu:popover-open) {
-  overflow: hidden;
-}
-
-.mobileMenuContent {
-  position: relative;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  width: 100%;
-  height: 100%;
-}
-
-.mobileMenuCloseBtn {
-  position: absolute;
-  inset-block-start: 14px;
-  inset-inline-end: 14px;
-  padding: 5px;
-
-  &:hover {
-    opacity: 0.8;
-    transition: opacity 0.3s ease;
-  }
-}
-
 .navLinksContainer {
   display: flex;
   flex-direction: column;

@@ -37,7 +37,7 @@ const HowItWork = () => {
                     color="white"
                     className={styles.description}
                   >
-                   {`${item?.id}- ${item?.title}`}
+                    {`${item?.id}- ${item?.title}`}
                   </Text>
                   <Text
                     variant="poppins14Regular"

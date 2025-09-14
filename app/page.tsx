@@ -1,4 +1,8 @@
-import { MainBanner, SavingsSpotlight } from "@/components/molecules";
+import {
+  MainBanner,
+  SavingsSpotlight,
+  BicesterCollection,
+} from "@/components/molecules";
 import EarnAndSave from "@/components/molecules/Home/EarnAndSave";
 import EarnCreditGlobally from "@/components/molecules/Home/EarnCreditGlobally";
 import HowItWork from "@/components/molecules/Home/HowItWork";
@@ -9,6 +13,7 @@ export default function Home() {
       <MainBanner />
       <SavingsSpotlight />
       <EarnAndSave />
+      <BicesterCollection />
       <HowItWork />
       <EarnCreditGlobally />
     </main>
