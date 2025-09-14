@@ -4,6 +4,7 @@ import Icon from "@/components/atoms/Icon";
 import { defaultNavigationItems } from "..";
 import NavLink from "@/components/atoms/NavLink";
 import { Collapse } from "antd";
+import { Fragment } from "react";
 
 export default function MobileNav() {
   return (
@@ -32,7 +33,7 @@ export default function MobileNav() {
           </button>
           <div className={styles.navLinksContainer}>
             {defaultNavigationItems.map((navItem) => (
-              <>
+              <Fragment key={navItem.id}>
                 {navItem.items ? (
                   <Collapse
                     ghost
@@ -60,7 +61,7 @@ export default function MobileNav() {
                     textClassName={styles.navLinkText}
                   />
                 )}
-              </>
+              </Fragment>
             ))}
           </div>
         </div>

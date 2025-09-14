@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    domains: ["http://localhost:3000/"],
+    remotePatterns: [{ hostname: "http://localhost:3000/" }],
   },
 };
 
