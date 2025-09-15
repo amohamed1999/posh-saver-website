@@ -114,10 +114,67 @@ const creditGloballyData = {
   ],
 };
 
+const whereToRedeemData = {
+  coverImage: "/assets/images/modern-building.jpg",
+  leftSectionCoverImage: "/assets/images/white-platform.jpg",
+  title: "Where To Redeem Your Credit Globally?",
+  description: `Use your Posh Saver wallet to cover 25% of the total cost on millions of travel and lifestyle experiences worldwide.
+
+With Posh Saver, indulgence comes with a reward. Whether you’re shopping, dining, or simply living well, every eligible transaction earns you 25% back in credit, instantly added to your Posh Saver wallet. You can then use that credit to save 25% off your next booking or purchase—across nearly 30 premium categories.`,
+  categories: [
+    {
+      id: 1,
+      icon: "hotel",
+      title: "Hotels",
+    },
+    {
+      id: 2,
+      icon: "flight",
+      title: "Flights",
+    },
+    {
+      id: 3,
+      icon: "train",
+      title: "Trains",
+    },
+    {
+      id: 4,
+      icon: "sport",
+      title: "Sport Tickets",
+    },
+    {
+      id: 5,
+      icon: "themepark",
+      title: "Theme Parks",
+    },
+    {
+      id: 6,
+      icon: "cruise",
+      title: "Cruise Lines & Ferries",
+    },
+    {
+      id: 7,
+      icon: "musical",
+      title: "Musicals, Concerts & Cinemas",
+    },
+    {
+      id: 8,
+      icon: "attraction",
+      title: "Attractions, Activities & Experiences",
+    },
+    {
+      id: 9,
+      icon: "shopping",
+      title: "Shopping & Dining Gift Cards",
+    },
+  ],
+};
+
 export {
   mainBannerData,
   SavingsSpotlightData,
   EarnAndSaveData,
   howItWorkData,
   creditGloballyData,
+  whereToRedeemData,
 };

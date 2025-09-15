@@ -12,6 +12,7 @@ const COLORS = {
   grasshopper: "#7e8a49",
   cottonField: "#f2f0e9",
   goldRush: "#c0ad7324",
+  goldRushHover: "#c0ad7340",
   goldRush2: "#c0ad73",
   gingerBeer: "#bf8139",
   mushroomRisotto: "#d8cec7",

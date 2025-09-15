@@ -13,6 +13,7 @@
   --color-grasshopper: #7e8a49;
   --color-cotton-field: #f2f0e9;
   --color-gold-rush: #c0ad7324;
+  --color-gold-rush-hover: #c0ad7340;
   --color-gold-rush-2: #c0ad73;
   --color-ginger-beer: #bf8139;
   --color-mushroom-risotto: #d8cec7;
@@ -215,6 +216,9 @@ button {
 .goldRush {
   color: var(--color-gold-rush);
 }
+.goldRushHover {
+  color: var(--color-gold-rush-hover);
+}
 .goldRush2 {
   color: var(--color-gold-rush-2);
 }
@@ -309,6 +313,9 @@ button {
 }
 .bgGoldRush {
   background-color: var(--color-gold-rush);
+}
+.bgGoldRushHover {
+  background-color: var(--color-gold-rush-hover);
 }
 .bgGoldRush2 {
   background-color: var(--color-gold-rush-2);

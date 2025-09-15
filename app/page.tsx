@@ -2,6 +2,7 @@ import {
   MainBanner,
   SavingsSpotlight,
   BicesterCollection,
+  WhereToRedeem,
 } from "@/components/molecules";
 import EarnAndSave from "@/components/molecules/Home/EarnAndSave";
 import EarnCreditGlobally from "@/components/molecules/Home/EarnCreditGlobally";
@@ -16,6 +17,7 @@ export default function Home() {
       <BicesterCollection />
       <HowItWork />
       <EarnCreditGlobally />
+      <WhereToRedeem />
     </main>
   );
 }

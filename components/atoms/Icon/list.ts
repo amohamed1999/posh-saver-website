@@ -6,6 +6,15 @@ import menu from "@/public/assets/icons/menu.svg";
 import next from "@/public/assets/icons/next.svg";
 import vercel from "@/public/assets/icons/vercel.svg";
 import window from "@/public/assets/icons/window.svg";
+import hotel from "@/public/assets/icons/hotel.svg";
+import flight from "@/public/assets/icons/flight.svg";
+import train from "@/public/assets/icons/train.svg";
+import sport from "@/public/assets/icons/sport.svg";
+import themepark from "@/public/assets/icons/themepark.svg";
+import cruise from "@/public/assets/icons/cruise.svg";
+import musical from "@/public/assets/icons/musical.svg";
+import attraction from "@/public/assets/icons/attraction.svg";
+import shopping from "@/public/assets/icons/shopping.svg";
 
 const iconList = {
   angleDownGold: angleDownGold,
@@ -16,6 +25,15 @@ const iconList = {
   next: next,
   vercel: vercel,
   window: window,
+  hotel: hotel,
+  flight: flight,
+  train: train,
+  sport: sport,
+  themepark: themepark,
+  cruise: cruise,
+  musical: musical,
+  attraction: attraction,
+  shopping: shopping,
 };
 
 export default iconList;
