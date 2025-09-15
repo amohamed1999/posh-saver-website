@@ -35,13 +35,17 @@
   margin: 0 auto;
 }
 
+.mobileBackgroundContainer {
+  display: none;
+}
+
 .leftSection {
   position: relative;
   z-index: 2;
 
   overflow: hidden;
   display: flex;
-  flex: 0 0 729px;
+  flex: 2;
   flex-direction: column;
 
   height: 100%;
@@ -174,116 +178,154 @@
   text-align: left;
 }
 
-/* Responsive Design */
-@media (max-width: 1200px) {
-  .mainContainer {
-    flex-direction: column;
-    max-width: 100%;
-  }
-
-  .leftSection,
-  .rightSection {
-    flex: 1;
-  }
-
-  .leftSection {
-    min-height: 500px;
-    border-radius: 100px 100px 0 0;
-  }
-
-  .rightSection {
-    padding: 40px 20px;
-    border-top: none;
-    border-left: 4px solid var(--color-gold-rush-2);
-    border-radius: 0 0 100px 100px;
-  }
-
-  .categoriesGrid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .categoryItem:nth-child(8),
-  .categoryItem:nth-child(9) {
-    grid-column: 1 / -1;
-  }
+/* Mobile-first layout matching Figma design */
+.mobileContainer {
+  display: none;
 }
 
+/* Responsive Design - Mobile Only */
 @media (max-width: 768px) {
   .container {
     height: auto;
     min-height: 100vh;
+    padding: 27px 30px 0;
+
+    background-repeat: no-repeat;
+    background-attachment: initial;
+    background-position: top center;
+    background-size: 1100px auto;
   }
 
-  .mainContainer {
-    padding: 0 15px;
+  .desktopContainer {
+    display: none;
   }
 
-  .leftSection {
-    padding: 60px 20px 40px;
-    border-radius: 50px 50px 0 0;
+  .mobileBackgroundContainer {
+    display: block;
   }
 
-  .leftSection::before {
-    border-radius: 46px 0 0 0;
+  .mobileContainer {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    margin: 0 auto;
   }
 
-  .rightSection {
-    padding: 30px 20px;
-    border-radius: 0 0 50px 50px;
+  .mobileTitleSection {
+    margin-bottom: 45px;
+    text-align: center;
   }
 
-  .categoriesGrid {
-    grid-template-columns: 1fr;
-    gap: 15px;
+  .mobileTitle {
+    line-height: 1em;
+    text-align: center;
   }
 
-  .categoryItem {
-    padding: 15px;
+  .mobileDescriptionSection {
+    margin-top: 107px;
+    margin-bottom: 20px;
   }
 
-  .categoryItem:nth-child(8),
-  .categoryItem:nth-child(9) {
-    grid-column: 1;
-    max-width: 100%;
+  .mobileDescription {
+    line-height: 1.8;
   }
 
-  .titleSection {
-    margin-bottom: 30px;
-    padding: 0 20px;
+  .mobileCategoriesGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
   }
 
-  .descriptionContainer {
-    max-width: 100%;
+  .mobileCategoryItem {
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 71px;
+    padding: 10px;
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    background: rgba(192, 173, 115, 0.14);
+
+    transition: all 0.3s ease;
+  }
+
+  .mobileCategoryItem:hover {
+    transform: translateY(-1px);
+    background: rgba(192, 173, 115, 0.2);
+  }
+
+  .mobileIconContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+  }
+
+  .mobileCategoryTitle {
+    margin: 0;
+
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--color-white);
+    text-align: center;
   }
 }
 
 @media (max-width: 480px) {
-  .leftSection {
-    padding: 40px 15px 30px;
-    border-radius: 30px 30px 0 0;
+  .container {
+    padding: 27px 20px 0;
   }
 
-  .leftSection::before {
-    border-radius: 26px 0 0 0;
-  }
-
-  .rightSection {
-    padding: 25px 15px;
-    border-radius: 0 0 30px 30px;
-  }
-
-  .titleSection {
-    margin-bottom: 25px;
+  .mobileContainer {
+    max-width: 100%;
     padding: 0 10px;
   }
 
-  .categoryItem {
-    gap: 15px;
-    padding: 12px;
+  .mobileTitle {
+    font-size: 32px;
   }
 
-  .iconContainer {
-    width: 30px;
-    height: 30px;
+  .mobileDescriptionSection {
+    padding: 0 0 80px;
+  }
+
+  .mobileDescription {
+    font-size: 13px;
+  }
+
+  .mobileCategoriesGrid {
+    gap: 15px;
+  }
+
+  .mobileCategoryItem {
+    height: 65px;
+    padding: 8px;
+  }
+
+  .mobileIconContainer {
+    width: 28px;
+    height: 28px;
+  }
+
+  .mobileCategoryTitle {
+    font-size: 14px;
   }
 }
