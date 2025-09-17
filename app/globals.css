@@ -13,11 +13,13 @@
   --color-grasshopper: #7e8a49;
   --color-cotton-field: #f2f0e9;
   --color-gold-rush: #c0ad7324;
+  --color-gold-rush3: #bf8039; 
   --color-gold-rush-hover: #c0ad7340;
   --color-gold-rush-2: #c0ad73;
   --color-ginger-beer: #bf8139;
   --color-mushroom-risotto: #d8cec7;
   --color-white: #ffffff;
+  --color-Beige: #ebd9c5;
   --color-emptiness: #fcfcfc;
   --color-doctor: #f9f9f9;
   --color-beluga: #f1f1f1;
@@ -35,7 +37,9 @@
 
   /* typography */
   --font-roboto-40-semibold: normal normal 600 40px/40px Roboto, sans-serif;
+  --font-roboto-42-regular: normal normal 600 42px/42px Roboto, sans-serif;
   --font-roboto-35-semibold: normal normal 600 35px/35px Roboto, sans-serif;
+  --font-roboto-14-regular: normal normal 700 14px/14px Roboto, sans-serif;
   --font-bigshoulders-39-semibold:
     normal normal 600 39px/39px "BigShouldersText", sans-serif;
   --font-bigshoulders-45-semibold:
@@ -222,6 +226,9 @@ button {
 .goldRush2 {
   color: var(--color-gold-rush-2);
 }
+.goldRush3 {
+  color: var(--color-gold-rush3);
+}
 .gingerBeer {
   color: var(--color-ginger-beer);
 }
@@ -230,6 +237,9 @@ button {
 }
 .white {
   color: var(--color-white);
+}
+.Beige {
+  color: var(--color-Beige);
 }
 .emptiness {
   color: var(--color-emptiness);
@@ -273,6 +283,7 @@ button {
 .black4 {
   color: var(--color-black-4);
 }
+
 
 /* background color classes */
 .bgMalibu {
@@ -320,6 +331,9 @@ button {
 .bgGoldRush2 {
   background-color: var(--color-gold-rush-2);
 }
+.bgGoldRush3 {
+  background-color: var(--color-gold-rush3);
+}
 .bgGingerBeer {
   background-color: var(--color-ginger-beer);
 }
@@ -328,6 +342,9 @@ button {
 }
 .bgWhite {
   background-color: var(--color-white);
+}
+.bgBeige {
+  background-color: var(--color-Beige);
 }
 .bgEmptiness {
   background-color: var(--color-emptiness);
