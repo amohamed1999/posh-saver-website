@@ -44,4 +44,6 @@ type TextVariant =
   | "opensans12RegularMedium"
   | "opensans12RegularTight"
   | "opensans12Regular"
-  | "sans10Regular";
+  | "sans10Regular"
+  | "poppins30Regular"
+  | "roboto20Medium";

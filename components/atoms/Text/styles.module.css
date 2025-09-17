@@ -102,6 +102,9 @@
 .poppins14Regular {
   font: var(--font-poppins-14-regular);
 }
+.poppins30Regular {
+  font: var(--font-poppins-30-regular);
+}
 .opensans14RegularWide {
   font: var(--font-opensans-14-regular-wide);
 }
@@ -134,4 +137,7 @@
 }
 .sans10Regular {
   font: var(--font-sans-10-regular);
+}
+.roboto20Medium {
+  font: var(--font-roboto-20-medium);
 }
