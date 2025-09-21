@@ -15,6 +15,7 @@ import cruise from "@/public/assets/icons/cruise.svg";
 import musical from "@/public/assets/icons/musical.svg";
 import attraction from "@/public/assets/icons/attraction.svg";
 import shopping from "@/public/assets/icons/shopping.svg";
+import Join from "@/public/assets/icons/join-now-icon.svg";
 
 const iconList = {
   angleDownGold: angleDownGold,
@@ -27,6 +28,7 @@ const iconList = {
   window: window,
   hotel: hotel,
   flight: flight,
+  join: Join,
   train: train,
   sport: sport,
   themepark: themepark,

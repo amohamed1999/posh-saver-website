@@ -1,0 +1,29 @@
+.head {
+  height: 42px;
+  width: 100%;
+  background-color: var(--color-gold-rush-2);
+  padding-inline-end: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+
+.navigationItem {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.navigationItem:hover .navigationText {
+  color: var(--color-blackPearl6);
+}
+.navigationItem:hover .navigationSvg {
+  filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%)
+    contrast(100%);
+}
+
+.modelContainer {
+  background-color: transparent;
+}

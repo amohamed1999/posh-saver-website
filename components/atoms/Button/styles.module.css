@@ -1,0 +1,9 @@
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-gold-rush-2);
+  padding: 10px;
+  border-radius: 8px;
+  color: var(--color-black-4);
+}

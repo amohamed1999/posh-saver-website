@@ -1,0 +1,43 @@
+.formContainer {
+  width: 476px;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-black-pearl-2);
+  gap: 8px;
+}
+.close {
+  display: flex;
+  justify-content: end;
+}
+.X {
+  padding: 4px;
+  border-radius: 2px;
+  background-color: var(--color-gold-rush-2);
+  color: var(--color-black-4);
+}
+.heading {
+  text-align: center;
+}
+.form {
+  width: 100%;
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+@media screen and (max-width: 768px) {
+  .formContainer {
+    width: 100%;
+  }
+}
+.inputsContainer {
+  display: flex;
+  gap: 8px;
+}
+.drop {
+  width: 100%;
+}
+.dropGB {
+  width: 40%;
+}

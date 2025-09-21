@@ -1,10 +1,11 @@
 "use client";
 import styles from "./styles.module.css";
 import Image from "next/image";
-import { NavigationItem } from "./types";
+import { headofHeader, NavigationItem } from "./types";
 import Link from "next/link";
 import MobileNav from "./MobileNav";
 import DesktopNav from "./DesktopNav";
+import HeadofHeader from "./HeadofHeader";
 
 export const defaultNavigationItems: NavigationItem[] = [
   { id: "about", label: "About", href: "/about" },
@@ -94,6 +95,9 @@ export const defaultNavigationItems: NavigationItem[] = [
 export default function Header() {
   return (
     <header className={styles.header}>
+      {/* headofHeader */}
+      <HeadofHeader />
+
       {/* Logo Section */}
       <Link href="/" className={styles.logoSection}>
         <Image
