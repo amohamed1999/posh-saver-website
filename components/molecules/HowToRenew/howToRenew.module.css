@@ -1,0 +1,39 @@
+.parent {
+  background-color: var(--color-foggy-day);
+  height: 100%;
+  text-align: center;
+  padding: 40px 10px ;
+
+  .head {
+    padding-top: min(70px , 4.861vw);
+    margin-bottom: min(20px , 1.389vw);
+  }
+
+  .desc{
+    margin-bottom: min(20px , 1.389vw);
+  }
+
+  .cards {
+    margin-top: 20px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+
+    .card {
+      background-color: var(--color-foggy-day);
+      padding: 20px;
+      width: max(405px, 28.125vw);
+      height: max(361px, 25.069vw);
+      text-align: left;
+      box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
+
+      .content {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  }
+}

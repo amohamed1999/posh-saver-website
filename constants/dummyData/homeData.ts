@@ -258,6 +258,30 @@ That Rewards. Luxury That Pays You Back.`,
   },
 ];
 
+
+const HowToRenewData={
+  title:"How to renew your membership?",
+  desc:"Posh Saver memberships can be renewed in two ways:",
+  content:[
+    {
+      id:1,
+      head:"Credit Limit Reached",
+      descriptoins1:"Each tier has a credit limit. Once you reach it, your membership pauses.",
+      descriptoins2:"To continue earning, simply renew instantly with a new activation code from your sponsor.",
+      descriptoins3:"Your new credit will be added to your existing Posh Saver wallet.",
+      descriptoins4:"Example: Gold Members have a £7,500 credit cap. After reaching it, reactivation is required to keep earning. "
+    },
+     {
+      id:2,
+      head:"Annual Renewal",
+      descriptoins1:"All memberships are valid for one year.",
+      descriptoins2:"Once the year ends, you’ll typically receive a new activation code from your original sponsor.",
+      descriptoins3:"Follow the same steps to rejoin and keep enjoying your benefits. ",
+    }
+  ]
+}
+
+
 export {
   mainBannerData,
   SavingsSpotlightData,
@@ -266,4 +290,5 @@ export {
   creditGloballyData,
   whereToRedeemData,
   aboutContent,
+  HowToRenewData,
 };
