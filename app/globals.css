@@ -13,11 +13,13 @@
   --color-grasshopper: #7e8a49;
   --color-cotton-field: #f2f0e9;
   --color-gold-rush: #c0ad7324;
+  --color-gold-rush3: #bf8039;
   --color-gold-rush-hover: #c0ad7340;
   --color-gold-rush-2: #c0ad73;
   --color-ginger-beer: #bf8139;
   --color-mushroom-risotto: #d8cec7;
   --color-white: #ffffff;
+  --color-Beige: #ebd9c5;
   --color-emptiness: #fcfcfc;
   --color-doctor: #f9f9f9;
   --color-beluga: #f1f1f1;
@@ -35,7 +37,10 @@
 
   /* typography */
   --font-roboto-40-semibold: normal normal 600 40px/40px Roboto, sans-serif;
+  --font-roboto-20-medium: normal normal 500 20px/20px Roboto, sans-serif;
+  --font-roboto-42-regular: normal normal 600 42px/42px Roboto, sans-serif;
   --font-roboto-35-semibold: normal normal 600 35px/35px Roboto, sans-serif;
+  --font-roboto-14-regular: normal normal 700 14px/14px Roboto, sans-serif;
   --font-bigshoulders-39-semibold:
     normal normal 600 39px/39px "BigShouldersText", sans-serif;
   --font-bigshoulders-45-semibold:
@@ -54,6 +59,8 @@
   --font-hugeicons-30-regular: normal normal 400 30px/30px "Huge Icons";
   --font-bigshoulders-29-semibold:
     normal normal 600 29px/29px "BigShouldersText", sans-serif;
+  --font-montserrat-20-semibold:
+    normal normal 600 20px/20px Montserrat, sans-serif;
   --font-montserrat-28-semibold:
     normal normal 600 28px/28px Montserrat, sans-serif;
   --font-bigshoulders-26-semibold:
@@ -86,6 +93,8 @@
     normal normal 400 18px/25.2px PoppinsRegular, sans-serif;
   --font-poppins-14-regular:
     normal normal 400 14px/25.2px PoppinsRegular, sans-serif;
+  --font-poppins-30-regular:
+    normal normal 400 30px/30px PoppinsRegular, sans-serif;
   --font-opensans-14-regular-wide:
     normal normal 400 14px/33px "OpenSans", sans-serif;
   --font-opensans-14-regular-tight:
@@ -96,7 +105,6 @@
     normal normal 500 14px/25.2px PoppinsMedium, sans-serif;
   --font-opensans-13-regular:
     normal normal 400 13px/23.4px "OpenSans", sans-serif;
-  --font-fontawesome-12-black: normal normal 900 12px/12px "Font Awesome 5 Free";
   --font-opensans-12-regular-wide:
     normal normal 400 12px/60px "OpenSans", sans-serif;
   --font-opensans-12-regular-medium:
@@ -106,6 +114,7 @@
   --font-opensans-12-regular:
     normal normal 400 12px/12px "OpenSans", sans-serif;
   --font-sans-10-regular: normal normal 400 10px / normal sans-serif;
+  --font-poppins-58-thin: normal normal 100 58px/58px PoppinsThin, sans-serif;
 
   /* border radii */
   --border-radius-1: 3px;
@@ -222,6 +231,9 @@ button {
 .goldRush2 {
   color: var(--color-gold-rush-2);
 }
+.goldRush3 {
+  color: var(--color-gold-rush3);
+}
 .gingerBeer {
   color: var(--color-ginger-beer);
 }
@@ -230,6 +242,9 @@ button {
 }
 .white {
   color: var(--color-white);
+}
+.Beige {
+  color: var(--color-Beige);
 }
 .emptiness {
   color: var(--color-emptiness);
@@ -320,6 +335,9 @@ button {
 .bgGoldRush2 {
   background-color: var(--color-gold-rush-2);
 }
+.bgGoldRush3 {
+  background-color: var(--color-gold-rush3);
+}
 .bgGingerBeer {
   background-color: var(--color-ginger-beer);
 }
@@ -328,6 +346,9 @@ button {
 }
 .bgWhite {
   background-color: var(--color-white);
+}
+.bgBeige {
+  background-color: var(--color-Beige);
 }
 .bgEmptiness {
   background-color: var(--color-emptiness);
