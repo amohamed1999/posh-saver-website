@@ -170,6 +170,15 @@ With Posh Saver, indulgence comes with a reward. Whether you’re shopping, dini
   ],
 };
 
+const WhenToRenew={
+  title:"When Does Posh Saver Membership End?",
+  descriptionsOne:"Once you reach the maximum eligible spend for your membership tier, your credit allocation will be complete. You may choose to purchase a new membership to continue earning credit.",
+  descriptionsTwo:"Each membership is valid for 12 months from the date of activation. You may renew your membership for another year to continue enjoying Posh Saver privileges. ",
+  titleTwo:"What happens to your credit after your membership expires?",
+  content:"Even if your membership expires, your earned credit does not expire. You can continue to use any remaining credit until it’s fully redeemed, regardless of your membership status."
+}
+
+
 export {
   mainBannerData,
   SavingsSpotlightData,
@@ -177,4 +186,5 @@ export {
   howItWorkData,
   creditGloballyData,
   whereToRedeemData,
+  WhenToRenew
 };
