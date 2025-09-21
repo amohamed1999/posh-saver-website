@@ -8,95 +8,73 @@
     padding-block: 10vh;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 30px;
 
     .description {
       width: 80%;
       margin-inline: auto;
     }
+  }
+}
 
-    .parent {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 80px;
-      padding-block: 40px;
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
 
-      .step {
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
+  .step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: max(255px, 17.708vw);
+    height: max(260px, 18.056vw);
+    padding: 25px;
 
-        .circle {
-          width: 130px;
-          height: 130px;
-          border: 2px solid #c0ad73;
-          border-radius: 50%;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-        }
-
-        .label {
-          position: absolute;
-          top: 5px;
-          right: 0;
-          padding: 8px 10px;
-          max-width: 200%;
-          border-radius: 20px;
-          background-color: #c0ad73;
-          color: #fff;
-          font-size: 12px;
-        }
-      }
-
-      .arrow {
-        width: 80px;
-        height: 1px;
-        background-color: #c0ad73;
-        position: relative;
-      }
-
-      .arrow::after {
-        content: "";
-        position: absolute;
-        right: 0;
-        top: 45%;
-        width: 10px;
-        height: 10px;
-        border-top: 1px solid #c0ad73;
-        border-right: 1px solid #c0ad73;
-        transform: translateY(-50%) rotate(45deg);
-      }
-    }
-
-    .parentContent {
-      display: flex;
-      justify-content: center;
-      gap: 65px;
-
-      .width {
-        max-width: 300px;
-      }
+    .text {
+      line-height: 1.6;
     }
   }
 }
 
+.arrow {
+  width: 80px;
+  height: 1px;
+  background-color: #c0ad73;
+  position: relative;
+  bottom: 50px;
+}
+
+.arrow::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  border-top: 1px solid #c0ad73;
+  border-right: 1px solid #c0ad73;
+  transform: translateY(-50%) rotate(45deg);
+}
+
 @media (max-width: 768px) {
-  .container {
-    height: 100%;
+  .steps {
+    flex-direction: column;
+    gap: 50px;
   }
 
   .arrow {
-    transform: rotate(90deg);
+    height: 60px;
+    width: 1px;
+    bottom: 0px;
   }
 
-  .parentContent {
-    flex-direction: column;
-  }
-
-  .parent {
-    flex-direction: column;
+  .arrow::after {
+    top: auto;
+    left: 50%;
+    right: auto;
+    bottom: 0;
+    transform: translateX(-50%) rotate(135deg);
   }
 }

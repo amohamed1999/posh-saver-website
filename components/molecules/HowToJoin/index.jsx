@@ -1,54 +1,60 @@
 import { howJoinData } from "@/constants/dummyData/homeData";
 import style from "./howJoin.module.css";
 import Text from "@/components/atoms/Text";
+import Icon from "@/components/atoms/Icon";
+
 function HowToJoin() {
   return (
-   <div className={style.howToJoin}>
-     <div className={style.container}>
-      <Text variant="roboto25Semibold" color="goldRush2">
-        {howJoinData?.title}
-      </Text>
-
-      <div className={style.description}>
-        <Text color="blackPearl5">
-          {howJoinData?.description}
+    <div className={style.howToJoin}>
+      <div className={style.container}>
+        <Text variant="roboto25Semibold" color="goldRush2">
+          {howJoinData?.title}
         </Text>
-      </div>
 
-      <div className={style.parent}>
-        <div className={style.step}>
-          <span className={style.label}>
-            <Text color="blackPearl5">Step 1</Text>
-          </span>
-          <div className={style.circle}>x</div>
+        <div className={style.description}>
+          <Text color="blackPearl5">{howJoinData?.description}</Text>
         </div>
 
-        <div className={style.arrow} />
+        <div className={style.steps}>
+          <div className={style.step}>
+            <Icon name="howToBecome1" size={130} />
+            <Text
+              variant="roboto16Regular"
+              color="blackPearl5"
+              className={style.text}
+            >
+              {howJoinData?.contentOne}
+            </Text>
+          </div>
 
-        <div className={style.step}>
-          <span className={style.label}>
-            <Text color="blackPearl5">Step 2</Text>
-          </span>
-          <div className={style.circle}>x</div>
+          <div className={style.arrow}></div>
+
+          <div className={style.step}>
+            <Icon name="howToBecome2" size={130} />
+            <Text
+              variant="roboto16Regular"
+              color="blackPearl5"
+              className={style.text}
+            >
+              {howJoinData?.contentTwo}
+            </Text>
+          </div>
+
+          <div className={style.arrow}></div>
+
+          <div className={style.step}>
+            <Icon name="howToBecome3" size={130} />
+            <Text
+              variant="roboto16Regular"
+              color="blackPearl5"
+              className={style.text}
+            >
+              {howJoinData?.contentThree}
+            </Text>
+          </div>
         </div>
-
-        <div className={style.arrow} />
-
-        <div className={style.step}>
-          <span className={style.label}>
-            <Text color="blackPearl5" >Step 3</Text>
-          </span>
-          <div className={style.circle}>x</div>
-        </div>
-      </div>
-
-      <div className={style.parentContent}>
-      <Text variant="roboto16Regular" color="blackPearl5" className={style.width}>{howJoinData?.contentOne}</Text>
-      <Text variant="roboto16Regular" color="blackPearl5" className={style.width}>{howJoinData?.contentTwo}</Text>
-      <Text variant="roboto16Regular" color="blackPearl5" className={style.width}>{howJoinData?.contentThree}</Text>
       </div>
     </div>
-   </div>
   );
 }
 
