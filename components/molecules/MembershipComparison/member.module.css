@@ -1,0 +1,19 @@
+.container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  background-color: var(--color-foggy-day);
+  padding: 70px 10px 10px 10px;
+
+.text{
+  padding-top: 70px;
+}
+
+  .image {
+
+    position: relative;
+    aspect-ratio: 8/9;
+  }
+}

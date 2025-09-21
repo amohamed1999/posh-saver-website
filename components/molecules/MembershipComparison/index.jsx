@@ -1,0 +1,24 @@
+import Text from "@/components/atoms/Text";
+import Image from "next/image";
+import style from "./member.module.css";
+function MembershipComparison() {
+  return (
+    <div className={style.container}>
+      <div className={style.text}>
+      <Text variant="helvetica30Regular" color="goldRush2">
+        Membership Comparison
+      </Text>
+      </div>
+      <div className={style.image}>
+        <Image
+          src="/assets/images/Membership-scaled.png"
+          alt="Banner"
+          fill
+          style={{ objectFit: "contain" }}
+        />
+      </div>
+    </div>
+  );
+}
+
+export default MembershipComparison;

@@ -10,6 +10,7 @@ type TextVariant =
   | "bigshoulders35Semibold"
   | "bigshoulders31Semibold"
   | "helvetica30Semibold"
+  | "helvetica30Regular"
   | "opensans30Regular"
   | "happyicons30Regular"
   | "hugeicons30Regular"
