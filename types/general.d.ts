@@ -25,6 +25,8 @@ type TextVariant =
   | "roboto20Semibold"
   | "roboto18Semibold"
   | "roboto20Regular"
+  | "roboto42Regular"
+  | "roboto14Regular"
   | "roboto20SemiboldAlt"
   | "opensans15Regular"
   | "roboto15Semibold"
