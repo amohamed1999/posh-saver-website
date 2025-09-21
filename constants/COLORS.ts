@@ -33,7 +33,6 @@ const COLORS = {
   black2: "#000000e6",
   black3: "#00000000",
   black4: "#000000",
-
 };
 
 export default COLORS;

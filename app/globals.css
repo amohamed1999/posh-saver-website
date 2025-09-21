@@ -13,7 +13,7 @@
   --color-grasshopper: #7e8a49;
   --color-cotton-field: #f2f0e9;
   --color-gold-rush: #c0ad7324;
-  --color-gold-rush3: #bf8039; 
+  --color-gold-rush3: #bf8039;
   --color-gold-rush-hover: #c0ad7340;
   --color-gold-rush-2: #c0ad73;
   --color-ginger-beer: #bf8139;
@@ -283,7 +283,6 @@ button {
 .black4 {
   color: var(--color-black-4);
 }
-
 
 /* background color classes */
 .bgMalibu {
