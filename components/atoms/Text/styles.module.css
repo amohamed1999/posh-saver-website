@@ -30,6 +30,9 @@
 .helvetica30Semibold {
   font: var(--font-helvetica-30-semibold);
 }
+.helvetica30Regular {
+  font: var(--font-helvetica-30-Regular);
+}
 .opensans30Regular {
   font: var(--font-opensans-30-regular);
 }
@@ -60,6 +63,9 @@
 .roboto25Semibold {
   font: var(--font-roboto-25-semibold);
 }
+.roboto16Regular {
+  font: var(--font-roboto-16-regular);
+}
 .opensans22Regular {
   font: var(--font-opensans-22-regular);
 }
@@ -71,6 +77,9 @@
 }
 .roboto20Regular {
   font: var(--font-roboto-20-regular);
+}
+.roboto14Regular {
+  font: var(--font-roboto-14-regular);
 }
 .roboto20SemiboldAlt {
   font: var(--font-roboto-20-semibold-alt);

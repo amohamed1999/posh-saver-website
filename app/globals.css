@@ -9,6 +9,7 @@
   --color-black-pearl-4: #122924ab;
   --color-black-pearl-5: #122924;
   --color-black-pearl-6: #102925;
+  --color-cool-gray: #7A7A7A;
   --color-foggy-day: #e4e4dc;
   --color-grasshopper: #7e8a49;
   --color-cotton-field: #f2f0e9;
@@ -48,6 +49,8 @@
     normal normal 600 31px/31px "BigShouldersText", sans-serif;
   --font-helvetica-30-semibold:
     normal normal 600 30px/54px Helvetica, sans-serif;
+  --font-helvetica-30-Regular:
+    normal normal 400 30px/30px Helvetica, sans-serif;
   --font-opensans-30-regular:
     normal normal 400 30px/30px "OpenSans", sans-serif;
   --font-happyicons-30-regular: normal normal 400 30px/30px "Happy Icons";
@@ -68,10 +71,12 @@
   --font-opensans-22-regular:
     normal normal 400 22px/22px "OpenSans", sans-serif;
   --font-roboto-18-semibold: normal normal 600 18px/18px Roboto, sans-serif;
+  --font-roboto-16-regular: normal normal 400 16px/16px Roboto, sans-serif;
   --font-roboto-20-semibold: normal normal 600 20px/20px Roboto, sans-serif;
   --font-roboto-20-regular: normal normal 400 20px/36px Roboto, sans-serif;
   --font-roboto-20-semibold-alt: normal normal 600 20px/20px Roboto, sans-serif;
   --font-roboto-15-semibold-alt: normal normal 600 15px/15px Roboto, sans-serif;
+  --font-roboto-14-regular: normal normal 400 14px/14px Roboto, sans-serif;
   --font-opensans-15-regular:
     normal normal 400 15px/27px "OpenSans", sans-serif;
   --font-roboto-15-semibold: normal normal 600 15px/20px Roboto, sans-serif;
@@ -237,6 +242,9 @@ button {
 .doctor {
   color: var(--color-doctor);
 }
+.coolGray {
+  color: var(--color-cool-gray);
+}
 .beluga {
   color: var(--color-beluga);
 }
@@ -334,6 +342,9 @@ button {
 }
 .bgDoctor {
   background-color: var(--color-doctor);
+}
+.bgCoolGray {
+  background-color: var(--color-cool-gray);
 }
 .bgBeluga {
   background-color: var(--color-beluga);
