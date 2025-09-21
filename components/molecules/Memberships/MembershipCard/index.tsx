@@ -14,59 +14,61 @@ const MembershipCard = ({
 }: MembershipCardProps) => {
   return (
     <div className={styles.container}>
-      <div className={styles.membershipCard}>
-        {/* Background Image */}
-        <div className={styles.backgroundImageContainer}>
-          <ImageAtom
-            src={backgroundImage}
-            alt={title}
-            width={280}
-            height={465}
-            objectFit="cover"
-            className={styles.backgroundImage}
-          />
-        </div>
+      <div className={styles.membershipCardContainer}>
+        <div className={styles.membershipCard}>
+          {/* Background Image */}
+          <div className={styles.backgroundImageContainer}>
+            <ImageAtom
+              src={backgroundImage}
+              alt={title}
+              width={280}
+              height={450}
+              objectFit="cover"
+              className={styles.backgroundImage}
+            />
+          </div>
 
-        {/* Content Overlay */}
-        <div className={styles.contentOverlay}>
-          <div className={styles.contentContainer}>
-            <div className={styles.textContainer}>
-              {/* Title */}
-              <div className={styles.titleContainer}>
-                <Text
-                  variant="roboto20Semibold"
-                  color="goldRush2"
-                  className={styles.title}
+          {/* Content Overlay */}
+          <div className={styles.contentOverlay}>
+            <div className={styles.contentContainer}>
+              <div className={styles.textContainer}>
+                {/* Title */}
+                <div className={styles.titleContainer}>
+                  <Text
+                    variant="roboto20Semibold"
+                    color="goldRush2"
+                    className={styles.title}
+                  >
+                    {title}
+                  </Text>
+                </div>
+
+                {/* Description */}
+                <div className={styles.descriptionContainer}>
+                  <Text
+                    variant="opensans14Regular"
+                    color="white"
+                    className={styles.description}
+                  >
+                    {description}
+                  </Text>
+                </div>
+
+                {/* Read More Button */}
+                <Link
+                  href={`/memberships/${title.toLowerCase()}`}
+                  className={styles.readMoreButton}
+                  type="button"
                 >
-                  {title}
-                </Text>
+                  <Text
+                    variant="roboto15Semibold"
+                    color="goldRush2"
+                    className={styles.readMoreText}
+                  >
+                    Read More..
+                  </Text>
+                </Link>
               </div>
-
-              {/* Description */}
-              <div className={styles.descriptionContainer}>
-                <Text
-                  variant="opensans14Regular"
-                  color="white"
-                  className={styles.description}
-                >
-                  {description}
-                </Text>
-              </div>
-
-              {/* Read More Button */}
-              <Link
-                href={`/memberships/${title.toLowerCase()}`}
-                className={styles.readMoreButton}
-                type="button"
-              >
-                <Text
-                  variant="roboto15Semibold"
-                  color="goldRush2"
-                  className={styles.readMoreText}
-                >
-                  Read More..
-                </Text>
-              </Link>
             </div>
           </div>
         </div>
