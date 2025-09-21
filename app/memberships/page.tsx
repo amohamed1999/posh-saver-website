@@ -5,7 +5,7 @@ import styles from "./styles.module.css";
 
 export default function MembershipsPage() {
   return (
-    <main className={styles.membershipsPage}>
+    <>
       {/* Header Section */}
       <section className={styles.headerSection}>
         <div className={styles.titleContainer}>
@@ -29,11 +29,12 @@ export default function MembershipsPage() {
                 description={tier.description}
                 backgroundImage={tier.backgroundImage}
                 price={tier.price}
+                slug={tier.slug}
               />
             </div>
           ))}
         </div>
       </section>
-    </main>
+    </>
   );
 }

@@ -42,6 +42,9 @@
 .bigshoulders29Semibold {
   font: var(--font-bigshoulders-29-semibold);
 }
+.montserrat20Semibold {
+  font: var(--font-montserrat-20-semibold);
+}
 .montserrat28Semibold {
   font: var(--font-montserrat-28-semibold);
 }
@@ -140,4 +143,7 @@
 }
 .roboto20Medium {
   font: var(--font-roboto-20-medium);
+}
+.poppins58Thin {
+  font: var(--font-poppins-58-thin);
 }

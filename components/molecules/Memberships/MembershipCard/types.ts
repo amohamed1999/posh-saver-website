@@ -3,4 +3,5 @@ export interface MembershipCardProps {
   description: string;
   backgroundImage: string;
   price: number;
+  slug: string;
 }

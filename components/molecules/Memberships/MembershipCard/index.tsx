@@ -11,6 +11,7 @@ const MembershipCard = ({
   description,
   backgroundImage,
   price,
+  slug,
 }: MembershipCardProps) => {
   return (
     <div className={styles.container}>
@@ -56,7 +57,7 @@ const MembershipCard = ({
 
                 {/* Read More Button */}
                 <Link
-                  href={`/memberships/${title.toLowerCase()}`}
+                  href={`/memberships/${slug}`}
                   className={styles.readMoreButton}
                   type="button"
                 >
@@ -87,10 +88,7 @@ const MembershipCard = ({
         }).format(price)}
       </Text>
 
-      <Link
-        href={`/memberships/${title.toLowerCase()}`}
-        className={styles.bottomText}
-      >
+      <Link href={`/memberships/${slug}`} className={styles.bottomText}>
         <Text variant="roboto20Medium" color="blackPearl5">
           Compare
         </Text>
