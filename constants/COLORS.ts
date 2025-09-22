@@ -17,6 +17,7 @@ const COLORS = {
   goldRush3: "#bf8039",
   Beige: "#ebd9c5",
   gingerBeer: "#bf8139",
+  goldenOlive: "#b79f5b",
   mushroomRisotto: "#d8cec7",
   white: "#ffffff",
   emptiness: "#fcfcfc",

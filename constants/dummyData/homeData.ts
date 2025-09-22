@@ -258,6 +258,126 @@ That Rewards. Luxury That Pays You Back.`,
   },
 ];
 
+
+
+const whereRedeemdata = {
+  header: {
+    title: "Where To Redeem Your Posh Saver Credit",
+    subtitle:
+      "Use your Posh Saver Credit to cover up to 25% of the total cost when booking or buying a wide range of premium products and services you love — anywhere in the world, anytime you choose.",
+  },
+  cards: [
+    {
+      img: "/assets/images/1.jpg",
+      title: "Refundable Hotels",
+      text: "Enjoy access to thousands of hotels around the globe — from opulent 5-star city landmarks to charming 2-star hideaways. Whether you're booking a weekend retreat or a multi-country adventure, your credit applies to any city, any country, any brand. All hotel bookings must be refundable, giving you the flexibility you deserve.",
+    },
+    {
+      img: "/assets/images/2.jpg",
+      title: "Attractions",
+      text: "Dive into iconic destinations and thrilling points of interest across every continent. Whether it's the Eiffel Tower in Paris or Table Mountain in Cape Town, your Posh Saver credit helps you explore the best with style and ease.",
+    },
+    {
+      img: "/assets/images/3.jpg",
+      title: "Activities",
+      text: "Turn ordinary days into extraordinary memories. Book anything from guided food tours in Bangkok, desert safaris in Dubai, to snowmobile adventures in Iceland — and enjoy up to 25% off via your member credit.",
+    },
+     {
+      img: "/assets/images/4.jpg",
+      title: "Museums",
+      text: "Feed your curiosity and culture at hundreds of celebrated museums around the world. Whether you're admiring ancient artifacts in Cairo or modern installations in Tokyo, your credit unlocks artistic and educational immersion.",
+    },
+     {
+      img: "/assets/images/5.jpg",
+      title: "Experiences",
+      text: "From private yacht charters to hot air balloon rides over Tuscany — access bespoke experiences curated for unforgettable impact. Your credit goes toward moments money can't always buy, now within reach.",
+    },
+     {
+      img: "/assets/images/6.jpg",
+      title: "Theme Parks",
+      text: "Thrill-seekers and family adventurers alike can enjoy famous parks like Universal Studios, LEGOLAND, or Ferrari World Abu Dhabi. Use your Posh Saver credit to make the fun more affordable without compromising the thrill.",
+    },
+     {
+      img: "/assets/images/7.jpg",
+      title: "Cinemas",
+      text: "Take in new releases, indie gems, or film festivals at cinemas worldwide. Whether it’s a luxury screening room in London or a vibrant local theatre in Rio, your credit makes movie nights extra special.",
+    },
+     {
+      img: "/assets/images/8.jpg",
+      title: "Concerts",
+      text: "Reserve your spot at electrifying performances across genres and continents — from sold-out stadium shows to acoustic sets in intimate venues. Your credit helps you amplify your social calendar without the stress.",
+    },
+     {
+      img: "/assets/images/9.jpg",
+      title: "Comedy Shows",
+      text: "Laugh it off with stand-up acts and comedy revues worldwide. Whether it’s a local improv group or a major Netflix-name comedian, Posh Saver credit gets you in with ease.",
+    },
+     {
+      img: "/assets/images/10.jpg",
+      title: "Musicals",
+      text: "Feel the magic of Broadway and West End masterpieces, or explore touring productions around the world. Whether classic or contemporary, your credit helps bring the theatre to life.",
+    },
+     {
+      img: "/assets/images/11.jpg",
+      title: "Theatre",
+      text: "From Shakespeare to avant-garde fringe performances, enjoy authentic storytelling in historic venues or modern studios. It’s a passport to performance — with up to 25% covered by your credit.",
+    },
+     {
+      img: "/assets/images/12.jpg",
+      title: "Galleries",
+      text: "Explore curated visual art spaces, including contemporary galleries, photography exhibitions, and international biennales. Posh Saver lets you experience high culture at a more accessible price.",
+    },
+  ],
+};
+
+const whereRedeemDataTwo={
+  header:{
+    subtitle:"Use your reward credit to cover up to 10% of the booking value across an exciting array of premium experiences worldwide."
+  },
+  cards:[
+    {
+      img: "/assets/images/2-1.jpg",
+      title: "Flights",
+      text: "Access competitive rates on international and domestic flights across major carriers and budget airlines alike. Whether you're booking economy, business class, or first-class seats, your Posh Saver credit applies to bookings made in any destination, any time.",
+    },
+     {
+      img: "/assets/images/2-2.jpg",
+      title: "Trains",
+      text: "Enjoy scenic or high-speed rail travel across continents — from Japan’s Shinkansen to Europe’s Eurostar and beyond. Use your credit toward smooth, stylish, and sustainable travel options.",
+    },
+     {
+      img: "/assets/images/2-3.jpg",
+      title: "Cruises",
+      text: "Set sail on luxurious voyages from the Mediterranean to the Caribbean. Whether you're looking for a short sea escape or a multi-country cruise, your credit adds value to the experience onboard",
+    },
+    {
+      img: "/assets/images/2-4.jpg",
+      title: "Ferries",
+      text: "Cover everyday commutes or leisure crossings with ease. From Greek island hoppers to UK-based ferry services, apply your credit toward efficient and scenic coastal connections.",
+    },
+    {
+      img: "/assets/images/2-5.jpg",
+      title: "Sport Tickets",
+      text: "Witness iconic matches and major tournaments live. Redeem your credit for access to football showdowns, tennis finals, Grand Prix races, and more — premium entertainment with a rewarding twist.",
+    },
+     {
+      img: "/assets/images/2-6.jpg",
+      title: "Spas",
+      text: "Treat yourself to rejuvenation. Book serene spa experiences, therapeutic massages, or full-day wellness retreats across global locations. Your credit supports calm, clarity, and recovery.",
+    },
+     {
+      img: "/assets/images/2-7.jpg",
+      title: "Gift Cards (available online)",
+      text: "Shop smarter by applying your credit toward digital gift cards from select premium retailers. Whether it’s fashion, tech, or dining, this option gives flexibility with style.",
+    },
+     {
+      img: "/assets/images/2-8.jpg",
+      title: "Games",
+      text: "Enjoy immersive gaming experiences with discounts on digital games, interactive platforms, or mobile entertainment. Your credit can be used toward select titles and subscriptions.",
+    },
+  ]
+}
+
 export {
   mainBannerData,
   SavingsSpotlightData,
@@ -266,4 +386,6 @@ export {
   creditGloballyData,
   whereToRedeemData,
   aboutContent,
+  whereRedeemdata,
+  whereRedeemDataTwo
 };
