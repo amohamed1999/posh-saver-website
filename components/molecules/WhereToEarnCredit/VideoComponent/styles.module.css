@@ -1,0 +1,22 @@
+.videoContainer {
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.textPargraph {
+  font-size: 10px;
+  color: #7a7a7a;
+  line-height: 18px;
+  font-weight: 400;
+}
+.textContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
