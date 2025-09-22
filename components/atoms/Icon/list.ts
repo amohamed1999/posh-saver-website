@@ -1,39 +1,59 @@
 import angleDownGold from "@/public/assets/icons/angleDownGold.svg";
-import close from "@/public/assets/icons/close.svg";
-import file from "@/public/assets/icons/file.svg";
-import globe from "@/public/assets/icons/globe.svg";
-import menu from "@/public/assets/icons/menu.svg";
-import next from "@/public/assets/icons/next.svg";
-import vercel from "@/public/assets/icons/vercel.svg";
-import window from "@/public/assets/icons/window.svg";
-import hotel from "@/public/assets/icons/hotel.svg";
-import flight from "@/public/assets/icons/flight.svg";
-import train from "@/public/assets/icons/train.svg";
-import sport from "@/public/assets/icons/sport.svg";
-import themepark from "@/public/assets/icons/themepark.svg";
-import cruise from "@/public/assets/icons/cruise.svg";
-import musical from "@/public/assets/icons/musical.svg";
 import attraction from "@/public/assets/icons/attraction.svg";
+import attractions from "@/public/assets/icons/attractions.svg";
+import close from "@/public/assets/icons/close.svg";
+import cruise from "@/public/assets/icons/cruise.svg";
+import entertainment from "@/public/assets/icons/entertainment.svg";
+import file from "@/public/assets/icons/file.svg";
+import flight from "@/public/assets/icons/flight.svg";
+import globe from "@/public/assets/icons/globe.svg";
+import hotel from "@/public/assets/icons/hotel.svg";
+import menu from "@/public/assets/icons/menu.svg";
+import musical from "@/public/assets/icons/musical.svg";
+import next from "@/public/assets/icons/next.svg";
+import shopping_dining from "@/public/assets/icons/shopping-dining.svg";
 import shopping from "@/public/assets/icons/shopping.svg";
+import sport from "@/public/assets/icons/sport.svg";
+import step1 from "@/public/assets/icons/step1.svg";
+import step2 from "@/public/assets/icons/step2.svg";
+import step3 from "@/public/assets/icons/step3.svg";
+import step4 from "@/public/assets/icons/step4.svg";
+import step5 from "@/public/assets/icons/step5.svg";
+import theme_park from "@/public/assets/icons/theme-park.svg";
+import themepark from "@/public/assets/icons/themepark.svg";
+import train from "@/public/assets/icons/train.svg";
+import vercel from "@/public/assets/icons/vercel.svg";
+import whatsApp from "@/public/assets/icons/whatsApp.svg";
+import window from "@/public/assets/icons/window.svg";
 
 const iconList = {
   angleDownGold: angleDownGold,
-  close: close,
-  file: file,
-  globe: globe,
-  menu: menu,
-  next: next,
-  vercel: vercel,
-  window: window,
-  hotel: hotel,
-  flight: flight,
-  train: train,
-  sport: sport,
-  themepark: themepark,
-  cruise: cruise,
-  musical: musical,
   attraction: attraction,
+  attractions: attractions,
+  close: close,
+  cruise: cruise,
+  entertainment: entertainment,
+  file: file,
+  flight: flight,
+  globe: globe,
+  hotel: hotel,
+  menu: menu,
+  musical: musical,
+  next: next,
+  shoppingDining: shopping_dining,
   shopping: shopping,
+  sport: sport,
+  step1: step1,
+  step2: step2,
+  step3: step3,
+  step4: step4,
+  step5: step5,
+  themePark: theme_park,
+  themepark: themepark,
+  train: train,
+  vercel: vercel,
+  whatsApp: whatsApp,
+  window: window,
 };
 
 export default iconList;
