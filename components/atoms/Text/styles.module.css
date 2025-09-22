@@ -84,6 +84,9 @@
 .roboto42Regular {
   font: var(--font-roboto-42-regular);
 }
+.robotoslab16Regular {
+  font: var(--font-robotoslab-16-regular);
+}
 .roboto14Regular {
   font: var(--font-roboto-14-regular);
 }

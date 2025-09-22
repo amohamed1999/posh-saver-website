@@ -17,7 +17,7 @@ import attraction from "@/public/assets/icons/attraction.svg";
 import shopping from "@/public/assets/icons/shopping.svg";
 import howToBecome1 from "@/public/assets/icons/how-to-become1.svg"
 import howToBecome2 from "@/public/assets/icons/how-to-become2.svg"
-import howToBecome3 from "@/public/assets/icons/how-to-becom3.svg"
+import howToBecome3 from "@/public/assets/icons/how-to-become3.svg"
 
 const iconList = {
   angleDownGold: angleDownGold,

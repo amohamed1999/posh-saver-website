@@ -18,39 +18,47 @@ function HowToJoin() {
         <div className={style.steps}>
           <div className={style.step}>
             <Icon name="howToBecome1" size={130} />
+            <div className={style.descc}>
             <Text
-              variant="roboto16Regular"
+              variant="robotoslab16Regular"
               color="blackPearl5"
               className={style.text}
             >
               {howJoinData?.contentOne}
             </Text>
+            </div>
           </div>
 
-          <div className={style.arrow}></div>
+          
 
           <div className={style.step}>
+            <div className={style.arrow}></div>
             <Icon name="howToBecome2" size={130} />
-            <Text
-              variant="roboto16Regular"
-              color="blackPearl5"
-              className={style.text}
-            >
-              {howJoinData?.contentTwo}
-            </Text>
+            <div className={style.descc}>
+              <Text
+                variant="robotoslab16Regular"
+                color="blackPearl5"
+                className={style.text}
+              >
+                {howJoinData?.contentTwo}
+              </Text>
+            </div>
           </div>
 
-          <div className={style.arrow}></div>
+          
 
           <div className={style.step}>
+            <div className={style.arrow}></div>
             <Icon name="howToBecome3" size={130} />
-            <Text
-              variant="roboto16Regular"
+           <div className={style.descc}>
+             <Text
+              variant="robotoslab16Regular"
               color="blackPearl5"
               className={style.text}
             >
               {howJoinData?.contentThree}
             </Text>
+           </div>
           </div>
         </div>
       </div>

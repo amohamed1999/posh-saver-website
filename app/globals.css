@@ -72,6 +72,8 @@
     normal normal 600 36px/62.5px "RobotoSlab", sans-serif;
   --font-robotoslab-25-semibold:
     normal normal 600 25px/62.5px "RobotoSlab", sans-serif;
+  --font-robotoslab-16-regular:
+    normal normal 400 16px/16px "RobotoSlab", sans-serif;
   --font-roboto-69-semibold: normal normal 600 69px/69px Roboto, sans-serif;
   --font-roboto-28-semibold: normal normal 600 28px/28px Roboto, sans-serif;
   --font-roboto-25-semibold: normal normal 600 25px/25px Roboto, sans-serif;
