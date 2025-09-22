@@ -1,4 +1,4 @@
-import style from "./whenRenew.module.css"
+import style from "./style.module.css"
 import Text from "@/components/atoms/Text";
 import { WhenToRenew } from "@/constants/dummyData/homeData";
 function WhenToRenewCom() {
