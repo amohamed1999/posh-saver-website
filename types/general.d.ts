@@ -15,6 +15,7 @@ type TextVariant =
   | "happyicons30Regular"
   | "hugeicons30Regular"
   | "bigshoulders29Semibold"
+  | "montserrat20Semibold"
   | "montserrat28Semibold"
   | "bigshoulders26Semibold"
   | "robotoslab36Semibold"
@@ -28,6 +29,8 @@ type TextVariant =
   | "roboto15Regular"
   | "roboto14Regular"
   | "roboto20Regular"
+  | "roboto42Regular"
+  | "roboto14Regular"
   | "roboto20SemiboldAlt"
   | "opensans15Regular"
   | "roboto15Semibold"
@@ -48,4 +51,7 @@ type TextVariant =
   | "opensans12RegularMedium"
   | "opensans12RegularTight"
   | "opensans12Regular"
-  | "sans10Regular";
+  | "sans10Regular"
+  | "poppins30Regular"
+  | "roboto20Medium"
+  | "poppins58Thin";

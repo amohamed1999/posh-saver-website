@@ -39,6 +39,12 @@ const PoppinsMedium = localFont({
   display: "swap",
 });
 
+const PoppinsThin = localFont({
+  src: "../public/fonts/Poppins/Poppins-Thin.ttf",
+  variable: "--font-PoppinsThin",
+  display: "swap",
+});
+
 const Montserrat = localFont({
   src: "../public/fonts/Montserrat/Montserrat-VariableFont_wght.ttf",
   variable: "--font-Montserrat",
@@ -78,7 +84,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${OpenSans.variable} ${BigShouldersText.variable} ${Roboto.variable} ${RobotoSlab.variable} ${PoppinsRegular.variable} ${PoppinsMedium.variable} ${Montserrat.variable}`}
+        className={`${OpenSans.variable} ${BigShouldersText.variable} ${Roboto.variable} ${RobotoSlab.variable} ${PoppinsRegular.variable} ${PoppinsMedium.variable} ${PoppinsThin.variable} ${Montserrat.variable}`}
       >
         <Header />
         {children}
