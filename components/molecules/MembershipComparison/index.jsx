@@ -1,6 +1,6 @@
 import Text from "@/components/atoms/Text";
 import Image from "next/image";
-import style from "./member.module.css";
+import style from "./style.module.css";
 function MembershipComparison() {
   return (
     <div className={style.container}>
