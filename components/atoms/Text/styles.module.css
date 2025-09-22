@@ -93,6 +93,9 @@
 .roboto15SemiboldAlt {
   font: var(--font-roboto-15-semibold-alt);
 }
+.roboto15Regular {
+  font: var(--font-roboto-15-regular);
+}
 .opensans14Regular {
   font: var(--font-opensans-14-regular);
 }

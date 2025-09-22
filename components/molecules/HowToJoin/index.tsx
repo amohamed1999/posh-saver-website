@@ -1,5 +1,5 @@
 import { howJoinData } from "@/constants/dummyData/homeData";
-import style from "./howJoin.module.css";
+import style from "./style.module.css";
 import Text from "@/components/atoms/Text";
 import Icon from "@/components/atoms/Icon";
 
@@ -12,7 +12,7 @@ function HowToJoin() {
         </Text>
 
         <div className={style.description}>
-          <Text color="blackPearl5">{howJoinData?.description}</Text>
+          <Text color="blackPearl5" variant="roboto15Regular">{howJoinData?.description}</Text>
         </div>
 
         <div className={style.steps}>
