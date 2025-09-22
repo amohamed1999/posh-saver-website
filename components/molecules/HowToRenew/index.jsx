@@ -20,7 +20,7 @@ function HowToRenew() {
         {HowToRenewData?.content?.map((item) => {
           return (
             <div className={style.card} key={item.id}>
-              <h3>
+              <h3 className={style.header}>
                 <Text varinet="roboto20Semibold" color="blackPearl5">
                   {item.head}
                 </Text>
