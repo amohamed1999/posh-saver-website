@@ -6,6 +6,7 @@ import Image from "next/image";
 const HowItWork = () => {
   return (
     <div
+      id="works"
       className={`${styles.mainContainer}`}
       style={{
         backgroundImage: `url(${howItWorkData.coverImage})`,

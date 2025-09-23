@@ -445,7 +445,7 @@ const redemptionExampleData = {
     "4- Get Your Confirmation: Once payment is complete, we’ll send your booking confirmation.",
   content7:
     "5- Remaining Credit: Your wallet still has £500 left — ready for your next experience.",
-}
+};
 const whenToRedeemData = {
   title: "When to Redeem?",
   contentOne: `Simply collect and submit your receipts at the end of each calendar month.

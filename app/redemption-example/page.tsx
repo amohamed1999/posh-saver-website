@@ -1,10 +1,10 @@
-import RedemptionExample from "@/components/molecules/RedemptionExample"
+import RedemptionExample from "@/components/molecules/RedemptionExample";
 function redemptionExample() {
   return (
-  <main>
-    <RedemptionExample/>
-  </main>
-  )
+    <main>
+      <RedemptionExample />
+    </main>
+  );
 }
 
-export default redemptionExample
+export default redemptionExample;

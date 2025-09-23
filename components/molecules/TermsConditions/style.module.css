@@ -1,15 +1,16 @@
 .section {
-  background-color: var(--color-foggy-day);
   padding-top: 50px;
   padding-bottom: 20px;
+  background-color: var(--color-foggy-day);
 
   .container {
-    max-width: 900px;
-    width: 100%;
-    margin-inline: auto;
     display: flex;
     flex-direction: column;
     gap: 20px;
+
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
 
     .text {
       line-height: 1.8;
