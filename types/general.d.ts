@@ -54,6 +54,7 @@ type TextVariant =
   | "opensans12RegularTight"
   | "opensans12Regular"
   | "sans10Regular"
+  | "roboto23Semibold"
   | "poppins30Regular"
   | "poppins36Semibold"
   | "poppins20Regular"
