@@ -1,0 +1,25 @@
+.container {
+  background-color: var(--color-foggy-day);
+  height: 600px;
+
+  .parent {
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 70px;
+    gap: 20px;
+
+    .text {
+      line-height: 1.8;
+    }
+  }
+}
+
+@media (min-width: 576px) and (max-width: 991px) {
+  .container {
+    height: 100vh;
+  }
+}

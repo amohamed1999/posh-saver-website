@@ -1,0 +1,37 @@
+.container {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+  justify-content: center;
+
+  max-width: 1140px;
+  margin: 60px auto 0 auto;
+  padding: 0 10px;
+}
+
+.imageWoman {
+  flex: 0 0 45%;
+
+  object-fit: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.paragraph {
+  line-height: 25px;
+  white-space: pre-line;
+}
+
+.aboutContent {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .imageWoman {
+    display: none;
+  }
+}

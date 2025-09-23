@@ -1,0 +1,35 @@
+.container {
+  background-color: #e4e4dc;
+  padding-top: 80px;
+}
+.heading {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.containerCard {
+  width: 100%;
+  max-width: 768px;
+  margin: 0 auto;
+  display: flex;
+  padding: 10px;
+  gap: 20px;
+}
+@media screen and (max-width: 768px) {
+  .containerCard {
+    flex-direction: column;
+  }
+  .Cards:last-child {
+    margin-top: 0px !important;
+  }
+}
+.Cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.Cards:last-child {
+  margin-top: 100px;
+}

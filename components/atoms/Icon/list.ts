@@ -1,3 +1,4 @@
+import about from "@/public/assets/icons/about.svg";
 import angleDownGold from "@/public/assets/icons/angleDownGold.svg";
 import attraction from "@/public/assets/icons/attraction.svg";
 import attractions from "@/public/assets/icons/attractions.svg";
@@ -8,6 +9,16 @@ import file from "@/public/assets/icons/file.svg";
 import flight from "@/public/assets/icons/flight.svg";
 import globe from "@/public/assets/icons/globe.svg";
 import hotel from "@/public/assets/icons/hotel.svg";
+import how_to_become1 from "@/public/assets/icons/how-to-become1.svg";
+import how_to_become2 from "@/public/assets/icons/how-to-become2.svg";
+import how_to_become3 from "@/public/assets/icons/how-to-become3.svg";
+import how_to_earn_credit_1 from "@/public/assets/icons/how-to-earn-credit-1.svg";
+import how_to_earn_credit_2 from "@/public/assets/icons/how-to-earn-credit-2.svg";
+import how_to_earn_credit_3 from "@/public/assets/icons/how-to-earn-credit-3.svg";
+import how_to_earn_credit_4 from "@/public/assets/icons/how-to-earn-credit-4.svg";
+import how_to_earn_credit_arrow from "@/public/assets/icons/how-to-earn-credit-arrow.svg";
+import howToRedeem1 from "@/public/assets/icons/howToRedeem1.svg";
+import howToRedeem4 from "@/public/assets/icons/howToRedeem4.svg";
 import menu from "@/public/assets/icons/menu.svg";
 import musical from "@/public/assets/icons/musical.svg";
 import next from "@/public/assets/icons/next.svg";
@@ -24,9 +35,13 @@ import themepark from "@/public/assets/icons/themepark.svg";
 import train from "@/public/assets/icons/train.svg";
 import vercel from "@/public/assets/icons/vercel.svg";
 import whatsApp from "@/public/assets/icons/whatsApp.svg";
+import whenToReceiveCredit2 from "@/public/assets/icons/whenToReceiveCredit2.svg";
+import whenToReceiveCredit3 from "@/public/assets/icons/whenToReceiveCredit3.svg";
+import whenToReceiveCredit4 from "@/public/assets/icons/whenToReceiveCredit4.svg";
 import window from "@/public/assets/icons/window.svg";
 
 const iconList = {
+  about: about,
   angleDownGold: angleDownGold,
   attraction: attraction,
   attractions: attractions,
@@ -37,6 +52,16 @@ const iconList = {
   flight: flight,
   globe: globe,
   hotel: hotel,
+  howToBecome1: how_to_become1,
+  howToBecome2: how_to_become2,
+  howToBecome3: how_to_become3,
+  howToEarnCredit1: how_to_earn_credit_1,
+  howToEarnCredit2: how_to_earn_credit_2,
+  howToEarnCredit3: how_to_earn_credit_3,
+  howToEarnCredit4: how_to_earn_credit_4,
+  howToEarnCreditArrow: how_to_earn_credit_arrow,
+  howToRedeem1: howToRedeem1,
+  howToRedeem4: howToRedeem4,
   menu: menu,
   musical: musical,
   next: next,
@@ -53,6 +78,9 @@ const iconList = {
   train: train,
   vercel: vercel,
   whatsApp: whatsApp,
+  whenToReceiveCredit2: whenToReceiveCredit2,
+  whenToReceiveCredit3: whenToReceiveCredit3,
+  whenToReceiveCredit4: whenToReceiveCredit4,
   window: window,
 };
 

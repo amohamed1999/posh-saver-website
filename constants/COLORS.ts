@@ -8,13 +8,18 @@ const COLORS = {
   blackPearl4: "#122924ab",
   blackPearl5: "#122924",
   blackPearl6: "#102925",
+  coolGray: "#7A7A7A",
   foggyDay: "#e4e4dc",
   grasshopper: "#7e8a49",
   cottonField: "#f2f0e9",
   goldRush: "#c0ad7324",
   goldRushHover: "#c0ad7340",
   goldRush2: "#c0ad73",
+  goldRush3: "#bf8039",
+  Beige: "#ebd9c5",
+  mediumGray: "#7A7A7A",
   gingerBeer: "#bf8139",
+  goldenOlive: "#b79f5b",
   mushroomRisotto: "#d8cec7",
   white: "#ffffff",
   emptiness: "#fcfcfc",
@@ -31,6 +36,7 @@ const COLORS = {
   black2: "#000000e6",
   black3: "#00000000",
   black4: "#000000",
+  gray: "#7A7A7A",
 };
 
 export default COLORS;
