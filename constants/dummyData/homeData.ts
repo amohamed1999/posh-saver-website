@@ -426,6 +426,14 @@ const HowToRenewData = {
   ],
 };
 
+const whenToRedeemData = {
+  title: "When to Redeem?",
+  contentOne: `Simply collect and submit your receipts at the end of each calendar month.
+Your 25% credit — based on the total value of eligible receipts — will be added to your wallet by the 15th of the following month. `,
+  contentTwo:
+    "New credit is added to your wallet on the 15th of each month, giving you 25% of the total value of your submitted receipts from the previous month. You can redeem your credit immediately — anytime, anywhere.",
+};
+
 export {
   mainBannerData,
   SavingsSpotlightData,
@@ -439,4 +447,5 @@ export {
   whereRedeemdata,
   whereRedeemDataTwo,
   HowToRenewData,
+  whenToRedeemData,
 };
