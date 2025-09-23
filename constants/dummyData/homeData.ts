@@ -170,6 +170,18 @@ With Posh Saver, indulgence comes with a reward. Whether you’re shopping, dini
   ],
 };
 
+const howJoinData = {
+  title: "How to Become a Posh Saver Member?",
+  description: `Posh Saver is by invitation only, offered exclusively through our trusted partner network — including mobile providers, banks, payment card issuers, and select companies. Eligible customers and employees receive a Posh Saver Invitation Code as part of loyalty and retention programs.`,
+  contentOne:
+    "Click Join Now, select your invited membership tier, complete the registration form, and enter your unique invitation code.",
+  contentTwo:
+    "Submit your shopping and dining invoices via WhatsApp to +44 7939 999882, at your convenience — daily, weekly, or monthly.",
+  contentThree:
+    "Use the same WhatsApp number to redeem your earned credit at eligible merchants worldwide.",
+};
+
+
 const aboutContent = [
   {
     id: 1,
@@ -265,5 +277,6 @@ export {
   howItWorkData,
   creditGloballyData,
   whereToRedeemData,
+  howJoinData,
   aboutContent,
 };
