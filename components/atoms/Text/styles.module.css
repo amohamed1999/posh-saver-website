@@ -123,11 +123,17 @@
 .poppins18Regular {
   font: var(--font-poppins-18-regular);
 }
+.poppins20Regular {
+  font: var(--font-poppins-20-regular);
+}
 .poppins14Regular {
   font: var(--font-poppins-14-regular);
 }
 .poppins30Regular {
   font: var(--font-poppins-30-regular);
+}
+.poppins36Semibold {
+  font: var(--font-poppins-36-semibold);
 }
 .opensans14RegularWide {
   font: var(--font-opensans-14-regular-wide);

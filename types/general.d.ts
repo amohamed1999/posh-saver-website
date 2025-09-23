@@ -54,6 +54,8 @@ type TextVariant =
   | "opensans12Regular"
   | "sans10Regular"
   | "poppins30Regular"
+  | "poppins36Semibold"
+  | "poppins20Regular"
   | "roboto20Medium"
   | "poppins58Thin"
   | "roboto23Semibold";

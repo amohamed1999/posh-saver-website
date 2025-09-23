@@ -10,3 +10,4 @@
 - /how-when-to-renew-your-membership
 - /how-to-earn-credit
 - /where-to-earn-credit
+- /where-you-can-redeem

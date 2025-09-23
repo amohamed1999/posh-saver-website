@@ -19,6 +19,7 @@ const COLORS = {
   Beige: "#ebd9c5",
   mediumGray: "#7A7A7A",
   gingerBeer: "#bf8139",
+  goldenOlive: "#b79f5b",
   mushroomRisotto: "#d8cec7",
   white: "#ffffff",
   emptiness: "#fcfcfc",
