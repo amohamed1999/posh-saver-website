@@ -426,6 +426,27 @@ const HowToRenewData = {
   ],
 };
 
+const redemptionExampleData = {
+  title: "Example: Using Your Posh Saver Credit",
+  descriptions:
+    "Let’s say you’ve sent invoices totaling £4,000, and now have £1,000 credit in your Posh Saver wallet (that’s 25% of the invoice value).",
+  descriptions2:
+    "You find a hotel stay priced at £2,000 on Booking.com or Expedia.com..",
+  head: "Step-by-Step:",
+  content1:
+    "1- Send Us the Details: Share a screenshot of the hotel listing — including the price and stay details — via WhatsApp at +44 7939 999882.",
+  content2:
+    "2- Receive a Quotation: We’ll send a quote showing your credit usage:",
+  content3: "25% of £2,000 = £500 can be covered using your wallet",
+  content4: "You pay £2,000 – £500 = £1,500",
+  content5:
+    "3- Secure Your Payment: Click the secure payment link provided in the quotation. Enter your card details to pay the remaining £1,500.",
+  content6:
+    "4- Get Your Confirmation: Once payment is complete, we’ll send your booking confirmation.",
+  content7:
+    "5- Remaining Credit: Your wallet still has £500 left — ready for your next experience.",
+};
+
 export {
   mainBannerData,
   SavingsSpotlightData,
@@ -439,4 +460,5 @@ export {
   whereRedeemdata,
   whereRedeemDataTwo,
   HowToRenewData,
+  redemptionExampleData,
 };
