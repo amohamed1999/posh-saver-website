@@ -446,6 +446,23 @@ const redemptionExampleData = {
   content7:
     "5- Remaining Credit: Your wallet still has £500 left — ready for your next experience.",
 };
+
+const ReceiptsNotAcceptedData = {
+  title: "Receipts That Will Not Be Accepted",
+  content: [
+    "1- Alcoholic Beverages: Alcohol must be listed separately from food and non-alcoholic items — otherwise, the entire receipt will be rejected.",
+    "2- Tobacco Products: Tobacco must be listed separately from food — otherwise, the entire receipt will be rejected.",
+    "3- Casinos or Strip Clubs: Transactions from these venues are not eligible.",
+    "4- Receipts Dated Over 60 Days Ago: Only recent purchases are valid for credit submission.",
+    "5- Unclear or Illegible Receipt Images: All details must be clearly visible and readable.",
+    "6- Amount Discrepancies: Any mismatch between the actual receipt amount and submitted value will lead to rejection.",
+    "7- Fake or Counterfeit Products: Only authentic purchases are eligible. Receipts from retailers selling non-original, imitation, or counterfeit brands will be rejected.",
+    "8- Handwritten Receipts Only printed or digital receipts are accepted.",
+    "9- Merchants Without Online Presence Receipts from businesses with no website or active social media might be declined.",
+    "10- Receipts from Merchants Outside Your Tier Coverage: Only receipts from eligible merchants covered by your specific membership tier will be accepted.",
+    "11- Right to Refuse: Posh Saver reserves the right to reject any receipt at its sole discretion without providing a reason.",
+  ],
+};
 const whenToRedeemData = {
   title: "When to Redeem?",
   contentOne: `Simply collect and submit your receipts at the end of each calendar month.
@@ -557,4 +574,5 @@ export {
   redemptionExampleData,
   whenToRedeemData,
   termsData,
+  ReceiptsNotAcceptedData,
 };

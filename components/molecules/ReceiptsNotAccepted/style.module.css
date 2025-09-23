@@ -1,0 +1,43 @@
+.container {
+  padding-inline: 10px;
+  background-color: var(--color-foggy-day);
+}
+
+.parent {
+  width: 100%;
+  max-width: 880px;
+  margin-inline: auto;
+  padding-block: 10px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+
+  margin-top: 80px;
+  margin-bottom: 30px;
+}
+
+.title {
+  align-self: center;
+  font-weight: 800;
+}
+
+.contentText {
+  font-weight: 450;
+  line-height: 25.2px;
+}
+
+@media (max-width: 767px) {
+  .container {
+    height: auto;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    height: 100vh;
+  }
+}
