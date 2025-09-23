@@ -1,10 +1,10 @@
-import WhenToRenewCom from "../../components/molecules/WhenToRenewCom"
+import WhenToRenewCom from "../../components/molecules/WhenToRenewCom";
 function whenToRenew() {
   return (
     <main>
-      <WhenToRenewCom/>
+      <WhenToRenewCom />
     </main>
-  )
+  );
 }
 
-export default whenToRenew
+export default whenToRenew;

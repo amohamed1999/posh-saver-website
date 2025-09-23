@@ -170,13 +170,26 @@ With Posh Saver, indulgence comes with a reward. Whether you’re shopping, dini
   ],
 };
 
-const WhenToRenew={
-  title:"When Does Posh Saver Membership End?",
-  descriptionsOne:"Once you reach the maximum eligible spend for your membership tier, your credit allocation will be complete. You may choose to purchase a new membership to continue earning credit.",
-  descriptionsTwo:"Each membership is valid for 12 months from the date of activation. You may renew your membership for another year to continue enjoying Posh Saver privileges. ",
-  titleTwo:"What happens to your credit after your membership expires?",
-  content:"Even if your membership expires, your earned credit does not expire. You can continue to use any remaining credit until it’s fully redeemed, regardless of your membership status."
-}
+const WhenToRenew = {
+  title: "When Does Posh Saver Membership End?",
+  descriptionsOne:
+    "Once you reach the maximum eligible spend for your membership tier, your credit allocation will be complete. You may choose to purchase a new membership to continue earning credit.",
+  descriptionsTwo:
+    "Each membership is valid for 12 months from the date of activation. You may renew your membership for another year to continue enjoying Posh Saver privileges. ",
+  titleTwo: "What happens to your credit after your membership expires?",
+  content:
+    "Even if your membership expires, your earned credit does not expire. You can continue to use any remaining credit until it’s fully redeemed, regardless of your membership status.",
+};
+const howJoinData = {
+  title: "How to Become a Posh Saver Member?",
+  description: `Posh Saver is by invitation only, offered exclusively through our trusted partner network — including mobile providers, banks, payment card issuers, and select companies. Eligible customers and employees receive a Posh Saver Invitation Code as part of loyalty and retention programs.`,
+  contentOne:
+    "Click Join Now, select your invited membership tier, complete the registration form, and enter your unique invitation code.",
+  contentTwo:
+    "Submit your shopping and dining invoices via WhatsApp to +44 7939 999882, at your convenience — daily, weekly, or monthly.",
+  contentThree:
+    "Use the same WhatsApp number to redeem your earned credit at eligible merchants worldwide.",
+};
 
 const aboutContent = [
   {
@@ -274,5 +287,6 @@ export {
   creditGloballyData,
   whereToRedeemData,
   WhenToRenew,
+  howJoinData,
   aboutContent,
 };

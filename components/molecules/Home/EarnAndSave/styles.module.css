@@ -1,9 +1,6 @@
-.container {
+.section {
   position: relative;
-  overflow: hidden;
-  min-height: 500px;
 }
-
 .videoContainer {
   position: absolute;
   top: 0;
@@ -13,9 +10,8 @@
   height: 100%;
 }
 
-.overlayout {
+.overlay {
   position: absolute;
-  z-index: 1;
   top: 0%;
 
   width: 100%;
@@ -25,25 +21,34 @@
   background-color: #c0ad73;
 }
 
+.container {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  max-width: 1500px;
+  min-height: 500px;
+  margin: 0 auto;
+}
+
 .contentWrapper {
-  position: absolute;
   z-index: 1;
-  top: 0%;
 
   display: flex;
-  justify-content: space-evenly;
 
   width: 100%;
+  max-width: 1140px;
   height: 100%;
+  margin: 0 auto;
 }
 
 .content {
   display: flex;
   flex: 0 0 50%;
   flex-direction: column;
-  gap: 20px;
+  gap: 54px;
   align-items: center;
-  justify-content: space-evenly;
 
   padding: 24px;
 
@@ -53,14 +58,19 @@
 .mainInfo {
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  align-items: center;
+  gap: 15px;
   justify-content: center;
+}
+
+.title,
+.percentage {
+  font-weight: 800;
 }
 
 .divider {
   width: 50%;
   height: 1px;
+  margin-block: 15px;
 }
 
 @media (max-width: 768px) {
@@ -69,15 +79,36 @@
   }
 
   .content {
+    gap: 20px;
     justify-content: center;
+
+    &:last-child {
+      .percentage {
+        font: var(--font-roboto-35-semibold);
+        font-weight: 800;
+      }
+    }
+  }
+
+  .mainInfo {
+    gap: 0;
   }
 
   .percentage {
     font: var(--font-roboto-40-semibold);
   }
 
+  .title {
+    font: var(--font-roboto-25-semibold);
+  }
+
+  .category {
+    font: var(--font-robotoslab-25-semibold);
+  }
+
+  .percentage,
   .title,
   .category {
-    font: var(--font-roboto-25-semibold);
+    font-weight: 800;
   }
 }

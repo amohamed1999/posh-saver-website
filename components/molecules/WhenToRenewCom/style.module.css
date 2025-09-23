@@ -1,16 +1,18 @@
 .parent {
-  background-color: var(--color-foggy-day);
   height: 70vh;
+  background-color: var(--color-foggy-day);
 
   .container {
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
     width: 70%;
     margin-inline: auto;
     padding-top: min(70px, 4.861vw);
-    display: flex;
-    flex-direction: column;
+
+    text-align: center;
     text-align: left;
-    gap: 20px;
 
     .centerTitle {
       align-self: center;
@@ -33,21 +35,20 @@
   }
 }
 
-
 @media (max-width: 768px) {
   .parent {
     .container {
-      width: 90%; 
-      gap: 15px; 
+      gap: 15px;
+      width: 90%;
     }
 
     .centerTitle {
-      font-size: 18px; 
+      font-size: 18px;
     }
 
     .textParagraph {
-      font-size: 14px; 
-      line-height: 1.6; 
+      font-size: 14px;
+      line-height: 1.6;
     }
   }
 }

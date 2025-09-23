@@ -1,0 +1,113 @@
+.howToJoin {
+  background-color: var(--color-foggy-day);
+  .container {
+    display: flex;
+    flex-direction: column;
+
+    width: min(1120px, 77.778vw);
+    margin-inline: auto;
+    padding-block: 10vh;
+
+    text-align: center;
+
+    .description {
+      width: 80%;
+      margin-top: 24px;
+      margin-inline: auto;
+      padding-bottom: 35px;
+
+      line-height: 1.8;
+      text-align: left;
+    }
+  }
+}
+
+.steps {
+  display: flex;
+  gap: 110px;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+  .step {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+
+    width: max(255px, 17.708vw);
+    height: max(260px, 18.056vw);
+    padding: 35px;
+
+    .icon {
+      padding-bottom: 40px;
+    }
+
+    .descc {
+      width: 300px;
+      margin-block: 50px;
+    }
+
+    .text {
+      line-height: 1.6;
+    }
+  }
+}
+
+.arrow {
+  position: absolute;
+  z-index: 55;
+  top: 90px;
+  left: calc(100% + -390px);
+
+  width: 150px;
+  height: 1px;
+
+  background-color: #c0ad73;
+}
+
+.arrow::after {
+  content: "";
+
+  position: absolute;
+  z-index: 55;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%) rotate(45deg);
+
+  width: 10px;
+  height: 10px;
+  border-top: 1px solid #c0ad73;
+  border-right: 1px solid #c0ad73;
+}
+
+@media (max-width: 768px) {
+  .steps {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .arrow {
+    position: absolute;
+    z-index: 55;
+    top: 200px;
+    left: 100px;
+    transform: rotate(90deg);
+
+    width: min(150px, 10.417vw);
+    height: 1px;
+
+    background-color: #c0ad73;
+  }
+
+  .arrow::after {
+    top: -5px;
+    bottom: 10px;
+    left: 40px;
+    transform: translateX(-50%) rotate(45deg);
+  }
+}

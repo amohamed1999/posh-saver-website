@@ -8,6 +8,7 @@ const COLORS = {
   blackPearl4: "#122924ab",
   blackPearl5: "#122924",
   blackPearl6: "#102925",
+  coolGray: "#7A7A7A",
   foggyDay: "#e4e4dc",
   grasshopper: "#7e8a49",
   cottonField: "#f2f0e9",
