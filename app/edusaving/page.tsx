@@ -5,6 +5,7 @@ import styles from "./styles.module.css";
 import RedeemGlobally from "@/components/molecules/Edusaving/RedeemGlobally";
 import WhereToRedeem from "@/components/molecules/Edusaving/WhereToRedeem";
 import ChooseMembership from "@/components/molecules/Edusaving/ChooseMembership";
+import EducationCategoryCoversEverything from "@/components/molecules/Edusaving/EducationCategoryCoversEverything";
 
 export default function Edusaving() {
   return (
@@ -22,6 +23,7 @@ export default function Edusaving() {
       <RedeemGlobally />
       <WhereToRedeem />
       <ChooseMembership />
+      <EducationCategoryCoversEverything />
     </main>
   );
 }
