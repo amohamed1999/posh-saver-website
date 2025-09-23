@@ -1,0 +1,54 @@
+.parent {
+  height: 70vh;
+  background-color: var(--color-foggy-day);
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 70%;
+    margin-inline: auto;
+    padding-top: min(70px, 4.861vw);
+
+    text-align: center;
+    text-align: left;
+
+    .centerTitle {
+      align-self: center;
+      text-align: center;
+    }
+
+    .textParagraph {
+      line-height: 1.8;
+
+      .strong {
+        font-weight: 600;
+      }
+    }
+
+    .head {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .parent {
+    .container {
+      gap: 15px;
+      width: 90%;
+    }
+
+    .centerTitle {
+      font-size: 18px;
+    }
+
+    .textParagraph {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+  }
+}
