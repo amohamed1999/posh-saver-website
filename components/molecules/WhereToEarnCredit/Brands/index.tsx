@@ -1,4 +1,4 @@
-import React from "react";
+import { Fragment } from "react";
 import styles from "./styles.module.css";
 import Text from "@/components/atoms/Text";
 import { IbrandProps } from "../types";
@@ -10,13 +10,13 @@ function Brnads({ title, brand }: IbrandProps) {
         {title}
       </Text>
       <div className={styles.contentTable}>
-        {brand.map((el) => (
-          <div>
+        {brand.map((el, index) => (
+          <div key={index}>
             <Text variant="opensans14Regular" color="black4">
               {el.map((e) => (
-                <>
+                <Fragment key={e}>
                   <span>{e}</span> <br />
-                </>
+                </Fragment>
               ))}
             </Text>
           </div>
