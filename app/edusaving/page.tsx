@@ -1,10 +1,23 @@
-import Title from "@/components/molecules/Edusaving/Title";
+import EdusavingHeader from "@/components/molecules/Edusaving/EdusavingHeader";
+import HowItWorks from "@/components/molecules/Edusaving/HowItWorks";
+import Image from "next/image";
 import styles from "./styles.module.css";
+import RedeemGlobally from "@/components/molecules/Edusaving/RedeemGlobally";
 
 export default function Edusaving() {
   return (
     <main className={styles.main}>
-      <Title title="HOW IT WORKS?" />
+      <div className={styles.logo}>
+        <Image
+          src="/assets/images/edu-logo.jpg"
+          alt="logo"
+          width={352}
+          height={66}
+        />
+      </div>
+      <EdusavingHeader />
+      <HowItWorks />
+      <RedeemGlobally />
     </main>
   );
 }
