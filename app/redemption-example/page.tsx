@@ -1,8 +1,8 @@
-import Redemption_Example from "@/components/molecules/RedemptionExample"
+import RedemptionExample from "@/components/molecules/RedemptionExample"
 function redemptionExample() {
   return (
   <main>
-    <Redemption_Example/>
+    <RedemptionExample/>
   </main>
   )
 }

@@ -2,7 +2,7 @@ import style from "./style.module.css";
 import Text from "@/components/atoms/Text";
 import { redemptionExampleData } from "@/constants/dummyData/homeData";
 
-function Redemption_Example() {
+function RedemptionExample() {
   return (
     <div className={style.container}>
       <div className={style.parent}>
@@ -63,4 +63,4 @@ function Redemption_Example() {
   );
 }
 
-export default Redemption_Example;
+export default RedemptionExample;
