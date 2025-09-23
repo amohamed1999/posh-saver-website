@@ -8,6 +8,11 @@ import file from "@/public/assets/icons/file.svg";
 import flight from "@/public/assets/icons/flight.svg";
 import globe from "@/public/assets/icons/globe.svg";
 import hotel from "@/public/assets/icons/hotel.svg";
+import how_to_earn_credit_1 from "@/public/assets/icons/how-to-earn-credit-1.svg";
+import how_to_earn_credit_2 from "@/public/assets/icons/how-to-earn-credit-2.svg";
+import how_to_earn_credit_3 from "@/public/assets/icons/how-to-earn-credit-3.svg";
+import how_to_earn_credit_4 from "@/public/assets/icons/how-to-earn-credit-4.svg";
+import how_to_earn_credit_arrow from "@/public/assets/icons/how-to-earn-credit-arrow.svg";
 import menu from "@/public/assets/icons/menu.svg";
 import musical from "@/public/assets/icons/musical.svg";
 import next from "@/public/assets/icons/next.svg";
@@ -25,6 +30,9 @@ import train from "@/public/assets/icons/train.svg";
 import vercel from "@/public/assets/icons/vercel.svg";
 import whatsApp from "@/public/assets/icons/whatsApp.svg";
 import window from "@/public/assets/icons/window.svg";
+import howToBecome1 from "@/public/assets/icons/how-to-become1.svg";
+import howToBecome2 from "@/public/assets/icons/how-to-become2.svg";
+import howToBecome3 from "@/public/assets/icons/how-to-become3.svg";
 
 const iconList = {
   angleDownGold: angleDownGold,
@@ -37,6 +45,11 @@ const iconList = {
   flight: flight,
   globe: globe,
   hotel: hotel,
+  howToEarnCredit1: how_to_earn_credit_1,
+  howToEarnCredit2: how_to_earn_credit_2,
+  howToEarnCredit3: how_to_earn_credit_3,
+  howToEarnCredit4: how_to_earn_credit_4,
+  howToEarnCreditArrow: how_to_earn_credit_arrow,
   menu: menu,
   musical: musical,
   next: next,
@@ -54,6 +67,9 @@ const iconList = {
   vercel: vercel,
   whatsApp: whatsApp,
   window: window,
+  howToBecome1: howToBecome1,
+  howToBecome2: howToBecome2,
+  howToBecome3: howToBecome3,
 };
 
 export default iconList;
