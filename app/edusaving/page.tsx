@@ -3,6 +3,7 @@ import HowItWorks from "@/components/molecules/Edusaving/HowItWorks";
 import Image from "next/image";
 import styles from "./styles.module.css";
 import RedeemGlobally from "@/components/molecules/Edusaving/RedeemGlobally";
+import WhereToRedeem from "@/components/molecules/Edusaving/WhereToRedeem";
 
 export default function Edusaving() {
   return (
@@ -18,6 +19,7 @@ export default function Edusaving() {
       <EdusavingHeader />
       <HowItWorks />
       <RedeemGlobally />
+      <WhereToRedeem />
     </main>
   );
 }
