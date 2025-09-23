@@ -170,6 +170,27 @@ With Posh Saver, indulgence comes with a reward. Whether you’re shopping, dini
   ],
 };
 
+const WhenToRenewData = {
+  title: "When Does Posh Saver Membership End?",
+  descriptionsOne:
+    "Once you reach the maximum eligible spend for your membership tier, your credit allocation will be complete. You may choose to purchase a new membership to continue earning credit.",
+  descriptionsTwo:
+    "Each membership is valid for 12 months from the date of activation. You may renew your membership for another year to continue enjoying Posh Saver privileges. ",
+  titleTwo: "What happens to your credit after your membership expires?",
+  content:
+    "Even if your membership expires, your earned credit does not expire. You can continue to use any remaining credit until it’s fully redeemed, regardless of your membership status.",
+};
+const howJoinData = {
+  title: "How to Become a Posh Saver Member?",
+  description: `Posh Saver is by invitation only, offered exclusively through our trusted partner network — including mobile providers, banks, payment card issuers, and select companies. Eligible customers and employees receive a Posh Saver Invitation Code as part of loyalty and retention programs.`,
+  contentOne:
+    "Click Join Now, select your invited membership tier, complete the registration form, and enter your unique invitation code.",
+  contentTwo:
+    "Submit your shopping and dining invoices via WhatsApp to +44 7939 999882, at your convenience — daily, weekly, or monthly.",
+  contentThree:
+    "Use the same WhatsApp number to redeem your earned credit at eligible merchants worldwide.",
+};
+
 const aboutContent = [
   {
     id: 1,
@@ -258,29 +279,33 @@ That Rewards. Luxury That Pays You Back.`,
   },
 ];
 
-
-const HowToRenewData={
-  title:"How to renew your membership?",
-  desc:"Posh Saver memberships can be renewed in two ways:",
-  content:[
+const HowToRenewData = {
+  title: "How to renew your membership?",
+  desc: "Posh Saver memberships can be renewed in two ways:",
+  content: [
     {
-      id:1,
-      head:"Credit Limit Reached",
-      descriptoins1:"Each tier has a credit limit. Once you reach it, your membership pauses.",
-      descriptoins2:"To continue earning, simply renew instantly with a new activation code from your sponsor.",
-      descriptoins3:"Your new credit will be added to your existing Posh Saver wallet.",
-      descriptoins4:"Example: Gold Members have a £7,500 credit cap. After reaching it, reactivation is required to keep earning. "
+      id: 1,
+      head: "Credit Limit Reached",
+      descriptoins1:
+        "Each tier has a credit limit. Once you reach it, your membership pauses.",
+      descriptoins2:
+        "To continue earning, simply renew instantly with a new activation code from your sponsor.",
+      descriptoins3:
+        "Your new credit will be added to your existing Posh Saver wallet.",
+      descriptoins4:
+        "Example: Gold Members have a £7,500 credit cap. After reaching it, reactivation is required to keep earning. ",
     },
-     {
-      id:2,
-      head:"Annual Renewal",
-      descriptoins1:"All memberships are valid for one year.",
-      descriptoins2:"Once the year ends, you’ll typically receive a new activation code from your original sponsor.",
-      descriptoins3:"Follow the same steps to rejoin and keep enjoying your benefits. ",
-    }
-  ]
-}
-
+    {
+      id: 2,
+      head: "Annual Renewal",
+      descriptoins1: "All memberships are valid for one year.",
+      descriptoins2:
+        "Once the year ends, you’ll typically receive a new activation code from your original sponsor.",
+      descriptoins3:
+        "Follow the same steps to rejoin and keep enjoying your benefits. ",
+    },
+  ],
+};
 
 export {
   mainBannerData,
@@ -289,6 +314,8 @@ export {
   howItWorkData,
   creditGloballyData,
   whereToRedeemData,
+  WhenToRenewData,
+  howJoinData,
   aboutContent,
   HowToRenewData,
 };
