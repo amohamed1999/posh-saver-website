@@ -18,11 +18,14 @@
 }
 
 .subtitle {
-  margin-block: 20px;
-  background-color: var(--color-golden-sand);
-  line-height: 1.5;
   display: inline-block;
+
+  margin-block: 20px;
   padding: 10px 20px;
+
+  line-height: 1.5;
+
+  background-color: var(--color-golden-sand);
 }
 
 .cards {
@@ -31,9 +34,9 @@
   gap: 5px;
 
   .card {
+    margin-bottom: 50px;
     padding: 10px;
     text-align: left;
-    margin-bottom: 50px;
 
     .imageWrapper {
       position: relative;

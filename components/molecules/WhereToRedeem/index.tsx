@@ -6,7 +6,7 @@ import Text from "@/components/atoms/Text";
 
 function Where_To_Redeem() {
   return (
-     <>
+    <>
       <section className={styles.section}>
         <div className={styles.container}>
           <div className={styles.header}>
@@ -46,7 +46,7 @@ function Where_To_Redeem() {
                 </Text>
                 <Text
                   color="blackPearl5"
-                  variant="roboto14Regular400"
+                  variant="roboto14Regular"
                   className={`${styles.cardText} ${styles.pls}`}
                 >
                   {item.text}
@@ -88,7 +88,7 @@ function Where_To_Redeem() {
                 </Text>
                 <Text
                   color="blackPearl5"
-                  variant="roboto14Regular400"
+                  variant="roboto14Regular"
                   className={`${styles.cardText} ${styles.pls}`}
                 >
                   {item.text}
@@ -99,7 +99,7 @@ function Where_To_Redeem() {
         </div>
       </section>
     </>
-  )
+  );
 }
 
-export default Where_To_Redeem
+export default Where_To_Redeem;

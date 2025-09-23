@@ -1,0 +1,20 @@
+.container {
+  padding-top: 80px;
+  background-color: #e4e4dc;
+}
+.heading {
+  width: 100%;
+  text-align: center;
+}
+.content {
+  display: flex;
+  gap: 1.042vw;
+  justify-content: center;
+  padding: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  .content {
+    flex-wrap: wrap;
+  }
+}

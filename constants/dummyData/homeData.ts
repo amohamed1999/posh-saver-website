@@ -170,6 +170,27 @@ With Posh Saver, indulgence comes with a reward. Whether you’re shopping, dini
   ],
 };
 
+const WhenToRenewData = {
+  title: "When Does Posh Saver Membership End?",
+  descriptionsOne:
+    "Once you reach the maximum eligible spend for your membership tier, your credit allocation will be complete. You may choose to purchase a new membership to continue earning credit.",
+  descriptionsTwo:
+    "Each membership is valid for 12 months from the date of activation. You may renew your membership for another year to continue enjoying Posh Saver privileges. ",
+  titleTwo: "What happens to your credit after your membership expires?",
+  content:
+    "Even if your membership expires, your earned credit does not expire. You can continue to use any remaining credit until it’s fully redeemed, regardless of your membership status.",
+};
+const howJoinData = {
+  title: "How to Become a Posh Saver Member?",
+  description: `Posh Saver is by invitation only, offered exclusively through our trusted partner network — including mobile providers, banks, payment card issuers, and select companies. Eligible customers and employees receive a Posh Saver Invitation Code as part of loyalty and retention programs.`,
+  contentOne:
+    "Click Join Now, select your invited membership tier, complete the registration form, and enter your unique invitation code.",
+  contentTwo:
+    "Submit your shopping and dining invoices via WhatsApp to +44 7939 999882, at your convenience — daily, weekly, or monthly.",
+  contentThree:
+    "Use the same WhatsApp number to redeem your earned credit at eligible merchants worldwide.",
+};
+
 const aboutContent = [
   {
     id: 1,
@@ -258,8 +279,6 @@ That Rewards. Luxury That Pays You Back.`,
   },
 ];
 
-
-
 const whereRedeemdata = {
   header: {
     title: "Where To Redeem Your Posh Saver Credit",
@@ -282,47 +301,47 @@ const whereRedeemdata = {
       title: "Activities",
       text: "Turn ordinary days into extraordinary memories. Book anything from guided food tours in Bangkok, desert safaris in Dubai, to snowmobile adventures in Iceland — and enjoy up to 25% off via your member credit.",
     },
-     {
+    {
       img: "/assets/images/4.jpg",
       title: "Museums",
       text: "Feed your curiosity and culture at hundreds of celebrated museums around the world. Whether you're admiring ancient artifacts in Cairo or modern installations in Tokyo, your credit unlocks artistic and educational immersion.",
     },
-     {
+    {
       img: "/assets/images/5.jpg",
       title: "Experiences",
       text: "From private yacht charters to hot air balloon rides over Tuscany — access bespoke experiences curated for unforgettable impact. Your credit goes toward moments money can't always buy, now within reach.",
     },
-     {
+    {
       img: "/assets/images/6.jpg",
       title: "Theme Parks",
       text: "Thrill-seekers and family adventurers alike can enjoy famous parks like Universal Studios, LEGOLAND, or Ferrari World Abu Dhabi. Use your Posh Saver credit to make the fun more affordable without compromising the thrill.",
     },
-     {
+    {
       img: "/assets/images/7.jpg",
       title: "Cinemas",
       text: "Take in new releases, indie gems, or film festivals at cinemas worldwide. Whether it’s a luxury screening room in London or a vibrant local theatre in Rio, your credit makes movie nights extra special.",
     },
-     {
+    {
       img: "/assets/images/8.jpg",
       title: "Concerts",
       text: "Reserve your spot at electrifying performances across genres and continents — from sold-out stadium shows to acoustic sets in intimate venues. Your credit helps you amplify your social calendar without the stress.",
     },
-     {
+    {
       img: "/assets/images/9.jpg",
       title: "Comedy Shows",
       text: "Laugh it off with stand-up acts and comedy revues worldwide. Whether it’s a local improv group or a major Netflix-name comedian, Posh Saver credit gets you in with ease.",
     },
-     {
+    {
       img: "/assets/images/10.jpg",
       title: "Musicals",
       text: "Feel the magic of Broadway and West End masterpieces, or explore touring productions around the world. Whether classic or contemporary, your credit helps bring the theatre to life.",
     },
-     {
+    {
       img: "/assets/images/11.jpg",
       title: "Theatre",
       text: "From Shakespeare to avant-garde fringe performances, enjoy authentic storytelling in historic venues or modern studios. It’s a passport to performance — with up to 25% covered by your credit.",
     },
-     {
+    {
       img: "/assets/images/12.jpg",
       title: "Galleries",
       text: "Explore curated visual art spaces, including contemporary galleries, photography exhibitions, and international biennales. Posh Saver lets you experience high culture at a more accessible price.",
@@ -330,22 +349,23 @@ const whereRedeemdata = {
   ],
 };
 
-const whereRedeemDataTwo={
-  header:{
-    subtitle:"Use your reward credit to cover up to 10% of the booking value across an exciting array of premium experiences worldwide."
+const whereRedeemDataTwo = {
+  header: {
+    subtitle:
+      "Use your reward credit to cover up to 10% of the booking value across an exciting array of premium experiences worldwide.",
   },
-  cards:[
+  cards: [
     {
       img: "/assets/images/2-1.jpg",
       title: "Flights",
       text: "Access competitive rates on international and domestic flights across major carriers and budget airlines alike. Whether you're booking economy, business class, or first-class seats, your Posh Saver credit applies to bookings made in any destination, any time.",
     },
-     {
+    {
       img: "/assets/images/2-2.jpg",
       title: "Trains",
       text: "Enjoy scenic or high-speed rail travel across continents — from Japan’s Shinkansen to Europe’s Eurostar and beyond. Use your credit toward smooth, stylish, and sustainable travel options.",
     },
-     {
+    {
       img: "/assets/images/2-3.jpg",
       title: "Cruises",
       text: "Set sail on luxurious voyages from the Mediterranean to the Caribbean. Whether you're looking for a short sea escape or a multi-country cruise, your credit adds value to the experience onboard",
@@ -360,23 +380,51 @@ const whereRedeemDataTwo={
       title: "Sport Tickets",
       text: "Witness iconic matches and major tournaments live. Redeem your credit for access to football showdowns, tennis finals, Grand Prix races, and more — premium entertainment with a rewarding twist.",
     },
-     {
+    {
       img: "/assets/images/2-6.jpg",
       title: "Spas",
       text: "Treat yourself to rejuvenation. Book serene spa experiences, therapeutic massages, or full-day wellness retreats across global locations. Your credit supports calm, clarity, and recovery.",
     },
-     {
+    {
       img: "/assets/images/2-7.jpg",
       title: "Gift Cards (available online)",
       text: "Shop smarter by applying your credit toward digital gift cards from select premium retailers. Whether it’s fashion, tech, or dining, this option gives flexibility with style.",
     },
-     {
+    {
       img: "/assets/images/2-8.jpg",
       title: "Games",
       text: "Enjoy immersive gaming experiences with discounts on digital games, interactive platforms, or mobile entertainment. Your credit can be used toward select titles and subscriptions.",
     },
-  ]
-}
+  ],
+};
+
+const HowToRenewData = {
+  title: "How to renew your membership?",
+  desc: "Posh Saver memberships can be renewed in two ways:",
+  content: [
+    {
+      id: 1,
+      head: "Credit Limit Reached",
+      descriptoins1:
+        "Each tier has a credit limit. Once you reach it, your membership pauses.",
+      descriptoins2:
+        "To continue earning, simply renew instantly with a new activation code from your sponsor.",
+      descriptoins3:
+        "Your new credit will be added to your existing Posh Saver wallet.",
+      descriptoins4:
+        "Example: Gold Members have a £7,500 credit cap. After reaching it, reactivation is required to keep earning. ",
+    },
+    {
+      id: 2,
+      head: "Annual Renewal",
+      descriptoins1: "All memberships are valid for one year.",
+      descriptoins2:
+        "Once the year ends, you’ll typically receive a new activation code from your original sponsor.",
+      descriptoins3:
+        "Follow the same steps to rejoin and keep enjoying your benefits. ",
+    },
+  ],
+};
 
 export {
   mainBannerData,
@@ -385,7 +433,10 @@ export {
   howItWorkData,
   creditGloballyData,
   whereToRedeemData,
+  WhenToRenewData,
+  howJoinData,
   aboutContent,
   whereRedeemdata,
-  whereRedeemDataTwo
+  whereRedeemDataTwo,
+  HowToRenewData,
 };
