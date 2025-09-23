@@ -81,6 +81,9 @@
 .roboto20Regular {
   font: var(--font-roboto-20-regular);
 }
+.roboto23Semibold {
+  font: var(--font-robotos-23-semibold);
+}
 .roboto42Regular {
   font: var(--font-roboto-42-regular);
 }

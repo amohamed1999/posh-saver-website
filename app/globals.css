@@ -9,6 +9,7 @@
   --color-black-pearl-4: #122924ab;
   --color-black-pearl-5: #122924;
   --color-black-pearl-6: #102925;
+  --color-medium-gray: #7a7a7a;
   --color-cool-gray: #7a7a7a;
   --color-foggy-day: #e4e4dc;
   --color-grasshopper: #7e8a49;
@@ -72,6 +73,8 @@
     normal normal 600 36px/62.5px "RobotoSlab", sans-serif;
   --font-robotoslab-25-semibold:
     normal normal 600 25px/62.5px "RobotoSlab", sans-serif;
+  --font-robotos-23-semibold:
+    normal normal 600 23px/23px "RobotoSlab", sans-serif;
   --font-robotoslab-16-regular:
     normal normal 400 16px/16px "RobotoSlab", sans-serif;
   --font-roboto-69-semibold: normal normal 600 69px/69px Roboto, sans-serif;
@@ -251,6 +254,9 @@ button {
 .white {
   color: var(--color-white);
 }
+.mediumGray {
+  color: var(--color-medium-gray);
+}
 .Beige {
   color: var(--color-Beige);
 }
@@ -405,4 +411,7 @@ button {
 }
 .bgBlack4 {
   background-color: var(--color-black-4);
+}
+.bgmediumGray {
+  background-color: var(--color-medium-gray);
 }
