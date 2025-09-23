@@ -1,0 +1,44 @@
+.noteContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.Note {
+  padding: 20px;
+  border: 1px dotted var(--color-gold-rush-2);
+}
+.heading {
+  text-decoration: underline;
+}
+.list {
+  list-style-position: inside;
+  .point {
+    font-family:
+      "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+      "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    color: #000;
+  }
+}
+.Alpha {
+  margin-bottom: 20px;
+  padding: 7px;
+  list-style-type: lower-alpha;
+}
+.btnContrainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  margin-top: 8px;
+  padding: 12px 25px;
+  border-radius: 8px;
+  background-color: #bc0000;
+}
+.btn:hover {
+  color: #bc0000;
+  background-color: #ffffff;
+}

@@ -1,0 +1,38 @@
+.container {
+  display: flex;
+  flex: 0 0 66%;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.CardContainer {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  gap: max(60px, 3.125vw);
+
+  padding-top: max(25px, 1.302vw);
+  padding-bottom: max(25px, 1.302vw);
+}
+.iconContainer {
+  padding-inline: clamp(30px, 210px, 10.938vw);
+}
+.title {
+  max-width: 380px;
+  text-align: center;
+}
+.arrow {
+  position: absolute;
+  top: 26%;
+  left: 71%;
+}
+.Rotatearrow {
+  position: absolute;
+  top: 83%;
+  left: 0%;
+  rotate: 141deg;
+
+  width: 140px;
+}
