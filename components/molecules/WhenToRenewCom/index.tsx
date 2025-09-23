@@ -1,7 +1,7 @@
 import style from "./style.module.css";
 import Text from "@/components/atoms/Text";
-import { WhenToRenew } from "@/constants/dummyData/homeData";
-function WhenToRenewCom() {
+import { WhenToRenewData } from "@/constants/dummyData/homeData";
+function WhenToRenew() {
   return (
     <div className={style.parent}>
       <div className={style.container}>
@@ -10,7 +10,7 @@ function WhenToRenewCom() {
           variant="roboto20SemiboldAlt"
           className={style.centerTitle}
         >
-          {WhenToRenew?.title}
+          {WhenToRenewData?.title}
         </Text>
         <Text
           variant="roboto14Regular"
@@ -20,7 +20,7 @@ function WhenToRenewCom() {
           <span className={style.strong}>
             1- Upon Reaching Your Maximum Spending Limit
           </span>{" "}
-          {WhenToRenew?.descriptionsOne}
+          {WhenToRenewData?.descriptionsOne}
         </Text>
         <Text
           variant="roboto14Regular"
@@ -28,7 +28,7 @@ function WhenToRenewCom() {
           className={style.textParagraph}
         >
           <span className={style.strong}>2- Upon Expiry After One Year</span>{" "}
-          {WhenToRenew?.descriptionsTwo}
+          {WhenToRenewData?.descriptionsTwo}
         </Text>
         <div className={style.head}>
           <Text
@@ -36,14 +36,14 @@ function WhenToRenewCom() {
             variant="roboto20SemiboldAlt"
             className={style.centerTitle}
           >
-            {WhenToRenew?.titleTwo}
+            {WhenToRenewData?.titleTwo}
           </Text>
           <Text
             variant="roboto14Regular"
             color="blackPearl5"
             className={style.textParagraph}
           >
-            {WhenToRenew?.content}
+            {WhenToRenewData?.content}
           </Text>
         </div>
       </div>
@@ -51,4 +51,4 @@ function WhenToRenewCom() {
   );
 }
 
-export default WhenToRenewCom;
+export default WhenToRenew;

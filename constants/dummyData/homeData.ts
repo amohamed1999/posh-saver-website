@@ -170,7 +170,7 @@ With Posh Saver, indulgence comes with a reward. Whether you’re shopping, dini
   ],
 };
 
-const WhenToRenew = {
+const WhenToRenewData = {
   title: "When Does Posh Saver Membership End?",
   descriptionsOne:
     "Once you reach the maximum eligible spend for your membership tier, your credit allocation will be complete. You may choose to purchase a new membership to continue earning credit.",
@@ -286,7 +286,7 @@ export {
   howItWorkData,
   creditGloballyData,
   whereToRedeemData,
-  WhenToRenew,
+  WhenToRenewData,
   howJoinData,
   aboutContent,
 };
