@@ -20,7 +20,7 @@ function page() {
           {dataReceive.steps.map(
             (e) =>
               e.id % 2 == 1 && (
-                <Card icon={e.Icon} title={e.title} text={e.Text} />
+                <Card key={e.id} icon={e.Icon} title={e.title} text={e.Text} />
               )
           )}
         </div>
@@ -28,7 +28,7 @@ function page() {
           {dataReceive.steps.map(
             (e) =>
               e.id % 2 == 0 && (
-                <Card icon={e.Icon} title={e.title} text={e.Text} />
+                <Card key={e.id} icon={e.Icon} title={e.title} text={e.Text} />
               )
           )}
         </div>
