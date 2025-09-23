@@ -2,6 +2,7 @@
   /* colors */
   --color-malibu: #6ec1e4;
   --color-blue-light: #13aff0;
+  --color-blue-dark: #031931;
   --color-botanical-night: #1b3e36;
   --color-black-pearl: #122924e8;
   --color-black-pearl-2: #122924f2;
@@ -55,6 +56,7 @@
     normal normal 600 35px/35px "BigShouldersText", sans-serif;
   --font-bigshoulders-31-semibold:
     normal normal 600 31px/31px "BigShouldersText", sans-serif;
+  --font-helvetica-18-bold: normal normal 600 18px/18px Helvetica, sans-serif;
   --font-helvetica-30-semibold:
     normal normal 600 30px/54px Helvetica, sans-serif;
   --font-helvetica-30-regular:
@@ -209,6 +211,9 @@ button {
 .blueLight {
   color: var(--color-blue-light);
 }
+.blueDark {
+  color: var(--color-blue-dark);
+}
 .botanicalNight {
   color: var(--color-botanical-night);
 }
@@ -324,6 +329,9 @@ button {
 }
 .bgBlueLight {
   background-color: var(--color-blue-light);
+}
+.bgBlueDark {
+  background-color: var(--color-blue-dark);
 }
 .bgBotanicalNight {
   background-color: var(--color-botanical-night);

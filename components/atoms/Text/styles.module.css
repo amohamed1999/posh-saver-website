@@ -27,6 +27,9 @@
 .bigshoulders31Semibold {
   font: var(--font-bigshoulders-31-semibold);
 }
+.helvetica18Bold {
+  font: var(--font-helvetica-18-bold);
+}
 .helvetica30Semibold {
   font: var(--font-helvetica-30-semibold);
 }
