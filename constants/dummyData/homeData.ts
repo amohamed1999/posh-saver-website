@@ -181,7 +181,6 @@ const howJoinData = {
     "Use the same WhatsApp number to redeem your earned credit at eligible merchants worldwide.",
 };
 
-
 const aboutContent = [
   {
     id: 1,

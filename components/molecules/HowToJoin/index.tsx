@@ -12,24 +12,24 @@ function HowToJoin() {
         </Text>
 
         <div className={style.description}>
-          <Text color="blackPearl5" variant="roboto15Regular">{howJoinData?.description}</Text>
+          <Text color="blackPearl5" variant="roboto15Regular">
+            {howJoinData?.description}
+          </Text>
         </div>
 
         <div className={style.steps}>
           <div className={style.step}>
             <Icon name="howToBecome1" size={130} />
             <div className={style.descc}>
-            <Text
-              variant="robotoslab16Regular"
-              color="blackPearl5"
-              className={style.text}
-            >
-              {howJoinData?.contentOne}
-            </Text>
+              <Text
+                variant="robotoslab16Regular"
+                color="blackPearl5"
+                className={style.text}
+              >
+                {howJoinData?.contentOne}
+              </Text>
             </div>
           </div>
-
-          
 
           <div className={style.step}>
             <div className={style.arrow}></div>
@@ -45,20 +45,18 @@ function HowToJoin() {
             </div>
           </div>
 
-          
-
           <div className={style.step}>
             <div className={style.arrow}></div>
             <Icon name="howToBecome3" size={130} />
-           <div className={style.descc}>
-             <Text
-              variant="robotoslab16Regular"
-              color="blackPearl5"
-              className={style.text}
-            >
-              {howJoinData?.contentThree}
-            </Text>
-           </div>
+            <div className={style.descc}>
+              <Text
+                variant="robotoslab16Regular"
+                color="blackPearl5"
+                className={style.text}
+              >
+                {howJoinData?.contentThree}
+              </Text>
+            </div>
           </div>
         </div>
       </div>
