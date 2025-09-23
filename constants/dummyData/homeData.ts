@@ -445,6 +445,13 @@ const redemptionExampleData = {
     "4- Get Your Confirmation: Once payment is complete, we’ll send your booking confirmation.",
   content7:
     "5- Remaining Credit: Your wallet still has £500 left — ready for your next experience.",
+}
+const whenToRedeemData = {
+  title: "When to Redeem?",
+  contentOne: `Simply collect and submit your receipts at the end of each calendar month.
+Your 25% credit — based on the total value of eligible receipts — will be added to your wallet by the 15th of the following month. `,
+  contentTwo:
+    "New credit is added to your wallet on the 15th of each month, giving you 25% of the total value of your submitted receipts from the previous month. You can redeem your credit immediately — anytime, anywhere.",
 };
 
 export {
@@ -461,4 +468,5 @@ export {
   whereRedeemDataTwo,
   HowToRenewData,
   redemptionExampleData,
+  whenToRedeemData,
 };
