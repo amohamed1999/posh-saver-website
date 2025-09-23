@@ -9,15 +9,18 @@
   --color-black-pearl-4: #122924ab;
   --color-black-pearl-5: #122924;
   --color-black-pearl-6: #102925;
+  --color-cool-gray: #7a7a7a;
   --color-foggy-day: #e4e4dc;
   --color-grasshopper: #7e8a49;
   --color-cotton-field: #f2f0e9;
   --color-gold-rush: #c0ad7324;
+  --color-gold-rush3: #bf8039;
   --color-gold-rush-hover: #c0ad7340;
   --color-gold-rush-2: #c0ad73;
   --color-ginger-beer: #bf8139;
   --color-mushroom-risotto: #d8cec7;
   --color-white: #ffffff;
+  --color-Beige: #ebd9c5;
   --color-emptiness: #fcfcfc;
   --color-doctor: #f9f9f9;
   --color-beluga: #f1f1f1;
@@ -35,7 +38,10 @@
 
   /* typography */
   --font-roboto-40-semibold: normal normal 600 40px/40px Roboto, sans-serif;
+  --font-roboto-20-medium: normal normal 500 20px/20px Roboto, sans-serif;
+  --font-roboto-42-regular: normal normal 600 42px/42px Roboto, sans-serif;
   --font-roboto-35-semibold: normal normal 600 35px/35px Roboto, sans-serif;
+  --font-roboto-14-regular: normal normal 700 14px/14px Roboto, sans-serif;
   --font-bigshoulders-39-semibold:
     normal normal 600 39px/39px "BigShouldersText", sans-serif;
   --font-bigshoulders-45-semibold:
@@ -48,7 +54,7 @@
     normal normal 600 31px/31px "BigShouldersText", sans-serif;
   --font-helvetica-30-semibold:
     normal normal 600 30px/54px Helvetica, sans-serif;
-    --font-helvetica-30-regular:
+  --font-helvetica-30-Regular:
     normal normal 400 30px/30px Helvetica, sans-serif;
   --font-opensans-30-regular:
     normal normal 400 30px/30px "OpenSans", sans-serif;
@@ -56,6 +62,8 @@
   --font-hugeicons-30-regular: normal normal 400 30px/30px "Huge Icons";
   --font-bigshoulders-29-semibold:
     normal normal 600 29px/29px "BigShouldersText", sans-serif;
+  --font-montserrat-20-semibold:
+    normal normal 600 20px/20px Montserrat, sans-serif;
   --font-montserrat-28-semibold:
     normal normal 600 28px/28px Montserrat, sans-serif;
   --font-bigshoulders-26-semibold:
@@ -64,16 +72,21 @@
     normal normal 600 36px/62.5px "RobotoSlab", sans-serif;
   --font-robotoslab-25-semibold:
     normal normal 600 25px/62.5px "RobotoSlab", sans-serif;
+  --font-robotoslab-16-regular:
+    normal normal 400 16px/16px "RobotoSlab", sans-serif;
   --font-roboto-69-semibold: normal normal 600 69px/69px Roboto, sans-serif;
   --font-roboto-28-semibold: normal normal 600 28px/28px Roboto, sans-serif;
   --font-roboto-25-semibold: normal normal 600 25px/25px Roboto, sans-serif;
   --font-opensans-22-regular:
     normal normal 400 22px/22px "OpenSans", sans-serif;
   --font-roboto-18-semibold: normal normal 600 18px/18px Roboto, sans-serif;
+  --font-roboto-16-regular: normal normal 400 16px/16px Roboto, sans-serif;
   --font-roboto-20-semibold: normal normal 600 20px/20px Roboto, sans-serif;
   --font-roboto-20-regular: normal normal 400 20px/36px Roboto, sans-serif;
   --font-roboto-20-semibold-alt: normal normal 600 20px/20px Roboto, sans-serif;
   --font-roboto-15-semibold-alt: normal normal 600 15px/15px Roboto, sans-serif;
+  --font-roboto-15-regular: normal normal 400 15px/15px Roboto, sans-serif;
+  --font-roboto-14-regular: normal normal 400 14px/14px Roboto, sans-serif;
   --font-opensans-15-regular:
     normal normal 400 15px/27px "OpenSans", sans-serif;
   --font-roboto-15-semibold: normal normal 600 15px/20px Roboto, sans-serif;
@@ -88,6 +101,8 @@
     normal normal 400 18px/25.2px PoppinsRegular, sans-serif;
   --font-poppins-14-regular:
     normal normal 400 14px/25.2px PoppinsRegular, sans-serif;
+  --font-poppins-30-regular:
+    normal normal 400 30px/30px PoppinsRegular, sans-serif;
   --font-opensans-14-regular-wide:
     normal normal 400 14px/33px "OpenSans", sans-serif;
   --font-opensans-14-regular-tight:
@@ -98,7 +113,6 @@
     normal normal 500 14px/25.2px PoppinsMedium, sans-serif;
   --font-opensans-13-regular:
     normal normal 400 13px/23.4px "OpenSans", sans-serif;
-  --font-fontawesome-12-black: normal normal 900 12px/12px "Font Awesome 5 Free";
   --font-opensans-12-regular-wide:
     normal normal 400 12px/60px "OpenSans", sans-serif;
   --font-opensans-12-regular-medium:
@@ -108,6 +122,7 @@
   --font-opensans-12-regular:
     normal normal 400 12px/12px "OpenSans", sans-serif;
   --font-sans-10-regular: normal normal 400 10px / normal sans-serif;
+  --font-poppins-58-thin: normal normal 100 58px/58px PoppinsThin, sans-serif;
 
   /* border radii */
   --border-radius-1: 3px;
@@ -224,6 +239,9 @@ button {
 .goldRush2 {
   color: var(--color-gold-rush-2);
 }
+.goldRush3 {
+  color: var(--color-gold-rush3);
+}
 .gingerBeer {
   color: var(--color-ginger-beer);
 }
@@ -233,11 +251,17 @@ button {
 .white {
   color: var(--color-white);
 }
+.Beige {
+  color: var(--color-Beige);
+}
 .emptiness {
   color: var(--color-emptiness);
 }
 .doctor {
   color: var(--color-doctor);
+}
+.coolGray {
+  color: var(--color-cool-gray);
 }
 .beluga {
   color: var(--color-beluga);
@@ -322,6 +346,9 @@ button {
 .bgGoldRush2 {
   background-color: var(--color-gold-rush-2);
 }
+.bgGoldRush3 {
+  background-color: var(--color-gold-rush3);
+}
 .bgGingerBeer {
   background-color: var(--color-ginger-beer);
 }
@@ -331,11 +358,17 @@ button {
 .bgWhite {
   background-color: var(--color-white);
 }
+.bgBeige {
+  background-color: var(--color-Beige);
+}
 .bgEmptiness {
   background-color: var(--color-emptiness);
 }
 .bgDoctor {
   background-color: var(--color-doctor);
+}
+.bgCoolGray {
+  background-color: var(--color-cool-gray);
 }
 .bgBeluga {
   background-color: var(--color-beluga);

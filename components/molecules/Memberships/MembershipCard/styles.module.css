@@ -1,0 +1,172 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: fit-content;
+}
+
+.membershipCardContainer {
+  cursor: pointer;
+}
+
+.membershipCard {
+  position: relative;
+
+  overflow: hidden;
+
+  aspect-ratio: 28 / 47;
+  width: 100%;
+  height: 100%;
+  padding-block: 10px;
+  border-radius: 15px;
+
+  transition: all 0.3s ease;
+}
+
+.backgroundImageContainer {
+  width: 100%;
+  height: 100%;
+}
+
+.backgroundImage {
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.contentOverlay {
+  position: absolute;
+  z-index: 2;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+
+  border: 2px solid var(--color-gold-rush-2);
+  border-radius: 15px;
+
+  opacity: 0;
+  background-color: var(--color-black-pearl-5);
+
+  transition: opacity 0.3s ease;
+}
+
+.membershipCard:hover .contentOverlay {
+  opacity: 1;
+}
+
+.contentContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+
+  height: 100%;
+  padding: 35px;
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 4.2px;
+  align-items: stretch;
+}
+
+.titleContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-bottom: 0;
+}
+
+.title {
+  line-height: 1em;
+  text-align: left;
+}
+
+.descriptionContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding-bottom: 15.8px;
+}
+
+.description {
+  line-height: 1.8em;
+  text-align: left;
+}
+
+.readMoreButton {
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  justify-content: center;
+
+  padding: 14px 26px;
+  border: 2px solid var(--color-gold-rush-2);
+  border-radius: 15px;
+
+  background: transparent;
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.readMoreButton:hover {
+  transform: scale(1.02);
+  background-color: var(--color-gold-rush-hover);
+}
+
+.readMoreButton:active {
+  transform: scale(0.98);
+}
+
+.readMoreText {
+  line-height: 1em;
+  text-align: center;
+}
+
+.bottomText {
+  line-height: 1em;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .membershipCard {
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .contentContainer {
+    padding: 25px;
+  }
+
+  .description {
+    line-height: 1.6em;
+  }
+
+  .readMoreButton {
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contentContainer {
+    padding: 20px;
+  }
+
+  .descriptionContainer {
+    padding-bottom: 12px;
+  }
+}

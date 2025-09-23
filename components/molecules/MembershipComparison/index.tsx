@@ -5,9 +5,9 @@ function MembershipComparison() {
   return (
     <div className={style.container}>
       <div className={style.text}>
-      <Text variant="helvetica30Regular" color="goldRush2">
-        Membership Comparison
-      </Text>
+        <Text variant="helvetica30Regular" color="goldRush2">
+          Membership Comparison
+        </Text>
       </div>
       <div className={style.image}>
         <Image
