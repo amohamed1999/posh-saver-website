@@ -170,6 +170,143 @@ With Posh Saver, indulgence comes with a reward. Whether you’re shopping, dini
   ],
 };
 
+const WhenToRenewData = {
+  title: "When Does Posh Saver Membership End?",
+  descriptionsOne:
+    "Once you reach the maximum eligible spend for your membership tier, your credit allocation will be complete. You may choose to purchase a new membership to continue earning credit.",
+  descriptionsTwo:
+    "Each membership is valid for 12 months from the date of activation. You may renew your membership for another year to continue enjoying Posh Saver privileges. ",
+  titleTwo: "What happens to your credit after your membership expires?",
+  content:
+    "Even if your membership expires, your earned credit does not expire. You can continue to use any remaining credit until it’s fully redeemed, regardless of your membership status.",
+};
+const howJoinData = {
+  title: "How to Become a Posh Saver Member?",
+  description: `Posh Saver is by invitation only, offered exclusively through our trusted partner network — including mobile providers, banks, payment card issuers, and select companies. Eligible customers and employees receive a Posh Saver Invitation Code as part of loyalty and retention programs.`,
+  contentOne:
+    "Click Join Now, select your invited membership tier, complete the registration form, and enter your unique invitation code.",
+  contentTwo:
+    "Submit your shopping and dining invoices via WhatsApp to +44 7939 999882, at your convenience — daily, weekly, or monthly.",
+  contentThree:
+    "Use the same WhatsApp number to redeem your earned credit at eligible merchants worldwide.",
+};
+
+const aboutContent = [
+  {
+    id: 1,
+    content: `Posh Saver: Where Luxury Pays You Back
+Posh Saver is a premium lifestyle membership that redefines how you shop, dine,
+and experience the world. Designed for those who appreciate elegance, practicality,
+and reward, it offers a seamless way to earn guaranteed credit back on every
+purchase — from haute couture to household essentials, from Michelin-starred
+dining to everyday indulgences.`,
+  },
+
+  {
+    id: 2,
+    content: `At its core, Posh Saver is about smart luxury. Members receive instant 25% credit
+back on qualifying purchases, credited directly to their Posh Saver wallet. Whether
+you’re investing in iconic fashion from Hermès, Chanel, Louis Vuitton, or Dior, or
+shopping at high-street favourites like Zara, Mango, and Bershka, every transaction
+becomes more rewarding. From upscale boutiques to casual retailers, your lifestyle
+earns back — effortlessly and universally.`,
+  },
+
+  {
+    id: 3,
+    content: `Dining is equally elevated. Posh Saver covers everything from Michelin-starred
+restaurants and fine dining venues to fast food, coffee shops, and sweet treats like
+ice cream and chocolate. Whether you’re having coffee at a culinary icon or grabbing
+a quick bite with friends, your taste is rewarded with 25% credit back — instantly and
+indulgently.`,
+  },
+
+  {
+    id: 4,
+    content: `But Posh Saver goes far beyond fashion and food. Members enjoy rewards across a
+curated spectrum of premium products and services, including fine Jewellery, luxury
+watches, designer furniture, elegant kitchenware, and even high-end electronics and
+mobile devices. From Harrods to hypermarkets, from gifting blooms to buying toys
+for little ones, every purchase — big or small — is part of a beautifully rewarding
+lifestyle.`,
+  },
+
+  {
+    id: 5,
+    content: `Travel is another cornerstone of the Posh Saver experience. Members redeem credit
+when booking hotels, flights, cruises, trains, museums, musicals, theme parks,
+cinemas, and more. Whether you’re booking a five-star suite or exploring local
+attractions, your adventures are covered with guaranteed savings. And when it’s time
+to redeem, you can use your wallet credit to cover up to 25% of the value of your next
+booking or purchase — anywhere in the world, anytime you choose.`,
+  },
+
+  {
+    id: 6,
+    content: `Redemption is simple and powerful. Your wallet credit can be used across millions
+of eligible merchants worldwide, or effortlessly exchanged for gift cards at leading
+supermarkets, fashion retailers, fine restaurants, and popular online marketplaces.
+The rewards you earn become the lifestyle you love — flexible, global, and always
+within reach.`,
+  },
+
+  {
+    id: 7,
+    content: `Posh Saver’s tiered membership structure ensures that every lifestyle is catered to —
+from the occasional indulgence to the everyday essential. Whether you’re shopping
+with Ralph Lauren, Boss, Lacoste, or Primark, or dining at Michelin-starred venues
+and fast-food favourites, your world is covered. It’s luxury that lives everywhere —
+blending prestige with practicality in one elegant ecosystem.`,
+  },
+
+  {
+    id: 8,
+    content: `This isn’t just about smart spending. It’s about living well, globally. Posh Saver is a
+movement — a reimagining of luxury through reward, experience, and elevated living.
+With 100% coverage across every store, every bite, every moment, and every
+memory, it’s the art of thoughtful indulgence.`,
+  },
+
+  {
+    id: 9,
+    content: `So why pay full price when you can reinvest 25% in what you love?`,
+  },
+
+  {
+    id: 10,
+    content: `Join the exclusive membership that rewards every purchase. Posh Saver: Elegance
+That Rewards. Luxury That Pays You Back.`,
+  },
+];
+
+const HowToRenewData = {
+  title: "How to renew your membership?",
+  desc: "Posh Saver memberships can be renewed in two ways:",
+  content: [
+    {
+      id: 1,
+      head: "Credit Limit Reached",
+      descriptoins1:
+        "Each tier has a credit limit. Once you reach it, your membership pauses.",
+      descriptoins2:
+        "To continue earning, simply renew instantly with a new activation code from your sponsor.",
+      descriptoins3:
+        "Your new credit will be added to your existing Posh Saver wallet.",
+      descriptoins4:
+        "Example: Gold Members have a £7,500 credit cap. After reaching it, reactivation is required to keep earning. ",
+    },
+    {
+      id: 2,
+      head: "Annual Renewal",
+      descriptoins1: "All memberships are valid for one year.",
+      descriptoins2:
+        "Once the year ends, you’ll typically receive a new activation code from your original sponsor.",
+      descriptoins3:
+        "Follow the same steps to rejoin and keep enjoying your benefits. ",
+    },
+  ],
+};
+
 export {
   mainBannerData,
   SavingsSpotlightData,
@@ -177,4 +314,8 @@ export {
   howItWorkData,
   creditGloballyData,
   whereToRedeemData,
+  WhenToRenewData,
+  howJoinData,
+  aboutContent,
+  HowToRenewData,
 };

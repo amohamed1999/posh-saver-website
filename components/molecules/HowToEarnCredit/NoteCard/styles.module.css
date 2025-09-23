@@ -4,8 +4,8 @@
   gap: 20px;
 }
 .Note {
-  border: 1px dotted var(--color-gold-rush-2);
   padding: 20px;
+  border: 1px dotted var(--color-gold-rush-2);
 }
 .heading {
   text-decoration: underline;
@@ -13,18 +13,18 @@
 .list {
   list-style-position: inside;
   .point {
-    color: #000;
-    font-size: 14px;
-    font-weight: 300;
     font-family:
       "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
       "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    color: #000;
   }
 }
 .Alpha {
+  margin-bottom: 20px;
   padding: 7px;
   list-style-type: lower-alpha;
-  margin-bottom: 20px;
 }
 .btnContrainer {
   display: flex;
@@ -33,12 +33,12 @@
 }
 
 .btn {
-  padding: 12px 25px;
-  background-color: #bc0000;
-  border-radius: 8px;
   margin-top: 8px;
+  padding: 12px 25px;
+  border-radius: 8px;
+  background-color: #bc0000;
 }
 .btn:hover {
-  background-color: #ffffff;
   color: #bc0000;
+  background-color: #ffffff;
 }

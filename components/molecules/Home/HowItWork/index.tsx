@@ -11,6 +11,7 @@ const HowItWork = () => {
         backgroundImage: `url(${howItWorkData.coverImage})`,
       }}
     >
+      <div className={styles.backgroundOverlay} />
       <div className={`${styles.container}`}>
         <div className={styles.contentContainer}>
           <Text
@@ -32,15 +33,11 @@ const HowItWork = () => {
                 />
 
                 <div className={styles.stepInfo}>
-                  <Text
-                    variant="roboto18Semibold"
-                    color="white"
-                    className={styles.description}
-                  >
+                  <Text variant="roboto18Semibold" color="white">
                     {`${item?.id}- ${item?.title}`}
                   </Text>
                   <Text
-                    variant="poppins14Regular"
+                    variant="roboto14Regular"
                     color="white"
                     className={styles.description}
                   >

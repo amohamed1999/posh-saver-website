@@ -5,20 +5,26 @@
   display: flex;
 
   padding-block: 10px;
-  padding-inline: 150px;
 
   background-repeat: no-repeat;
   background-position: center left;
   background-size: auto;
 }
 
+.innerContainer {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
 .content {
   display: flex;
-  flex: 0 0 40%;
   flex-direction: column;
   gap: 20px;
   align-items: flex-start;
 
+  width: 100%;
+  max-width: 440px;
   padding: 10px;
 }
 
@@ -38,7 +44,6 @@
 
 @media (min-width: 1023px) {
   .container {
-    padding-inline: 150px;
     background-size: cover;
   }
 }

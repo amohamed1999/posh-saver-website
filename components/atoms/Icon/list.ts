@@ -29,6 +29,9 @@ import themepark from "@/public/assets/icons/themepark.svg";
 import train from "@/public/assets/icons/train.svg";
 import vercel from "@/public/assets/icons/vercel.svg";
 import window from "@/public/assets/icons/window.svg";
+import howToBecome1 from "@/public/assets/icons/how-to-become1.svg";
+import howToBecome2 from "@/public/assets/icons/how-to-become2.svg";
+import howToBecome3 from "@/public/assets/icons/how-to-become3.svg";
 
 const iconList = {
   angleDownGold: angleDownGold,
@@ -62,6 +65,9 @@ const iconList = {
   train: train,
   vercel: vercel,
   window: window,
+  howToBecome1: howToBecome1,
+  howToBecome2: howToBecome2,
+  howToBecome3: howToBecome3,
 };
 
 export default iconList;

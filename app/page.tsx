@@ -1,4 +1,3 @@
-import Icon from "@/components/atoms/Icon";
 import {
   MainBanner,
   SavingsSpotlight,
