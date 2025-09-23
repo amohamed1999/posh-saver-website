@@ -2,7 +2,7 @@ import style from "./style.module.css";
 import Text from "@/components/atoms/Text";
 import { whenToRedeemData } from "@/constants/dummyData/homeData";
 
-function When_To_Redeem() {
+function WhenToRedeem() {
   return (
     <div className={style.container}>
       <div className={style.parent}>
@@ -28,4 +28,4 @@ function When_To_Redeem() {
   );
 }
 
-export default When_To_Redeem;
+export default WhenToRedeem;

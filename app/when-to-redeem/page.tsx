@@ -1,8 +1,8 @@
-import When_To_Redeem from "@/components/molecules/WhenToRedeem";
+import WhenToRedeem from "@/components/molecules/WhenToRedeem";
 function whenToRedeem() {
   return (
     <main>
-      <When_To_Redeem />
+      <WhenToRedeem />
     </main>
   );
 }
