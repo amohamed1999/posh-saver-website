@@ -447,6 +447,18 @@ const redemptionExampleData = {
     "5- Remaining Credit: Your wallet still has £500 left — ready for your next experience.",
 };
 
+const earningExampleData = {
+  title: "Example How You Earn Credit with Posh Saver",
+  description:
+    "If you are a Gold Member as an example, you’re eligible to earn rewards from select luxury purchases and fine dining experiences around the world.",
+  head: "Here’s a simple example of how your spending turns into instant rewards:",
+  content: [
+    "Luxury Shopping\r\nPurchase: £2,000 at a qualifying luxury brand store\r\nEarned Credit: £500 (25% of the purchase value)",
+    "Fine Dining\r\nDining Bill: £1,000 at a Michelin-starred restaurant\r\nEarned Credit: £250 (25% of the bill amount)",
+    "Total Credit Earned: £750\r\nThis credit is instantly added to your Posh Saver Wallet and can be redeemed across millions of eligible merchants worldwide — based on your membership tier.",
+  ],
+};
+
 const ReceiptsNotAcceptedData = {
   title: "Receipts That Will Not Be Accepted",
   content: [
@@ -575,4 +587,5 @@ export {
   whenToRedeemData,
   termsData,
   ReceiptsNotAcceptedData,
+  earningExampleData,
 };
