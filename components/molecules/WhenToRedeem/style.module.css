@@ -1,16 +1,17 @@
 .container {
-  background-color: var(--color-foggy-day);
   height: 600px;
+  background-color: var(--color-foggy-day);
 
   .parent {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+
     width: 100%;
     max-width: 900px;
     margin-inline: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
     padding-top: 70px;
-    gap: 20px;
 
     .text {
       line-height: 1.8;
