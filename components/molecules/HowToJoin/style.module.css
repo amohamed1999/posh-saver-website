@@ -26,10 +26,9 @@
 .steps {
   display: flex;
   gap: 40px;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   .step {
-    position: relative;
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -37,12 +36,8 @@
     padding: 25px;
     width: 100%;
 
-    .icon {
-      padding-bottom: 40px;
-    }
-
     .descc {
-      width: min(300px, 20.833vw);
+      width: 100%;
       margin-block: 50px;
     }
 
@@ -52,11 +47,20 @@
   }
 }
 
+.iconContainer {
+  position: relative;
+  width: 130;
+  height: 130;
+}
+
+.icon {
+  position: relative;
+  z-index: 2;
+}
 .arrow {
   position: absolute;
-  z-index: 55;
-  top: 90px;
-  left: calc(100% + -450px);
+  top: 65px;
+  left: calc(100% + 44px);
 
   width: 150px;
   height: 1px;
@@ -68,7 +72,6 @@
   content: "";
 
   position: absolute;
-  z-index: 55;
   top: 50%;
   right: 0;
   transform: translateY(-50%) rotate(45deg);
@@ -85,8 +88,7 @@
   }
 
   .arrow {
-    left: calc(100% + -290px);
-    width: 80px;
+    right: calc(100% + -290px);
   }
 }
 
@@ -94,44 +96,5 @@
   .steps {
     flex-direction: column;
     gap: 50px;
-  }
-
-  .step {
-    margin-top: 50px;
-  }
-  .arrow {
-    position: absolute;
-    z-index: 55;
-    top: 90px;
-    left: calc(100% + 0px);
-
-    width: 150px;
-    height: 1px;
-
-    background-color: #c0ad73;
-  }
-
-  .arrow::after {
-    content: "";
-    position: absolute;
-    z-index: 55;
-    top: 50%;
-    right: 0;
-    transform: translateY(-50%) rotate(45deg);
-
-    width: 10px;
-    height: 10px;
-    border-top: 1px solid #c0ad73;
-    border-right: 1px solid #c0ad73;
-  }
-  .descc {
-    width: 300px !important;
-    margin-block: 50px;
-  }
-}
-
-@media (min-width: 1920px) {
-  .arrow {
-    left: calc(100% + -470px);
   }
 }

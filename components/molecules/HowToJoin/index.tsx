@@ -19,7 +19,10 @@ function HowToJoin() {
 
         <div className={style.steps}>
           <div className={style.step}>
-            <Icon name="howToBecome1" size={130} />
+            <div className={style.iconContainer}>
+              <div className={style.arrow} />
+              <Icon name="howToBecome1" size={130} className={style.icon} />
+            </div>
             <div className={style.descc}>
               <Text
                 variant="robotoslab16Regular"
@@ -32,8 +35,10 @@ function HowToJoin() {
           </div>
 
           <div className={style.step}>
-            <div className={style.arrow}></div>
-            <Icon name="howToBecome2" size={130} />
+            <div className={style.iconContainer}>
+              <div className={style.arrow} />
+              <Icon name="howToBecome2" size={130} className={style.icon} />
+            </div>
             <div className={style.descc}>
               <Text
                 variant="robotoslab16Regular"
@@ -46,8 +51,9 @@ function HowToJoin() {
           </div>
 
           <div className={style.step}>
-            <div className={style.arrow}></div>
-            <Icon name="howToBecome3" size={140} />
+            <div className={style.iconContainer}>
+              <Icon name="howToBecome3" size={130} className={style.icon} />
+            </div>
             <div className={style.descc}>
               <Text
                 variant="robotoslab16Regular"
