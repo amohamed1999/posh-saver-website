@@ -1,0 +1,13 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  padding: 40px;
+  border: 1px solid var(--color-black-pearl-5);
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
