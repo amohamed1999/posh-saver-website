@@ -5,6 +5,9 @@
 
   padding: 40px;
   border: 1px solid var(--color-black-pearl-5);
+  border-radius: 5px;
+  -webkit-box-shadow: 0 3px 40px rgba(36, 36, 36, 0.1);
+  box-shadow: 0 3px 40px rgba(36, 36, 36, 0.1);
 }
 .content {
   display: flex;

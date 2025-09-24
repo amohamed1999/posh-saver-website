@@ -22,7 +22,7 @@ export const dataReceive = {
     },
     {
       id: 4,
-      Icon: "whenToReceiveCredit4",
+      Icon: "party",
       title: "Step 4",
       Text: "Ready to Use: Once your credit appears in your wallet, you can begin redeeming it instantly across our global network of luxury and lifestyle experiences.",
     },

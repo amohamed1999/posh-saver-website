@@ -4,12 +4,18 @@ import Icon from "@/components/atoms/Icon";
 import Text from "@/components/atoms/Text";
 import { Step } from "../types";
 import iconList from "@/components/atoms/Icon/list";
+import Image from "next/image";
 function Card({ icon, text, title }: Step) {
   return (
     <div className={styles.container}>
-      <Icon name={icon as keyof typeof iconList} width={45} height={45} />
+      <Icon
+        name={icon as keyof typeof iconList}
+        width={icon === "party" ? 120 : 45}
+        height={icon === "party" ? 120 : 45}
+      />
+
       <div className={styles.content}>
-        <Text variant="roboto20Regular" color="goldRush2">
+        <Text variant="opensans22Regular" color="goldRush2">
           {title}
         </Text>
         <Text variant="opensans14Regular" color="blackPearl5">
