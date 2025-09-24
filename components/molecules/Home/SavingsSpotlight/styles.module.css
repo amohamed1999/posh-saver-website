@@ -1,3 +1,8 @@
+.section {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
 .container {
   position: relative;
 
@@ -25,20 +30,34 @@
   background-size: 50%;
 }
 
+/*
+.imageContainer {
+  flex: 0 0 50%;
+
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center   ;
+  background-size: cover;
+}
+*/
+
 .contentContainer {
   display: flex;
   flex: 0 0 50%;
   flex-direction: column;
-  gap: 50px;
+  gap: 20px;
 
   padding: 30px;
 }
 
 .title {
+  padding: 30px;
   text-align: center;
 }
 
 .description {
+  font-weight: 600;
+  line-height: 30px;
   white-space: pre-line;
 }
 

@@ -1,0 +1,52 @@
+.container {
+  display: flex;
+  gap: 20px;
+  max-width: 1130px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 1160px) {
+  .container {
+    margin: 0 10px;
+  }
+}
+
+.imageSection {
+  width: 100%;
+  min-height: 356.86px;
+  padding: 10px;
+  border-left: 4px solid var(--color-gold-rush-2);
+  border-radius: 100px 0px 0px 0px;
+
+  background-image: url("/assets/images/edusaving-header-image-46f012.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.textSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  padding: 10px;
+  border-right: 4px solid var(--color-gold-rush-2);
+  border-radius: 0px 0px 100px 0px;
+}
+
+.text {
+  padding: 100px;
+}
+
+@media (max-width: 768px) {
+  .text {
+    padding: 10px 16px 21px 16px;
+  }
+}

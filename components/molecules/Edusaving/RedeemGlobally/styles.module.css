@@ -1,0 +1,17 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+
+  width: 100%;
+  max-width: 875px;
+  margin: 0 auto;
+  margin-bottom: 65px;
+}
+
+.text {
+  margin-inline: 10px;
+  font-weight: 600;
+  line-height: 28.8px;
+}

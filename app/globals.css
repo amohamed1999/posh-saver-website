@@ -2,6 +2,7 @@
   /* colors */
   --color-malibu: #6ec1e4;
   --color-blue-light: #13aff0;
+  --color-blue-dark: #031931;
   --color-botanical-night: #1b3e36;
   --color-black-pearl: #122924e8;
   --color-black-pearl-2: #122924f2;
@@ -9,14 +10,17 @@
   --color-black-pearl-4: #122924ab;
   --color-black-pearl-5: #122924;
   --color-black-pearl-6: #102925;
-  --color-medium-gray: #7A7A7A;
+  --color-medium-gray: #7a7a7a;
+  --color-cool-gray: #7a7a7a;
   --color-foggy-day: #e4e4dc;
   --color-grasshopper: #7e8a49;
   --color-cotton-field: #f2f0e9;
   --color-gold-rush: #c0ad7324;
   --color-gold-rush3: #bf8039;
+  --color-golden-olive: #bf8039;
   --color-gold-rush-hover: #c0ad7340;
   --color-gold-rush-2: #c0ad73;
+  --color-golden-sand: #c0ad7375;
   --color-ginger-beer: #bf8139;
   --color-mushroom-risotto: #d8cec7;
   --color-white: #ffffff;
@@ -52,8 +56,11 @@
     normal normal 600 35px/35px "BigShouldersText", sans-serif;
   --font-bigshoulders-31-semibold:
     normal normal 600 31px/31px "BigShouldersText", sans-serif;
+  --font-helvetica-18-bold: normal normal 600 18px/18px Helvetica, sans-serif;
   --font-helvetica-30-semibold:
     normal normal 600 30px/54px Helvetica, sans-serif;
+  --font-helvetica-30-regular:
+    normal normal 400 30px/30px Helvetica, sans-serif;
   --font-opensans-30-regular:
     normal normal 400 30px/30px "OpenSans", sans-serif;
   --font-happyicons-30-regular: normal normal 400 30px/30px "Happy Icons";
@@ -72,16 +79,22 @@
     normal normal 600 25px/62.5px "RobotoSlab", sans-serif;
   --font-robotos-23-semibold:
     normal normal 600 23px/23px "RobotoSlab", sans-serif;
+  --font-robotoslab-16-regular:
+    normal normal 400 16px/16px "RobotoSlab", sans-serif;
   --font-roboto-69-semibold: normal normal 600 69px/69px Roboto, sans-serif;
   --font-roboto-28-semibold: normal normal 600 28px/28px Roboto, sans-serif;
   --font-roboto-25-semibold: normal normal 600 25px/25px Roboto, sans-serif;
+  --font-roboto-23-semibold: normal normal 600 23px/23px Roboto, sans-serif;
   --font-opensans-22-regular:
     normal normal 400 22px/22px "OpenSans", sans-serif;
   --font-roboto-18-semibold: normal normal 600 18px/18px Roboto, sans-serif;
+  --font-roboto-16-regular: normal normal 400 16px/16px Roboto, sans-serif;
   --font-roboto-20-semibold: normal normal 600 20px/20px Roboto, sans-serif;
   --font-roboto-20-regular: normal normal 400 20px/36px Roboto, sans-serif;
   --font-roboto-20-semibold-alt: normal normal 600 20px/20px Roboto, sans-serif;
   --font-roboto-15-semibold-alt: normal normal 600 15px/15px Roboto, sans-serif;
+  --font-roboto-15-regular: normal normal 400 15px/15px Roboto, sans-serif;
+  --font-roboto-14-regular: normal normal 400 14px/14px Roboto, sans-serif;
   --font-opensans-15-regular:
     normal normal 400 15px/27px "OpenSans", sans-serif;
   --font-roboto-15-semibold: normal normal 600 15px/20px Roboto, sans-serif;
@@ -94,10 +107,14 @@
   --font-roboto-14-semibold: normal normal 600 14px/19.6px Roboto, sans-serif;
   --font-poppins-18-regular:
     normal normal 400 18px/25.2px PoppinsRegular, sans-serif;
+  --font-poppins-20-regular:
+    normal normal 300 20px/20px PoppinsRegular, sans-serif;
   --font-poppins-14-regular:
     normal normal 400 14px/25.2px PoppinsRegular, sans-serif;
   --font-poppins-30-regular:
     normal normal 400 30px/30px PoppinsRegular, sans-serif;
+  --font-poppins-36-semibold:
+    normal normal 600 36px/36px PoppinsMedium, sans-serif;
   --font-opensans-14-regular-wide:
     normal normal 400 14px/33px "OpenSans", sans-serif;
   --font-opensans-14-regular-tight:
@@ -195,6 +212,9 @@ button {
 .blueLight {
   color: var(--color-blue-light);
 }
+.blueDark {
+  color: var(--color-blue-dark);
+}
 .botanicalNight {
   color: var(--color-botanical-night);
 }
@@ -228,6 +248,9 @@ button {
 .goldRush {
   color: var(--color-gold-rush);
 }
+.goldenSand {
+  color: var(--color-golden-sand);
+}
 .goldRushHover {
   color: var(--color-gold-rush-hover);
 }
@@ -236,6 +259,9 @@ button {
 }
 .goldRush3 {
   color: var(--color-gold-rush3);
+}
+.goldenOlive {
+  color: var(--color-golden-olive);
 }
 .gingerBeer {
   color: var(--color-ginger-beer);
@@ -257,6 +283,9 @@ button {
 }
 .doctor {
   color: var(--color-doctor);
+}
+.coolGray {
+  color: var(--color-cool-gray);
 }
 .beluga {
   color: var(--color-beluga);
@@ -301,6 +330,9 @@ button {
 }
 .bgBlueLight {
   background-color: var(--color-blue-light);
+}
+.bgBlueDark {
+  background-color: var(--color-blue-dark);
 }
 .bgBotanicalNight {
   background-color: var(--color-botanical-night);
@@ -362,8 +394,14 @@ button {
 .bgDoctor {
   background-color: var(--color-doctor);
 }
+.bgCoolGray {
+  background-color: var(--color-cool-gray);
+}
 .bgBeluga {
   background-color: var(--color-beluga);
+}
+.bgGoldenSand {
+  color: var(--color-golden-sand);
 }
 .bgNightRendezvous {
   background-color: var(--color-night-rendezvous);
@@ -373,6 +411,9 @@ button {
 }
 .bgTrout {
   background-color: var(--color-trout);
+}
+.bgGoldenOlive {
+  color: var(--color-golden-olive);
 }
 .bgArmadillo {
   background-color: var(--color-armadillo);

@@ -1,9 +1,9 @@
 import HowToRenew from "../../components/molecules/HowToRenew";
 function howWhenToRenewYourMembership() {
   return (
-   <main>
-    <HowToRenew/>
-   </main>
+    <main>
+      <HowToRenew />
+    </main>
   );
 }
 

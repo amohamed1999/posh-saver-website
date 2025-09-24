@@ -11,9 +11,9 @@ function HowToRenew() {
         </Text>
       </h2>
       <div className={style.desc}>
-      <Text color="blackPearl5" variant="roboto14Regular">
-        {HowToRenewData?.desc}
-      </Text>
+        <Text color="blackPearl5" variant="roboto14Regular">
+          {HowToRenewData?.desc}
+        </Text>
       </div>
 
       <div className={style.cards}>
