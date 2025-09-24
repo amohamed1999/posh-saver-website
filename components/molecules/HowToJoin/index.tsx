@@ -47,7 +47,7 @@ function HowToJoin() {
 
           <div className={style.step}>
             <div className={style.arrow}></div>
-            <Icon name="howToBecome3" size={130} />
+            <Icon name="howToBecome3" size={140} />
             <div className={style.descc}>
               <Text
                 variant="robotoslab16Regular"
