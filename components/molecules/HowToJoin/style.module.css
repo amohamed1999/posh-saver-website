@@ -111,3 +111,11 @@
     transform: translateX(-50%) rotate(45deg);
   }
 }
+
+
+
+@media (min-width: 1920px) {
+.arrow {
+  left: calc(100% + -470px);
+}
+}
