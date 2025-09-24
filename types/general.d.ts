@@ -47,6 +47,7 @@ type TextVariant =
   | "opensans12RegularMedium"
   | "opensans12RegularTight"
   | "opensans12Regular"
+  | "roboto23Semibold"
   | "sans10Regular"
   | "poppins30Regular"
   | "roboto20Medium"
