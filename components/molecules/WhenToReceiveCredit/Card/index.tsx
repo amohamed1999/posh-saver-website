@@ -4,7 +4,7 @@ import Icon from "@/components/atoms/Icon";
 import Text from "@/components/atoms/Text";
 import { Step } from "../types";
 import iconList from "@/components/atoms/Icon/list";
-import Image from "next/image";
+
 function Card({ icon, text, title }: Step) {
   return (
     <div className={styles.container}>
@@ -14,6 +14,19 @@ function Card({ icon, text, title }: Step) {
         height={icon === "party" ? 120 : 45}
       />
 
+      {icon === "party" && (
+        <a
+          style={{
+            visibility: "hidden",
+            position: "absolute",
+            top: 0,
+            left: 0,
+          }}
+          href="https://lordicon.com/"
+        >
+          Icons by Lordicon.com
+        </a>
+      )}
       <div className={styles.content}>
         <Text variant="opensans22Regular" color="goldRush2">
           {title}
