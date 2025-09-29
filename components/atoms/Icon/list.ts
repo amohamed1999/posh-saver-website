@@ -39,6 +39,7 @@ import whenToReceiveCredit2 from "@/public/assets/icons/whenToReceiveCredit2.svg
 import whenToReceiveCredit3 from "@/public/assets/icons/whenToReceiveCredit3.svg";
 import whenToReceiveCredit4 from "@/public/assets/icons/whenToReceiveCredit4.svg";
 import window from "@/public/assets/icons/window.svg";
+import party from "@/public/assets/icons/party.gif";
 
 const iconList = {
   about: about,
@@ -82,6 +83,7 @@ const iconList = {
   whenToReceiveCredit3: whenToReceiveCredit3,
   whenToReceiveCredit4: whenToReceiveCredit4,
   window: window,
+  party: party,
 };
 
 export default iconList;
