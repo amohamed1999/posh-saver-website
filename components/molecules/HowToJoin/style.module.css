@@ -1,12 +1,13 @@
 .howToJoin {
   background-color: var(--color-foggy-day);
+  padding-top: 10px;
   .container {
     display: flex;
     flex-direction: column;
 
     width: min(1120px, 77.778vw);
     margin-inline: auto;
-    padding-block: 10vh;
+    padding-top: 70px;
 
     text-align: center;
 
@@ -24,31 +25,19 @@
 
 .steps {
   display: flex;
-  gap: 110px;
-  align-items: center;
+  gap: 40px;
+  align-items: flex-start;
   justify-content: center;
-
-  margin-top: 20px;
-  margin-bottom: 20px;
-
   .step {
-    position: relative;
-
     display: flex;
     flex-direction: column;
     gap: 20px;
     align-items: center;
-
-    width: max(255px, 17.708vw);
-    height: max(260px, 18.056vw);
-    padding: 35px;
-
-    .icon {
-      padding-bottom: 40px;
-    }
+    padding: 25px;
+    width: 100%;
 
     .descc {
-      width: 300px;
+      width: 100%;
       margin-block: 50px;
     }
 
@@ -58,11 +47,20 @@
   }
 }
 
+.iconContainer {
+  position: relative;
+  width: 130;
+  height: 130;
+}
+
+.icon {
+  position: relative;
+  z-index: 2;
+}
 .arrow {
   position: absolute;
-  z-index: 55;
-  top: 90px;
-  left: calc(100% + -390px);
+  top: 65px;
+  left: calc(100% + 44px);
 
   width: 150px;
   height: 1px;
@@ -74,7 +72,6 @@
   content: "";
 
   position: absolute;
-  z-index: 55;
   top: 50%;
   right: 0;
   transform: translateY(-50%) rotate(45deg);
@@ -85,29 +82,19 @@
   border-right: 1px solid #c0ad73;
 }
 
+@media (min-width: 600px) and (max-width: 1024px) {
+  .steps {
+    gap: 60px;
+  }
+
+  .arrow {
+    right: calc(100% + -290px);
+  }
+}
+
 @media (max-width: 768px) {
   .steps {
     flex-direction: column;
     gap: 50px;
-  }
-
-  .arrow {
-    position: absolute;
-    z-index: 55;
-    top: 200px;
-    left: 100px;
-    transform: rotate(90deg);
-
-    width: min(150px, 10.417vw);
-    height: 1px;
-
-    background-color: #c0ad73;
-  }
-
-  .arrow::after {
-    top: -5px;
-    bottom: 10px;
-    left: 40px;
-    transform: translateX(-50%) rotate(45deg);
   }
 }
