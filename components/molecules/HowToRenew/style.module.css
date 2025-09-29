@@ -1,8 +1,8 @@
 .parent {
-  height: 100%;
-  padding: 40px 10px;
-  text-align: center;
   background-color: var(--color-foggy-day);
+  height: 100%;
+  text-align: center;
+  padding: 10px 10px ;
 
   .head {
     margin-bottom: min(20px, 1.389vw);
@@ -15,22 +15,19 @@
 
   .cards {
     display: flex;
-    flex-wrap: wrap;
-    gap: 40px;
     justify-content: center;
-
-    margin-top: 20px;
-    padding: 10px 0;
-
+    gap: 40px;
+    width: 100%;
+    max-width: 900px;
+    padding-block: 10px;
+    margin-inline: auto;
+    margin-bottom: 50px;
     .card {
-      width: max(405px, 28.125vw);
-      height: max(361px, 25.069vw);
-      padding: 20px;
-
-      text-align: left;
-
       background-color: var(--color-foggy-day);
+      padding: 20px;
+      text-align: left;
       box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
+      width: 100%;
 
       .header {
         padding-bottom: 20px;
@@ -40,7 +37,20 @@
         display: flex;
         flex-direction: column;
         gap: 20px;
+        
       }
     }
   }
 }
+
+.height{
+  line-height: 1.8;
+}
+
+
+@media (max-width: 768px) {
+ .cards{
+  flex-wrap: wrap;
+ }
+  }
+
