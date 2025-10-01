@@ -179,7 +179,8 @@
 }
 
 /* Mobile-first layout matching Figma design */
-.mobileContainer {
+.mobileContainer,
+.mobileCategoriesGrid {
   display: none;
 }
 
@@ -196,11 +197,13 @@
     background-size: 1100px auto;
   }
 
-  .desktopContainer {
+  .desktopContainer,
+  .categoriesGrid {
     display: none;
   }
 
-  .mobileBackgroundContainer {
+  .mobileBackgroundContainer,
+  .mobileCategoriesGrid {
     display: block;
   }
 

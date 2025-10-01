@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+
+  padding: 70px 10px 10px 10px;
+
+  text-align: center;
+
+  background-color: var(--color-foggy-day);
+
+  .text {
+    padding-top: 70px;
+    span {
+      font-weight: 600;
+    }
+  }
+
+  .image {
+    position: relative;
+    aspect-ratio: 8/9;
+  }
+}

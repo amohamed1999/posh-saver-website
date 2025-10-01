@@ -9,7 +9,7 @@ import HeadofHeader from "./HeadofHeader";
 
 export const defaultNavigationItems: NavigationItem[] = [
   { id: "about", label: "About", href: "/about" },
-  { id: "how-it-works", label: "How it works", href: "/how-it-works" },
+  { id: "how-it-works", label: "How it works", href: "/#works" },
   {
     id: "memberships",
     label: "Memberships",

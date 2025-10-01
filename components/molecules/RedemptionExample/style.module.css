@@ -1,0 +1,50 @@
+.container {
+  height: 545px;
+  padding-inline: 10px;
+  background-color: var(--color-foggy-day);
+
+  .parent {
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
+    padding-block: 10px;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: flex-start;
+
+  .self {
+    align-self: center;
+    padding-top: 70px;
+  }
+
+  .indent {
+    text-indent: 20px;
+  }
+
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+.space {
+  margin-top: 30px;
+}
+
+@media (max-width: 767px) {
+  .container {
+    height: auto;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    height: 100vh;
+  }
+}

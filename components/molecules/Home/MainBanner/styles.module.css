@@ -31,13 +31,14 @@
   padding: 20px;
 
   text-align: center;
+  letter-spacing: 0.7px;
 
   background-color: var(--color-black-pearl-4);
 }
 
 .linkBtn {
   position: absolute;
-  bottom: 14%;
+  bottom: 10%;
   inset-inline-start: 50%;
   transform: translate(-50%, -14%);
 
