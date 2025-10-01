@@ -19,12 +19,13 @@ import how_to_earn_credit_4 from "@/public/assets/icons/how-to-earn-credit-4.svg
 import how_to_earn_credit_arrow from "@/public/assets/icons/how-to-earn-credit-arrow.svg";
 import howToRedeem1 from "@/public/assets/icons/howToRedeem1.svg";
 import howToRedeem4 from "@/public/assets/icons/howToRedeem4.svg";
+import join_now_icon from "@/public/assets/icons/join-now-icon.svg";
+import Login from "@/public/assets/icons/Login.svg";
 import menu from "@/public/assets/icons/menu.svg";
 import musical from "@/public/assets/icons/musical.svg";
 import next from "@/public/assets/icons/next.svg";
 import shopping_dining from "@/public/assets/icons/shopping-dining.svg";
 import shopping from "@/public/assets/icons/shopping.svg";
-import Join from "@/public/assets/icons/join-now-icon.svg";
 import sport from "@/public/assets/icons/sport.svg";
 import step1 from "@/public/assets/icons/step1.svg";
 import step2 from "@/public/assets/icons/step2.svg";
@@ -40,29 +41,19 @@ import whenToReceiveCredit2 from "@/public/assets/icons/whenToReceiveCredit2.svg
 import whenToReceiveCredit3 from "@/public/assets/icons/whenToReceiveCredit3.svg";
 import whenToReceiveCredit4 from "@/public/assets/icons/whenToReceiveCredit4.svg";
 import window from "@/public/assets/icons/window.svg";
-import party from "@/public/assets/icons/party.gif";
 
 const iconList = {
   about: about,
   angleDownGold: angleDownGold,
-  close: close,
-  file: file,
-  globe: globe,
-  menu: menu,
-  next: next,
-  vercel: vercel,
-  window: window,
-  hotel: hotel,
-  flight: flight,
-  join: Join,
-  train: train,
-  sport: sport,
-  themepark: themepark,
-  cruise: cruise,
-  musical: musical,
   attraction: attraction,
   attractions: attractions,
+  close: close,
+  cruise: cruise,
   entertainment: entertainment,
+  file: file,
+  flight: flight,
+  globe: globe,
+  hotel: hotel,
   howToBecome1: how_to_become1,
   howToBecome2: how_to_become2,
   howToBecome3: how_to_become3,
@@ -73,19 +64,28 @@ const iconList = {
   howToEarnCreditArrow: how_to_earn_credit_arrow,
   howToRedeem1: howToRedeem1,
   howToRedeem4: howToRedeem4,
+  joinNowIcon: join_now_icon,
+  login: Login,
+  menu: menu,
+  musical: musical,
+  next: next,
   shoppingDining: shopping_dining,
   shopping: shopping,
+  sport: sport,
   step1: step1,
   step2: step2,
   step3: step3,
   step4: step4,
   step5: step5,
   themePark: theme_park,
+  themepark: themepark,
+  train: train,
+  vercel: vercel,
   whatsApp: whatsApp,
   whenToReceiveCredit2: whenToReceiveCredit2,
   whenToReceiveCredit3: whenToReceiveCredit3,
   whenToReceiveCredit4: whenToReceiveCredit4,
-  party: party,
+  window: window,
 };
 
 export default iconList;

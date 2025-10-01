@@ -1,0 +1,91 @@
+/* @import 'styles/all'; */
+
+.modal {
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100vh;
+
+  border: none;
+}
+
+.isEtisaltPin {
+  background-color: #000000ed;
+}
+
+.modalBox {
+  display: flex;
+  flex-direction: column;
+
+  width: 476px;
+  padding: 20px;
+
+  background-color: var(--color-black-pearl-2);
+  border-radius: 10px;
+
+  @media screen and (max-width: 768px) {
+    width: 100%;
+    margin-inline: mobile-vw(10px);
+  }
+}
+
+.closeBtnContainer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.closeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 24px;
+  height: 24px;
+
+  border: none;
+  border-radius: 5px;
+}
+
+.headerTitle {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  margin-bottom: 36px;
+}
+
+.hearderTitleText {
+  line-height: 1 !important;
+}
+
+.logInBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 50px;
+  margin-top: 8px;
+
+  background-color: var(--Gold);
+  border: none;
+  border-radius: 10px;
+}
+
+.small {
+  width: 350px !important;
+}
+
+.large {
+  width: 50vw !important;
+}
+
+.xLarge {
+  width: auto;
+}

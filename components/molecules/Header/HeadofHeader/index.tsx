@@ -5,9 +5,20 @@ import { headofHeader } from "../types";
 import Text from "@/components/atoms/Text";
 import Image from "next/image";
 import FormInfo from "../../FormInfo";
+import LoginModal from "../../LoginModal";
 
 function HeadofHeader() {
   const HeadofHeader: headofHeader[] = [
+    {
+      id: "Login",
+      label: "Log in",
+      href: "/membership-types",
+      icon: "/assets/icons/Login.svg",
+      show: true,
+      myComponent: (
+        <LoginModal id="Login" isVisible={true} setIsVisible={() => {}} />
+      ),
+    },
     {
       id: "FormInfo",
       label: "Join Now",

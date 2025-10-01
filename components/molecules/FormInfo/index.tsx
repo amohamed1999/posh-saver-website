@@ -31,18 +31,18 @@ function FormInfo({ id }: FormInfoProps) {
     },
   });
   const onValid = async (data: UserData) => {
-    // console.log(data);
+    // 
     try {
       await customerRegister(data).unwrap();
 
-      console.log("handle");
+      
     } catch (err) {
-      console.log(err);
+      
     }
   };
 
   const onInvalid = (errors: any) => {
-    console.log("❌ Errors:", errors);
+    
   };
 
   return (
@@ -94,7 +94,7 @@ function FormInfo({ id }: FormInfoProps) {
           />
         </div>
         <Input
-          type="email"
+          type="text"
           placeholder="Email"
           prefixIcon="sport"
           register={register("email", {

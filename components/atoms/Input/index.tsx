@@ -1,20 +1,21 @@
 import React from "react";
 import styles from "./styles.module.css";
 import Icon from "../Icon";
-import { InputAtomProps } from "../DropdownInput/types";
 import Text from "../Text";
+import { TextInputAtomProps } from "./types";
 
 function Input({
   className,
   required,
   placeholder = "EMPTY_STRING",
   errorMsg,
+  value,
+  onChange,
   type = "text",
   prefixIcon,
   register,
   prefixIconSize = 16.52,
-  ...props
-}: InputAtomProps) {
+}: TextInputAtomProps) {
   return (
     <div>
       <div className={`${styles.inputContainer} ${className}`}>
@@ -29,6 +30,8 @@ function Input({
         <input
           type={type}
           className={styles.input}
+          value={value}
+          onChange={onChange}
           {...register}
           placeholder={placeholder}
         />
