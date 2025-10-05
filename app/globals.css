@@ -443,3 +443,14 @@ button {
 .bgmediumGray {
   background-color: var(--color-medium-gray);
 }
+.termsLink {
+  color: var(--color-gold-rush-2);
+  text-align: right;
+  text-decoration: none;
+
+  transition: var(--transition-5);
+}
+
+.termsLink:hover {
+  color: var(--color-carbon);
+}

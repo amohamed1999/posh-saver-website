@@ -1,0 +1,17 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.cardTextBicester {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.underline {
+  text-decoration: underline;
+  margin-bottom: 24px;
+}
