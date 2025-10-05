@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import localFont from "next/font/local";
 import { Header, Footer } from "../components/molecules";
+import ToastProvider from "@/components/molecules/General/ToastProvider";
 
 const OpenSans = localFont({
   src: "../public/fonts/Open_Sans/OpenSans-VariableFont_wdth,wght.ttf",
@@ -86,9 +87,11 @@ export default function RootLayout({
       <body
         className={`${OpenSans.variable} ${BigShouldersText.variable} ${Roboto.variable} ${RobotoSlab.variable} ${PoppinsRegular.variable} ${PoppinsMedium.variable} ${PoppinsThin.variable} ${Montserrat.variable}`}
       >
-        <Header />
-        {children}
-        <Footer />
+        <ToastProvider>
+          <Header />
+          {children}
+          <Footer />
+        </ToastProvider>
       </body>
     </html>
   );

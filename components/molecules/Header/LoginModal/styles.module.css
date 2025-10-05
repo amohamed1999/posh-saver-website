@@ -1,0 +1,118 @@
+.headerTitle {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  margin-bottom: 36px;
+}
+
+.hearderTitleText {
+  line-height: 1 !important;
+}
+
+.submitBtn {
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 50px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 10px;
+
+  background-color: var(--color-gold-rush2);
+
+  &:hover {
+    background-color: var(--color-gold-rush3);
+    transition: background-color 0.3s ease;
+  }
+}
+
+.subText {
+  text-align: center;
+}
+
+.phoneInstructionText {
+  margin-bottom: 20px !important;
+  line-height: 20px !important;
+  opacity: 0.6;
+}
+
+.codeInputsContainerWithErorr {
+  margin-bottom: 46px;
+}
+
+.codeInputsContainer {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.codeInput {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 50px;
+  height: 50px;
+  padding: 10px;
+  border: 2px solid var(--color-medium-gray);
+  border-radius: 8px;
+
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--color-medium-gray);
+  text-align: center;
+
+  background-color: transparent;
+  outline: none;
+
+  /* Chrome, Safari, Edge, Opera */
+}
+
+.codeInput::-webkit-outer-spin-button,
+.codeInput::-webkit-inner-spin-button {
+  margin: 0 !important;
+  -webkit-appearance: none !important;
+}
+
+.codeInput:focus,
+.codeInput:active {
+  border: 2px solid var(--color-gold-rush2);
+}
+
+.codeInput[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.inputContainer {
+  margin-bottom: 16px;
+}
+
+.textInput {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--color-medium-gray);
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  outline: none;
+
+  &:focus {
+    border-color: var(--color-gold-rush2);
+  }
+}
+
+.inputError {
+  border-color: var(--color-ginger-beer);
+}
+
+.errorText {
+  margin-top: 4px;
+  font-size: 12px;
+}

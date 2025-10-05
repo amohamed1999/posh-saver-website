@@ -1,0 +1,43 @@
+.container {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+
+  width: 100%;
+  height: 42px;
+  padding-inline-end: 32px;
+
+  background-color: var(--color-gold-rush-2);
+}
+
+.row {
+  cursor: pointer;
+
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+}
+
+.row p {
+  margin: 0;
+}
+
+.row:hover p {
+  color: var(--color-white);
+  transition: all 0.3s;
+}
+
+.row:hover img {
+  filter: invert(1);
+  transition: all 0.3s;
+}
+
+@media (max-width: 768px) {
+  .container {
+    justify-content: space-around;
+    padding-inline-end: unset;
+  }
+}

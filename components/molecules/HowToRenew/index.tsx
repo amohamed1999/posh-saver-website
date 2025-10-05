@@ -26,16 +26,32 @@ function HowToRenew() {
                 </Text>
               </h3>
               <div className={style.content}>
-                <Text variant="roboto14Regular" color="mediumGray" className={style.height}>
+                <Text
+                  variant="roboto14Regular"
+                  color="mediumGray"
+                  className={style.height}
+                >
                   {item.descriptoins1}
                 </Text>
-                <Text variant="roboto14Regular" color="mediumGray" className={style.height}>
+                <Text
+                  variant="roboto14Regular"
+                  color="mediumGray"
+                  className={style.height}
+                >
                   {item.descriptoins2}
                 </Text>
-                <Text variant="roboto14Regular" color="mediumGray" className={style.height}>
+                <Text
+                  variant="roboto14Regular"
+                  color="mediumGray"
+                  className={style.height}
+                >
                   {item.descriptoins3}
                 </Text>
-                <Text variant="roboto14Regular" color="mediumGray" className={style.height}>
+                <Text
+                  variant="roboto14Regular"
+                  color="mediumGray"
+                  className={style.height}
+                >
                   {item.descriptoins4}
                 </Text>
               </div>

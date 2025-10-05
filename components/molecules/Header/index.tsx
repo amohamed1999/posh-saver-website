@@ -5,6 +5,7 @@ import { NavigationItem } from "./types";
 import Link from "next/link";
 import MobileNav from "./MobileNav";
 import DesktopNav from "./DesktopNav";
+import Topbar from "./Topbar";
 
 export const defaultNavigationItems: NavigationItem[] = [
   { id: "about", label: "About", href: "/about" },
@@ -94,6 +95,7 @@ export const defaultNavigationItems: NavigationItem[] = [
 export default function Header() {
   return (
     <header className={styles.header}>
+      <Topbar />
       {/* Logo Section */}
       <Link href="/" className={styles.logoSection}>
         <Image

@@ -1,8 +1,8 @@
 .parent {
-  background-color: var(--color-foggy-day);
   height: 100%;
+  padding: 10px 10px;
   text-align: center;
-  padding: 10px 10px ;
+  background-color: var(--color-foggy-day);
 
   .head {
     margin-bottom: min(20px, 1.389vw);
@@ -15,19 +15,22 @@
 
   .cards {
     display: flex;
-    justify-content: center;
     gap: 40px;
+    justify-content: center;
+
     width: 100%;
     max-width: 900px;
-    padding-block: 10px;
-    margin-inline: auto;
     margin-bottom: 50px;
+    margin-inline: auto;
+    padding-block: 10px;
     .card {
-      background-color: var(--color-foggy-day);
-      padding: 20px;
-      text-align: left;
-      box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
       width: 100%;
+      padding: 20px;
+
+      text-align: left;
+
+      background-color: var(--color-foggy-day);
+      box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
 
       .header {
         padding-bottom: 20px;
@@ -37,20 +40,17 @@
         display: flex;
         flex-direction: column;
         gap: 20px;
-        
       }
     }
   }
 }
 
-.height{
+.height {
   line-height: 1.8;
 }
 
-
 @media (max-width: 768px) {
- .cards{
-  flex-wrap: wrap;
- }
+  .cards {
+    flex-wrap: wrap;
   }
-
+}
