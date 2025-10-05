@@ -5,3 +5,4 @@ export { default as MainBanner } from "./Home/MainBanner";
 export { default as BicesterCollection } from "./Home/BicesterCollection";
 export { default as WhereToRedeem } from "./Home/WhereToRedeem";
 export { default as MembershipCard } from "./Memberships/MembershipCard";
+export { default as ProfileSidebar } from "./ProfileSidebar";

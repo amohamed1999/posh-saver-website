@@ -1,4 +1,5 @@
 import { protectedRoute } from "@/actions/utils";
+import ProfileSidebar from "@/components/molecules/ProfileSidebar";
 
 export default async function Layout({
   children,
@@ -6,5 +7,5 @@ export default async function Layout({
   children: React.ReactNode;
 }) {
   await protectedRoute();
-  return <>{children}</>;
+  return <ProfileSidebar>{children}</ProfileSidebar>;
 }
