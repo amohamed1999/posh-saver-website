@@ -14,7 +14,7 @@ export default async function Page() {
   return (
     <div>
       <div className={styles.cardContainer}>
-        <CustomCridetCard
+        {/* <CustomCridetCard
           letterType={
             userData?.results?.[0]?.cards[0]?.membership?.letters_type
           }
@@ -51,7 +51,7 @@ export default async function Page() {
           fourthFourNums={userData?.results?.[0]?.cards[0]?.card_number.slice(
             -4
           )}
-        />
+        /> */}
         {/* {userData?.results?.[0]?.cards[0]?.expiry_date &&
           dayjs().isAfter(
             dayjs(userData?.results?.[0]?.cards[0]?.expiry_date)

@@ -70,20 +70,11 @@ export const getAccessToken = cache(async () => {
     const cookieStore = await cookies();
     const token = cookieStore.get("access_token")?.value;
 
-    if (!token) return redirect("/no-index/login");
-
     return token;
   } catch (error) {
     // Handle the specific prerendering error
-    if (
-      error instanceof Error &&
-      error.message.includes("During prerendering, `cookies()` rejects")
-    ) {
-      return redirect("/no-index/login");
-    }
 
     console.error("Error getting session:", error);
-    return redirect("/no-index/login");
   }
 });
 
@@ -140,7 +131,10 @@ export const serverFetch = async (
 
   const fullUrl = process.env.DOMAIN_URL + `/${lang}/api` + endpoint;
 
-  const token = await getAccessToken();
+  let token;
+  try {
+    token = await getAccessToken();
+  } catch {}
 
   const {
     cache,
@@ -156,7 +150,7 @@ export const serverFetch = async (
     headers: {
       "Content-Type": "application/json",
       ...customHeaders,
-      Authorization: `Token ${token}`,
+      Authorization: token ? `Token ${token}` : "",
     },
     // Enable keep-alive for better performance
     keepalive: true,

@@ -253,7 +253,7 @@ const StepTwo = () => {
 function Form() {
   const router = useRouter();
   const [userEmail, setUserEmail] = useState<string>("");
-  const [isLoading, setIsLoading] = useState<boolean>(false);
+  const hideModalButtonRef = useRef<HTMLButtonElement>(null);
   const form = useForm<FormData>({
     defaultValues: {
       emailOrPhone: "",
@@ -264,14 +264,18 @@ function Form() {
     },
   });
 
-  const { handleSubmit, watch, reset } = form;
+  const {
+    handleSubmit,
+    watch,
+    reset,
+    formState: { isSubmitting },
+  } = form;
 
   const emailValue = watch("emailOrPhone");
   const otpValues = watch(["input0", "input1", "input2", "input3"]);
   const onSubmit: () => Promise<void> = handleSubmit(async (data: FormData) => {
     if (!userEmail) {
       // Step 1: Send OTP
-      setIsLoading(true);
       try {
         await sendOtpToCustomer(data.emailOrPhone.split(" ").join(""));
         setUserEmail(String(data.emailOrPhone));
@@ -279,10 +283,8 @@ function Form() {
         console.error(error);
         showToast({ toastType: "danger", title: error as string });
       }
-      setIsLoading(false);
     } else if (userEmail && otpValues.join("").length === 4) {
       // Step 2: Verify OTP
-      setIsLoading(true);
       const otpDigits = otpValues.join("");
       try {
         const result = await customerLogin(userEmail, otpDigits);
@@ -292,8 +294,8 @@ function Form() {
         if (result.success) {
           showToast({ toastType: "success", title: "Signed in successfully" });
           reset();
+          hideModalButtonRef?.current?.click();
           router.push("/profile");
-          router.refresh();
         } else {
           showToast({ toastType: "danger", title: result.message });
           console.error(result.error);
@@ -305,7 +307,6 @@ function Form() {
           title: "Something went wrong in login",
         });
       }
-      setIsLoading(false);
       setUserEmail("");
     }
   });
@@ -319,7 +320,7 @@ function Form() {
   return (
     <FormProvider {...form}>
       <form action={onSubmit} noValidate>
-        {isLoading ? (
+        {isSubmitting ? (
           <Loader size="Medium" containerStyle="" />
         ) : (
           <>
@@ -328,6 +329,13 @@ function Form() {
           </>
         )}
       </form>
+
+      <button
+        ref={hideModalButtonRef}
+        popoverTarget={"loginPopover"}
+        popoverTargetAction="hide"
+        style={{ display: "none" }}
+      ></button>
     </FormProvider>
   );
 }
