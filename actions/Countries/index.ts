@@ -10,8 +10,6 @@ export async function getCountries(params: GetCountriesParams) {
     if (value !== undefined && value !== null) query.append(key, String(value));
   });
 
-  );
-
   const res = await serverFetch(`/countries/?${query.toString()}`);
 
   if (!res.ok) {
