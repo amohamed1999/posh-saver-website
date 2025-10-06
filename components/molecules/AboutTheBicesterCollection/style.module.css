@@ -1,0 +1,51 @@
+.container {
+  background-color: var(--color-foggy-day);
+  height: 100%;
+  padding: 10px 0 75px 0;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.parent {
+  margin-top: 50px;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.text {
+  line-height: 25.2px;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.space {
+  margin-top: 45px;
+}
+
+.spacePlus {
+  margin-top: 90px;
+}
+
+.footer {
+  margin-bottom: 65px;
+}
+
+.effect:hover {
+  color: var(--color-black-4);
+  transition: 0.4s;
+}
+.block {
+  display: block;
+  margin-bottom: 20px;
+}
