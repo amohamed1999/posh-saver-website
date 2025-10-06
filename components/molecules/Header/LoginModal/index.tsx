@@ -318,6 +318,7 @@ function Form() {
 
   return (
     <FormProvider {...form}>
+      <div className={styles.parentInput}>
       <form action={onSubmit} noValidate>
         {isLoading ? (
           <Loader size="Medium" containerStyle="" />
@@ -328,6 +329,7 @@ function Form() {
           </>
         )}
       </form>
+      </div>
     </FormProvider>
   );
 }

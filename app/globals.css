@@ -39,6 +39,7 @@
   --color-black-2: #000000e6;
   --color-black-3: #00000000;
   --color-black-4: #000000;
+  --color-border-dark: #333;
 
   /* typography */
   --font-roboto-40-semibold: normal normal 600 40px/40px Roboto, sans-serif;
@@ -267,6 +268,9 @@ button {
 .gingerBeer {
   color: var(--color-ginger-beer);
 }
+.borderDark {
+  color: var(--color-border-dark);
+}
 .mushroomRisotto {
   color: var(--color-mushroom-risotto);
 }
@@ -442,4 +446,7 @@ button {
 }
 .bgmediumGray {
   background-color: var(--color-medium-gray);
+}
+.bgBorderDark {
+  color: var(--color-border-dark);
 }
