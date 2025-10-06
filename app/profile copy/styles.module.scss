@@ -1,0 +1,290 @@
+@import 'styles/all';
+
+.main {
+  @include mobile {
+    flex: 1;
+    flex-direction: column;
+  }
+
+  display: flex;
+  background-color: var(--Gray);
+}
+
+html[data-theme='etisalat'] {
+  .main {
+    padding-block-end: 12px;
+  }
+}
+
+.sideBarBG {
+  @include mobile {
+    width: 100%;
+    height: unset;
+  }
+
+  width: mobile-responsive(302px);
+  border-right: 1px solid var(--LightGrey);
+}
+.menuHeaderContainer,
+.drawerMenuHeaderContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  padding-top: 40px;
+  padding-inline: 20px;
+}
+
+html[data-theme='etisalat'] {
+  .menuHeaderContainer {
+    @include mobile {
+      display: none !important;
+    }
+  }
+}
+
+.menuBar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: start;
+
+  width: 100%;
+  height: 44px;
+  padding: 10px;
+
+  color: var(--White);
+  text-decoration: none;
+
+  background-color: transparent;
+  border: 1px solid var(--LightGrey);
+  border-radius: 10px;
+
+  transition: 0.3s all;
+  &:hover {
+    color: var(--Dark);
+    background-color: var(--Gold);
+  }
+  &:hover img {
+    filter: invert(1);
+  }
+  &:hover p {
+    color: var(--Dark);
+  }
+}
+html[data-theme='etisalat'] {
+  .menuBar {
+    &:hover img {
+      filter: invert(0);
+    }
+
+    img {
+      filter: invert(1);
+    }
+  }
+}
+.sideBarText {
+  color: var(--DarkText);
+  text-transform: capitalize;
+}
+
+.activeButton {
+  color: var(--Dark);
+  background-color: var(--Gold);
+  img {
+    filter: invert(1);
+  }
+  p {
+    color: var(--Dark) !important;
+  }
+}
+html[data-theme='etisalat'] {
+  .activeButton {
+    &:hover img {
+      filter: invert(0);
+    }
+    img {
+      filter: invert(0);
+    }
+  }
+}
+
+.spaceBlock {
+  @include mobile {
+    height: 100%;
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-inline: 8px;
+  }
+
+  width: 100%;
+  padding-top: 40px;
+  padding-bottom: 50px;
+  padding-inline-start: 50px;
+}
+
+html[data-theme='etisalat'] {
+  .spaceBlock {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+}
+
+.spaceInline {
+  @include mobile {
+    padding-inline-end: unset;
+  }
+
+  padding-inline-end: vw(176px);
+}
+.cardContainer {
+  @include mobile {
+    gap: 30px;
+  }
+
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+
+  width: 100%;
+  padding-bottom: 41px;
+  .visaCard {
+    max-width: 100%;
+  }
+
+  @media screen and (max-width: 500px) {
+    flex-wrap: wrap;
+  }
+}
+.infoContainer {
+  width: 100%;
+  padding-block: 20px;
+  padding-inline: 10px;
+
+  background: var(--Dark);
+  border: 1px solid var(--LightGrey);
+  border-radius: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 6px 2px var(--Gold);
+}
+.rowContainer {
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+}
+.dataContainer {
+  display: flex;
+  padding-inline-start: 15px;
+  :nth-child(2) {
+    word-break: break-all;
+  }
+  .first {
+    width: mobile-responsive(150px);
+    word-break: keep-all;
+  }
+}
+
+html[data-theme='etisalat'] {
+  .dataContainer {
+    flex-direction: column;
+  }
+}
+
+.editIconContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: fit-content;
+  margin-inline-end: 33px;
+  img {
+    cursor: pointer;
+    width: 24px !important;
+    height: 24px !important;
+  }
+  .arrows {
+    transform: rotate(270deg);
+  }
+}
+.line {
+  width: 100%;
+  height: 1px;
+  margin-block: 15px;
+  background-color: var(--LightGrey);
+}
+.cursorPointer {
+  cursor: pointer;
+}
+.countryInput {
+  @include mobile {
+    width: 100%;
+  }
+
+  width: 50%;
+  span {
+    color: var(--White);
+  }
+  input {
+    height: 44px;
+    color: var(--White) !important;
+    background-color: transparent !important;
+  }
+}
+.inputStyle {
+  border: 1px solid var(--LightGrey);
+  border-radius: 10px;
+}
+.collapseStyle {
+  margin-block: 20px;
+  padding: 20px;
+  border: 1px solid var(--LightGrey);
+  border-radius: 10px;
+}
+
+.inputContainerStyle {
+  span {
+    color: var(--White);
+  }
+}
+
+.renewBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 149px;
+  height: 40px;
+
+  color: var(--Gold);
+
+  background-color: transparent;
+  border: 1px solid var(--Gold);
+  border-radius: 10px;
+
+  transition: 0.3s all;
+  &:hover {
+    color: var(--White);
+    background-color: var(--Gold);
+  }
+
+  @media screen and (max-width: 500px) {
+    width: 100%;
+  }
+}
+
+.menu {
+  @include mobile {
+    display: block;
+    padding: 20px;
+  }
+
+  display: none;
+}
+
+.spinnerContainer {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}

@@ -140,6 +140,8 @@ export const serverFetch = async (
 
   const fullUrl = process.env.DOMAIN_URL + `/${lang}/api` + endpoint;
 
+  const token = await getAccessToken();
+
   const {
     cache,
     revalidate,
@@ -154,6 +156,7 @@ export const serverFetch = async (
     headers: {
       "Content-Type": "application/json",
       ...customHeaders,
+      Authorization: `Token ${token}`,
     },
     // Enable keep-alive for better performance
     keepalive: true,

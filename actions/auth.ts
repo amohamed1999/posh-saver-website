@@ -5,7 +5,6 @@ import { mockDelay, serverFetch, storeSecureSession } from "./utils";
 import { redirect } from "next/navigation";
 
 export async function sendOtpToCustomer(email: string) {
-  await mockDelay();
   const response = await serverFetch("/users/customer_otp/", {
     method: "POST",
     body: JSON.stringify({ phone_or_email: email }),
