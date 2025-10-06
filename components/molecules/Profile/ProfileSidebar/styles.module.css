@@ -4,9 +4,6 @@
 }
 
 /* Sidebar styles */
-.sidebar {
-  border-right: 1px solid var(--color-medium-gray);
-}
 
 /* Desktop navigation */
 .desktopNav {

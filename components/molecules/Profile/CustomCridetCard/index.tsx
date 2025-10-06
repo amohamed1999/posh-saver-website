@@ -6,12 +6,6 @@ import { CustomCridetCardProps } from "./types";
 import Image from "next/image";
 import CARD_LETTERS from "@/constants/CardLetters";
 
-// const GoboldThin = localFont({
-//   src: "../../../public/Fonts/Gobold-Thin.ttf",
-//   variable: "--font-GoboldThin",
-//   display: "swap",
-// });
-
 export default function CustomCridetCard({
   containerStyle,
   isZoom = false,
@@ -116,6 +110,7 @@ export default function CustomCridetCard({
           <div className={`${styles.cardNumber} ${styles.first}`}>
             {firstFourNums.split("").map((letter: string, index: number) => (
               <Image
+                key={`firstFourNumsletter${letter}${index}`}
                 style={{
                   display: "inline-block",
                   width: "17px",
@@ -130,6 +125,7 @@ export default function CustomCridetCard({
             ))}{" "}
             {secondFourNums.split("").map((letter: string, index: number) => (
               <Image
+                key={`secondFourNumsletter${letter}${index}`}
                 style={{
                   display: "inline-block",
                   width: "17px",
@@ -144,6 +140,7 @@ export default function CustomCridetCard({
             ))}{" "}
             {thirdFourNums.split("").map((letter: string, index: number) => (
               <Image
+                key={`thirdFourNumsletter${letter}${index}`}
                 style={{
                   display: "inline-block",
                   width: "17px",
@@ -158,6 +155,7 @@ export default function CustomCridetCard({
             ))}{" "}
             {fourthFourNums.split("").map((letter: string, index: number) => (
               <Image
+                key={`fourthFourNumsletter${letter}${index}`}
                 style={{
                   display: "inline-block",
                   width: "17px",

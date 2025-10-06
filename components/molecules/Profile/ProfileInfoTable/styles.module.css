@@ -1,0 +1,81 @@
+.infoContainer {
+  width: 100%;
+  padding-block: 20px;
+  padding-inline: 10px;
+
+  background: var(--color-black-pearl-6);
+  border: 1px solid var(--color-medium-gray);
+  border-radius: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 6px 2px var(--color-gold-rush-2);
+}
+.rowContainer {
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+}
+.dataContainer {
+  display: flex;
+  padding-inline-start: 15px;
+}
+.dataContainer:nth-child(2) {
+  word-break: break-all;
+}
+
+.first {
+  width: min(39.47vw, 150px);
+  word-break: keep-all;
+}
+
+.editIconContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: fit-content;
+  margin-inline-end: 33px;
+}
+
+.editIconContainer img {
+  cursor: pointer;
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.editIconContainer .arrows {
+  transform: rotate(270deg);
+}
+
+.line {
+  width: 100%;
+  height: 1px;
+  margin-block: 15px;
+  background-color: var(--color-medium-gray);
+}
+
+/* helpers that replaced bootstrap utilities used in the TSX */
+.fieldColumn {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.rowGap3 {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+}
+.renewBtn {
+  background: var(--color-gold-rush-2);
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.mt3 {
+  margin-top: 12px;
+}
+.fieldSingle {
+  width: 100%;
+}

@@ -1,139 +1,142 @@
-'use client'
-import { useEffect, useState } from 'react'
-import editIcon from '/public/Images/editIcon.svg'
-import styles from './styles.module.scss'
-import TextAtom from '../../components/atoms/TextAtom/TextAtom'
-import ModalWrapper from '../../components/molecules/ModalWrapper'
-import Image from 'next/image'
-import CustomCridetCard from '../../components/molecules/CustomCridetCard'
+"use client";
+import { useEffect, useState } from "react";
+import editIcon from "/public/Images/editIcon.svg";
+import styles from "./styles.module.scss";
+import TextAtom from "../../components/atoms/TextAtom/TextAtom";
+import ModalWrapper from "../../components/molecules/ModalWrapper";
+import Image from "next/image";
+import CustomCridetCard from "../../components/molecules/CustomCridetCard";
 import {
   useGetCustomersQuery,
   useRenewCustomerCardMutation,
   useUpdateCustomerMutation,
-} from '../../apis/services/customers'
-import SpinnerAtom from '../../components/atoms/SpinnerAtom'
-import dayjs from 'dayjs'
-import { useAppSelector } from '../../reducers/hooks'
-import { Controller, useForm } from 'react-hook-form'
-import showToast from '../../utils/showToast'
-import handleErrors from '../../utils/handleErrors'
-import SelectionInputAtom from '../../components/atoms/SelectionInputAtom'
-import { isValidPhoneNumber, parsePhoneNumber } from 'react-phone-number-input'
-import TextInputAtom from '../../components/atoms/TextInputAtom'
-import { Customer } from '../../apis/types/customers'
-import { useGetAllCountriesQuery } from '../../apis/services/countries'
-import { AllCountriesItem } from '../../apis/types/countries'
-import { optionType } from '../../components/atoms/SelectionInputAtom/types'
+} from "../../apis/services/customers";
+import SpinnerAtom from "../../components/atoms/SpinnerAtom";
+import dayjs from "dayjs";
+import { useAppSelector } from "../../reducers/hooks";
+import { Controller, useForm } from "react-hook-form";
+import showToast from "../../utils/showToast";
+import handleErrors from "../../utils/handleErrors";
+import SelectionInputAtom from "../../components/atoms/SelectionInputAtom";
+import { isValidPhoneNumber, parsePhoneNumber } from "react-phone-number-input";
+import TextInputAtom from "../../components/atoms/TextInputAtom";
+import { Customer } from "../../apis/types/customers";
+import { useGetAllCountriesQuery } from "../../apis/services/countries";
+import { AllCountriesItem } from "../../apis/types/countries";
+import { optionType } from "../../components/atoms/SelectionInputAtom/types";
 
 const Profile = () => {
-  const Token = useAppSelector((state) => state.auth.token)
+  const Token = useAppSelector((state) => state.auth.token);
 
-  const [isEditVisible, setIsEditVisible] = useState(false)
-  const [editTarget, setEditTarget] = useState('')
+  const [isEditVisible, setIsEditVisible] = useState(false);
+  const [editTarget, setEditTarget] = useState("");
 
   const onClose = () => {
-    setIsEditVisible(false)
-  }
+    setIsEditVisible(false);
+  };
 
   const {
     data: userData,
     isLoading,
     isFetching,
-  } = useGetCustomersQuery({ page_size: 1 }, { skip: !Token })
-  const { data: countries } = useGetAllCountriesQuery()
+  } = useGetCustomersQuery({ page_size: 1 }, { skip: !Token });
+  const { data: countries } = useGetAllCountriesQuery();
 
   const [updateCustomer, { isLoading: isUpdateCustomerLoading }] =
-    useUpdateCustomerMutation()
+    useUpdateCustomerMutation();
 
   const [renewCard, { isLoading: isRenewCardLoading }] =
-    useRenewCustomerCardMutation()
+    useRenewCustomerCardMutation();
 
   const {
     control,
     setValue,
     formState: { errors },
     handleSubmit,
-  } = useForm()
+  } = useForm();
 
   useEffect(() => {
-    setValue('first_name', userData?.results?.[0]?.first_name)
-    setValue('last_name', userData?.results?.[0]?.last_name)
-    setValue('title', userData?.results?.[0]?.title)
-    setValue('email', userData?.results?.[0]?.email)
-    setValue('country', userData?.results?.[0]?.country)
-    setValue('country_name', userData?.results?.[0]?.country_name)
-    setValue('residential_country', userData?.results?.[0]?.residential_country)
+    setValue("first_name", userData?.results?.[0]?.first_name);
+    setValue("last_name", userData?.results?.[0]?.last_name);
+    setValue("title", userData?.results?.[0]?.title);
+    setValue("email", userData?.results?.[0]?.email);
+    setValue("country", userData?.results?.[0]?.country);
+    setValue("country_name", userData?.results?.[0]?.country_name);
     setValue(
-      'residential_country_name',
+      "residential_country",
+      userData?.results?.[0]?.residential_country
+    );
+    setValue(
+      "residential_country_name",
       userData?.results?.[0]?.residential_country_name
-    )
-    setValue('mobile', userData?.results?.[0]?.mobile)
-  }, [userData])
+    );
+    setValue("mobile", userData?.results?.[0]?.mobile);
+  }, [userData]);
 
   if (isFetching || isLoading || !Token) {
     return (
       <div className={styles.spinnerContainer}>
         <SpinnerAtom size="Large" />
       </div>
-    )
+    );
   }
 
   const onSubmit = (data: any) => {
     if (userData?.results[0].id) {
       const customerData: Partial<
-        Omit<Customer, 'created_on' | 'modified_on' | 'id' | 'notes' | 'status'>
+        Omit<Customer, "created_on" | "modified_on" | "id" | "notes" | "status">
       > = {
         ...data,
         mobile_code: parsePhoneNumber(data.mobile)
           ?.formatInternational()
-          .split(' ')[0],
+          .split(" ")[0],
         mobile_code_char: parsePhoneNumber(data.mobile)?.country,
         mobile: parsePhoneNumber(data.mobile)
           ?.formatInternational()
-          .split(' ')
+          .split(" ")
           .slice(1)
-          .join(''),
-      }
+          .join(""),
+      };
 
       updateCustomer([String(userData?.results[0].id), customerData])
         .unwrap()
         .then(() => {
           showToast({
-            toastType: 'success',
+            toastType: "success",
             title: `Your data has been updated successfully!`,
             showCloseIcon: true,
-          })
+          });
         })
-        .catch(handleErrors)
+        .catch(handleErrors);
     } else {
       showToast({
-        toastType: 'danger',
+        toastType: "danger",
         title: `Something went wrong!`,
         showCloseIcon: true,
-      })
+      });
     }
 
-    setEditTarget('')
-    setIsEditVisible(false)
-  }
+    setEditTarget("");
+    setIsEditVisible(false);
+  };
 
   const handleRenewCard = () => {
-    const cardId = userData?.results?.[0]?.cards?.[0]?.id
+    const cardId = userData?.results?.[0]?.cards?.[0]?.id;
     if (cardId)
       renewCard({
         card_id: String(cardId),
       })
         .unwrap()
         .then((res) => {
-          if (res?.payment_link) window.location.href = res.payment_link
+          if (res?.payment_link) window.location.href = res.payment_link;
         })
-        .catch(handleErrors)
-  }
+        .catch(handleErrors);
+  };
 
   const accountData = [
     {
-      label: 'Name',
-      value: `${userData?.results?.[0]?.title ?? ''} ${userData?.results?.[0]?.first_name ?? ''} ${userData?.results?.[0]?.last_name ?? ''}`,
+      label: "Name",
+      value: `${userData?.results?.[0]?.title ?? ""} ${userData?.results?.[0]?.first_name ?? ""} ${userData?.results?.[0]?.last_name ?? ""}`,
       editeInputs: (
         <form onSubmit={handleSubmit(onSubmit)}>
           <div className="w-100 d-flex flex-column gap-1">
@@ -141,20 +144,20 @@ const Profile = () => {
               control={control}
               name="title"
               rules={{
-                required: 'Title is required',
+                required: "Title is required",
               }}
               render={({ field }) => (
                 <SelectionInputAtom
                   label="Title"
                   options={[
-                    { label: 'Mr', value: 'Mr' },
-                    { label: 'Mrs', value: 'Mrs' },
-                    { label: 'Ms', value: 'Ms' },
+                    { label: "Mr", value: "Mr" },
+                    { label: "Mrs", value: "Mrs" },
+                    { label: "Ms", value: "Ms" },
                   ]}
                   placeholder="Title"
                   onChange={field.onChange}
                   value={field.value}
-                  status={errors?.title?.message ? 'error' : ''}
+                  status={errors?.title?.message ? "error" : ""}
                   errorMsg={errors?.title?.message as string}
                 />
               )}
@@ -167,7 +170,7 @@ const Profile = () => {
                 control={control}
                 name="first_name"
                 rules={{
-                  required: 'First Name is required',
+                  required: "First Name is required",
                 }}
                 render={({ field }) => (
                   <TextInputAtom
@@ -175,7 +178,7 @@ const Profile = () => {
                     placeholder="First Name"
                     onChange={field.onChange}
                     value={field.value}
-                    status={errors?.first_name?.message ? 'error' : 'default'}
+                    status={errors?.first_name?.message ? "error" : "default"}
                     errorMsg={errors?.first_name?.message as string}
                   />
                 )}
@@ -186,7 +189,7 @@ const Profile = () => {
                 control={control}
                 name="last_name"
                 rules={{
-                  required: 'Last Name is required',
+                  required: "Last Name is required",
                 }}
                 render={({ field }) => (
                   <TextInputAtom
@@ -194,7 +197,7 @@ const Profile = () => {
                     placeholder="Last Name"
                     onChange={field.onChange}
                     value={field.value}
-                    status={errors?.last_name?.message ? 'error' : 'default'}
+                    status={errors?.last_name?.message ? "error" : "default"}
                     errorMsg={errors?.last_name?.message as string}
                   />
                 )}
@@ -207,8 +210,8 @@ const Profile = () => {
       ),
     },
     {
-      label: 'Mobile',
-      value: userData?.results?.[0]?.mobile ?? '',
+      label: "Mobile",
+      value: userData?.results?.[0]?.mobile ?? "",
       editeInputs: (
         <form onSubmit={handleSubmit(onSubmit)}>
           <Controller
@@ -216,10 +219,10 @@ const Profile = () => {
             name="mobile"
             rules={{
               validate: (value) =>
-                !isValidPhoneNumber(String(value).split(' ').join(''))
-                  ? 'Invalid phone number'
+                !isValidPhoneNumber(String(value).split(" ").join(""))
+                  ? "Invalid phone number"
                   : true,
-              required: 'Phone Number is required',
+              required: "Phone Number is required",
             }}
             render={({ field }) => (
               <TextInputAtom
@@ -227,17 +230,17 @@ const Profile = () => {
                 onChange={field.onChange}
                 label="Mobile"
                 value={
-                  !Number.isNaN(Number(String(field.value).split(' ').join('')))
-                    ? String(field.value).includes('+')
+                  !Number.isNaN(Number(String(field.value).split(" ").join("")))
+                    ? String(field.value).includes("+")
                       ? parsePhoneNumber(
                           String(field.value)
                         )?.formatInternational()
                       : parsePhoneNumber(
-                          '+' + String(field.value)
+                          "+" + String(field.value)
                         )?.formatInternational()
                     : field.value
                 }
-                status={errors?.mobile?.message ? 'error' : 'default'}
+                status={errors?.mobile?.message ? "error" : "default"}
                 errorMsg={errors?.mobile?.message as string}
               />
             )}
@@ -248,8 +251,8 @@ const Profile = () => {
       ),
     },
     {
-      label: 'E-mail',
-      value: userData?.results?.[0]?.email ?? '',
+      label: "E-mail",
+      value: userData?.results?.[0]?.email ?? "",
       editeInputs: (
         <form onSubmit={handleSubmit(onSubmit)}>
           <div className="w-100 ">
@@ -263,15 +266,15 @@ const Profile = () => {
                     value
                   )
                     ? true
-                    : 'Invalid Email',
-                required: 'Email is required',
+                    : "Invalid Email",
+                required: "Email is required",
               }}
               render={({ field }) => (
                 <TextInputAtom
                   placeholder="Email"
                   onChange={field.onChange}
                   value={field.value}
-                  status={errors?.email?.message ? 'error' : 'default'}
+                  status={errors?.email?.message ? "error" : "default"}
                   errorMsg={errors?.email?.message as string}
                 />
               )}
@@ -282,21 +285,21 @@ const Profile = () => {
       ),
     },
     {
-      label: 'Country',
-      value: userData?.results?.[0]?.country_name ?? '',
+      label: "Country",
+      value: userData?.results?.[0]?.country_name ?? "",
       editeInputs: (
         <form onSubmit={handleSubmit(onSubmit)}>
           <Controller
             control={control}
             name="country"
             rules={{
-              required: 'Country is required',
+              required: "Country is required",
             }}
             render={({ field }) => (
               <SelectionInputAtom
                 showSearch
                 onFilter={(search, item) =>
-                  (item?.label.toLowerCase() ?? '').includes(
+                  (item?.label.toLowerCase() ?? "").includes(
                     search.toLowerCase()
                   )
                 }
@@ -309,11 +312,11 @@ const Profile = () => {
                 placeholder="Country"
                 label="Country"
                 onChange={(e, value) => {
-                  field.onChange(e)
-                  setValue('country_name', (value as optionType).label)
+                  field.onChange(e);
+                  setValue("country_name", (value as optionType).label);
                 }}
                 value={String(field.value)}
-                status={errors?.country?.message ? 'error' : ''}
+                status={errors?.country?.message ? "error" : ""}
                 errorMsg={errors?.country?.message as string}
               />
             )}
@@ -324,21 +327,21 @@ const Profile = () => {
       ),
     },
     {
-      label: 'Residence',
-      value: userData?.results?.[0]?.residential_country_name ?? '',
+      label: "Residence",
+      value: userData?.results?.[0]?.residential_country_name ?? "",
       editeInputs: (
         <form onSubmit={handleSubmit(onSubmit)}>
           <Controller
             control={control}
             name="residential_country"
             rules={{
-              required: 'Residence is required',
+              required: "Residence is required",
             }}
             render={({ field }) => (
               <SelectionInputAtom
                 showSearch
                 onFilter={(search, item) =>
-                  (item?.label.toLowerCase() ?? '').includes(
+                  (item?.label.toLowerCase() ?? "").includes(
                     search.toLowerCase()
                   )
                 }
@@ -351,14 +354,14 @@ const Profile = () => {
                 placeholder="Residence"
                 label="Residence"
                 onChange={(e, value) => {
-                  field.onChange(e)
+                  field.onChange(e);
                   setValue(
-                    'residential_country_name',
+                    "residential_country_name",
                     (value as optionType).label
-                  )
+                  );
                 }}
                 value={String(field.value)}
-                status={errors?.residence?.message ? 'error' : ''}
+                status={errors?.residence?.message ? "error" : ""}
                 errorMsg={errors?.residence?.message as string}
               />
             )}
@@ -368,7 +371,7 @@ const Profile = () => {
         </form>
       ),
     },
-  ]
+  ];
 
   return (
     <div className={styles.spaceInline}>
@@ -394,7 +397,7 @@ const Profile = () => {
           cardHolder={`${userData?.results?.[0]?.first_name} ${userData?.results?.[0]?.last_name}`}
           expiaryDate={dayjs(
             userData?.results?.[0]?.cards[0]?.expiry_date
-          ).format('MM/YY')}
+          ).format("MM/YY")}
           firstFourNums={userData?.results?.[0]?.cards[0]?.card_number.slice(
             0,
             4
@@ -443,8 +446,8 @@ const Profile = () => {
               <div
                 className={styles.editIconContainer}
                 onClick={() => {
-                  setIsEditVisible(true)
-                  setEditTarget(data.label)
+                  setIsEditVisible(true);
+                  setEditTarget(data.label);
                 }}
               >
                 <Image
@@ -460,6 +463,7 @@ const Profile = () => {
           </div>
         ))}
       </div>
+
       {isEditVisible && (
         <ModalWrapper
           setIsVisible={setIsEditVisible}
@@ -479,7 +483,7 @@ const Profile = () => {
         </ModalWrapper>
       )}
     </div>
-  )
-}
+  );
+};
 
-export default Profile
+export default Profile;
