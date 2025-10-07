@@ -1,0 +1,96 @@
+stages:
+  - build
+  - deploy
+
+build:
+  image: node:24.6.0
+  stage: build
+  cache:
+    paths:
+      - .next/cache/
+
+  before_script:
+    - npm install -f
+
+  script:
+    - npm run build
+
+  artifacts:
+    paths:
+      - .next/
+
+  only:
+    - staging
+    - prerelease
+
+  timeout: 15 minutes
+  when: manual
+
+deploy-staging:
+  stage: deploy
+  image: alpine:3.18
+
+  before_script:
+    - 'command -v ssh-agent >/dev/null || ( apk add --update openssh )'
+    - apk add --update rsync
+    - eval $(ssh-agent -s)
+    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add -
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan $VM_IP_ADDRESS >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+
+  script:
+    - rsync --delete-after -va .next/ $SSH_USER@$VM_IP_ADDRESS:/var/www/html/posh-saver-website/.next/
+    - echo -e
+      "
+      cd /var/www/html/posh-saver-website/;
+      rm package-lock.json;
+      git checkout yarn.lock;
+      git pull origin staging;
+      source ~/.nvm/nvm.sh;
+      nvm use node v24.6.0;
+      npm i;
+      pm2 restart poshsaver_website_staging;
+      " | ssh $SSH_USER@$VM_IP_ADDRESS
+
+  only:
+    - staging
+
+  timeout: 15 minutes
+  when: manual
+
+
+deploy-prerelease:
+  stage: deploy
+  image: alpine:3.18
+
+  before_script:
+    - 'command -v ssh-agent >/dev/null || ( apk add --update openssh )'
+    - apk add --update rsync
+    - eval $(ssh-agent -s)
+    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add -
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan $VM_IP_ADDRESS >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+
+  script:
+    - rsync --delete-after -va .next/ $SSH_USER@$VM_IP_ADDRESS:/var/www/html/posh-saver-website-pre/.next/
+    - echo -e
+      "
+      cd /var/www/html/posh-saver-website-pre/;
+      rm package-lock.json;
+      git checkout yarn.lock;
+      git pull origin prerelease;
+      source ~/.nvm/nvm.sh;
+      nvm use node v24.6.0;
+      npm i;
+      pm2 restart poshsaver_website_prerelease;
+      " | ssh $SSH_USER@$VM_IP_ADDRESS
+
+  only:
+    - prerelease
+
+  timeout: 15 minutes
+  when: manual
