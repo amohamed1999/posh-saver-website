@@ -132,13 +132,11 @@ const StepTwo = () => {
           OTP
         </Text>
       </div>
-      <Text
-        variant="roboto14Regular"
-        color="mediumGray"
-        className={styles.subText}
-      >
-        Kindly enter the OTP sent to {watch("emailOrPhone")}
-      </Text>
+      <div className={styles.parentHeader}>
+        <Text variant="roboto14Regular" color="mediumGray">
+          Kindly enter the OTP sent to {watch("emailOrPhone")}
+        </Text>
+      </div>
       <div className={styles.codeInputsContainerWithErorr}>
         <div className={styles.codeInputsContainer}>
           {refs.map((item, index) => {
@@ -232,13 +230,11 @@ const StepTwo = () => {
           errors?.input1 ||
           errors?.input2 ||
           errors?.input3) && (
-          <Text
-            variant="roboto18Semibold"
-            color="gingerBeer"
-            className={styles.subText}
-          >
-            Invalid OTP
-          </Text>
+          <div className={styles.subText}>
+            <Text variant="roboto18Semibold" color="gingerBeer">
+              Invalid OTP
+            </Text>
+          </div>
         )}
       </div>
       <button className={styles.submitBtn} type="submit">
@@ -319,23 +315,25 @@ function Form() {
 
   return (
     <FormProvider {...form}>
-      <form action={onSubmit} noValidate>
-        {isSubmitting ? (
-          <Loader size="Medium" containerStyle="" />
-        ) : (
-          <>
-            {isStepOne && <StepOne />}
-            {isStepTwo && <StepTwo />}
-          </>
-        )}
-      </form>
+      <div className={styles.parentInput}>
+        <form action={onSubmit} noValidate>
+          {isSubmitting ? (
+            <Loader size="Medium" containerStyle="" />
+          ) : (
+            <>
+              {isStepOne && <StepOne />}
+              {isStepTwo && <StepTwo />}
+            </>
+          )}
+        </form>
 
-      <button
-        ref={hideModalButtonRef}
-        popoverTarget={"loginPopover"}
-        popoverTargetAction="hide"
-        style={{ display: "none" }}
-      ></button>
+        <button
+          ref={hideModalButtonRef}
+          popoverTarget={"loginPopover"}
+          popoverTargetAction="hide"
+          style={{ display: "none" }}
+        />
+      </div>
     </FormProvider>
   );
 }
