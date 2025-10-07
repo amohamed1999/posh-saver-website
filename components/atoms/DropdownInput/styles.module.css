@@ -111,7 +111,7 @@
 .selectInput span {
   font-size: 14px;
   line-height: 20px;
-  color: var(--color-text-100);
+  color:var(--color-gold-rush-2) !important;
 }
 
 .errorMsg {
