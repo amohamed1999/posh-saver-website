@@ -132,13 +132,14 @@ const StepTwo = () => {
           OTP
         </Text>
       </div>
+      <div className={styles.parentHeader}>
       <Text
         variant="roboto14Regular"
         color="mediumGray"
-        className={styles.subText}
       >
         Kindly enter the OTP sent to {watch("emailOrPhone")}
       </Text>
+      </div>
       <div className={styles.codeInputsContainerWithErorr}>
         <div className={styles.codeInputsContainer}>
           {refs.map((item, index) => {
@@ -232,13 +233,15 @@ const StepTwo = () => {
           errors?.input1 ||
           errors?.input2 ||
           errors?.input3) && (
-          <Text
+         <div className={styles.subText}>
+           <Text
             variant="roboto18Semibold"
             color="gingerBeer"
-            className={styles.subText}
+            
           >
             Invalid OTP
           </Text>
+         </div>
         )}
       </div>
       <button className={styles.submitBtn} type="submit">
@@ -321,7 +324,9 @@ function Form() {
       <div className={styles.parentInput}>
       <form action={onSubmit} noValidate>
         {isLoading ? (
-          <Loader size="Medium" containerStyle="" />
+          <div className={styles.loader}>
+            <Loader size="Medium" containerStyle=""/>
+          </div> 
         ) : (
           <>
             {isStepOne && <StepOne />}
