@@ -1,4 +1,4 @@
-import styles from "./styles.module.css";
+import styles from "./style.module.css";
 import Icon from "../Icon";
 import Text from "../Text";
 import { TextInputAtomProps } from "./types";
