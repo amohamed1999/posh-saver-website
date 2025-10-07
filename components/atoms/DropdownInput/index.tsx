@@ -30,6 +30,7 @@ export default function DropdownInput({
   prefixIconSize = 16.52,
   ...props
 }: DropdownInputAtomProps) {
+  const id = `selectInput${Math.random()}`;
   const translatedOptions = useMemo(
     () =>
       options?.map((option) => ({
@@ -46,7 +47,10 @@ export default function DropdownInput({
   );
 
   return (
-    <div className={`${containerStyle} ${prefixIcon ? styles.withPrefix : ""}`}>
+    <div
+      id={id}
+      className={`${containerStyle} ${prefixIcon ? styles.withPrefix : ""}`}
+    >
       {!!label && (
         <Text
           variant="opensans14Regular"
@@ -75,6 +79,12 @@ export default function DropdownInput({
           className={`${styles.selectInput}  ${styles[mode]} ${
             errorMsg ? styles.hasError : ""
           } `}
+          getPopupContainer={(trigger: HTMLElement | null) => {
+            return (
+              (trigger?.parentNode as HTMLElement) ??
+              document.getElementById(id)
+            );
+          }}
           placeholder={placeholder || "SELECT"}
           onChange={onChange}
           value={value}

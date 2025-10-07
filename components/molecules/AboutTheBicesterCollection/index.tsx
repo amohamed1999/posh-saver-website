@@ -1,4 +1,4 @@
-import style from "./style.module.css"
+import style from "./style.module.css";
 import Text from "@/components/atoms/Text";
 import { VillagesContent } from "@/constants/dummyData/AboutTheBicesterCollection";
 import { VillData } from "@/constants/dummyData/AboutTheBicesterCollection";
@@ -33,13 +33,11 @@ function AboutTheBicesterCollectin() {
           >
             {VillagesContent?.descrapionTwo}
             <Link href="https://www.thebicestercollection.com/ru/destinations">
-            
               <Text
                 variant="roboto14Regular"
                 color="goldRush2"
                 className={style.effect}
               >
-               
                 {VillagesContent?.link}
               </Text>
             </Link>
@@ -91,7 +89,7 @@ function AboutTheBicesterCollectin() {
         </div>
       </div>
     </div>
-  )
+  );
 }
 
-export default AboutTheBicesterCollectin
+export default AboutTheBicesterCollectin;

@@ -1,17 +1,17 @@
 .container {
-  background-color: var(--color-foggy-day);
   height: 100%;
   padding: 10px 0 75px 0;
+  background-color: var(--color-foggy-day);
 }
 
 .header {
-  text-align: center;
   margin-bottom: 20px;
+  text-align: center;
 }
 
 .parent {
-  margin-top: 50px;
   max-width: 900px;
+  margin-top: 50px;
   margin-inline: auto;
 }
 

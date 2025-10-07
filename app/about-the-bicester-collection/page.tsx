@@ -1,8 +1,6 @@
 import AboutTheBicesterCollectin from "@/components/molecules/AboutTheBicesterCollection";
 function AboutTheBicesterCollection() {
-  return (
-    <AboutTheBicesterCollectin/>
-  );
+  return <AboutTheBicesterCollectin />;
 }
 
 export default AboutTheBicesterCollection;
