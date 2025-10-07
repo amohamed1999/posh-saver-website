@@ -2,22 +2,22 @@ import { SidebarLink } from "@/components/molecules/Profile/ProfileSidebar/types
 
 export const SIDEBAR_LINKS: SidebarLink[] = [
   {
-    href: "profile",
+    href: "/profile",
     title: "Profile",
     icon: "attraction",
   },
   {
-    href: "quotations",
+    href: "/profile/quotations",
     title: "Quotations",
     icon: "attraction",
   },
   {
-    href: "confirmations",
+    href: "/profile/confirmations",
     title: "Confirmations",
     icon: "attraction",
   },
   {
-    href: "my-wallet",
+    href: "/profile/my-wallet",
     title: "My Wallet",
     icon: "attraction",
   },
