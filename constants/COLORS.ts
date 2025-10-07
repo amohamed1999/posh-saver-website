@@ -37,7 +37,7 @@ const COLORS = {
   black3: "#00000000",
   black4: "#000000",
   gray: "#7A7A7A",
-  borderDark:"#333"
+  black5:"#333"
 };
 
 export default COLORS;
