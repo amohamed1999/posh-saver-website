@@ -6,8 +6,8 @@
 
 /* Firefox */
 .container input[type="number"] {
-  appearance: textfield;
   -moz-appearance: textfield;
+  appearance: textfield;
 }
 
 .inputContent {
@@ -17,9 +17,9 @@
   align-items: center;
 
   width: 100%;
-
-  background-color: var(--color-medium-gray);
   border-radius: 10px;
+
+  background-color: var(--color-black-pearl-5);
 }
 
 .inputContent .prefixIcon {
@@ -31,7 +31,20 @@
 }
 
 .inputContent input {
-  height: 56px;
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--color-black-5);
+  border-radius: 8px;
+
+  font-size: 14px;
+  color: var(--color-gold-rush-2);
+
+  background-color: var(--color-black-pearl-2);
+  outline: none;
+
+  &::placeholder {
+    color: var(--color-gold-rush2);
+  }
 }
 
 .inputContent > input,
@@ -40,12 +53,12 @@
 
   width: 100%;
   padding: 15px 19px;
-
-  color: var(--Dark);
-
-  background-color: var(--color-medium-gray);
   border: none !important;
   border-radius: 10px;
+
+  color: var(--color-gold-rush-2);
+
+  background-color: var(--color-black-pearl-5);
   outline: none;
 }
 
@@ -61,22 +74,13 @@
   outline: none;
 }
 
-html[data-theme="etisalat"] .inputContent {
-  border: 1px solid var(--color-gold-rush-2);
-}
-
-html[data-theme="etisalat"] .inputContent > input,
-html[data-theme="etisalat"] .inputContent textarea {
-  color: var(--DarkText) !important;
-}
-
 .withPrefix > input,
 .withPrefix textarea {
   padding-inline-start: 38px !important;
 }
 
 .disabled {
-  background-color: var(--color-medium-gray);
+  background-color: var(--color-black-pearl-5);
 }
 
 .disabled textarea,

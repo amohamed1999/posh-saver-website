@@ -5,7 +5,6 @@ import styles from "./styles.module.css";
 import { CardContainerProps } from "./types";
 import dayjs from "dayjs";
 import showToast from "@/utils/showToast";
-import { useActionState } from "react";
 
 export default function CardContainer({ userData }: CardContainerProps) {
   const handleRenewCard = async () => {
@@ -14,6 +13,7 @@ export default function CardContainer({ userData }: CardContainerProps) {
     try {
       renewCustomerCard({ card_id: cardId.toString() });
     } catch (err) {
+      console.error(err);
       showToast({ toastType: "danger" });
     }
   };

@@ -11,9 +11,9 @@
 
   width: 343px;
   height: 215px;
+  border-radius: 20px;
 
   background-color: #000;
-  border-radius: 20px;
 }
 
 .cardNameWrapper,

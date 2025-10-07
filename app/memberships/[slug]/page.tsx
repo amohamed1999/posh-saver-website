@@ -8,6 +8,7 @@ import {
 import Text from "@/components/atoms/Text";
 import styles from "./styles.module.css";
 import Image from "next/image";
+import JoinNowModal from "@/components/atoms/JoinNowModal";
 
 interface MembershipDetailPageProps {
   params: {
@@ -145,7 +146,11 @@ export default function MembershipDetailPage({
         </div>
 
         {/* Join Now Button */}
-        <button className={styles.joinButton} onClick={handleJoinNow}>
+        <button
+          popoverTarget="joinNow"
+          className={styles.joinButton}
+          onClick={handleJoinNow}
+        >
           <Text
             variant="roboto15Semibold"
             color="white"
@@ -154,6 +159,7 @@ export default function MembershipDetailPage({
             Join Now
           </Text>
         </button>
+        <JoinNowModal />
       </div>
     </div>
   );

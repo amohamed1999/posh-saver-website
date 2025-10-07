@@ -8,6 +8,7 @@
   display: flex;
   align-items: center;
 
+  padding: 5px;
   border: 1px solid var(--color-carbon);
   border-radius: 8px;
 }
@@ -112,7 +113,7 @@
 .selectInput span {
   font-size: 14px;
   line-height: 20px;
-  color: var(--color-text-100);
+  color: var(--color-gold-rush-2) !important;
 }
 
 .errorMsg {

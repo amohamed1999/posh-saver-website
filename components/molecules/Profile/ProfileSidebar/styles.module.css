@@ -20,47 +20,56 @@
 }
 
 .navLink {
+  cursor: pointer;
+
   display: flex;
-  align-items: center;
   gap: 1rem;
+  align-items: center;
+
   padding: 1rem;
   border: 1px solid var(--color-medium-gray);
   border-radius: var(--border-radius-6);
+
   text-decoration: none;
+
   transition: var(--transition-1);
-  cursor: pointer;
 }
 
 .navLink:hover {
-  background-color: var(--color-gold-rush-hover);
-  border-color: var(--color-gold-rush2);
   transform: translateX(4px);
+  border-color: var(--color-gold-rush2);
+  background-color: var(--color-gold-rush-hover);
 }
 
 .activeLink {
-  background-color: var(--color-gold-rush2);
   border-color: var(--color-gold-rush2);
+  background-color: var(--color-gold-rush2);
   box-shadow: 0 2px 8px var(--color-gold-rush);
 }
 
 .linkIcon {
-  font-size: 1.25rem;
   min-width: 24px;
+  font-size: 1.25rem;
   text-align: center;
 }
 
 /* Mobile menu button */
 .mobileMenuButton {
-  display: none;
+  cursor: pointer;
+
   position: absolute;
+  z-index: 1001;
   top: 1rem;
   right: 1rem;
-  background-color: var(--color-gold-rush2);
+
+  display: none;
+
+  padding: 0.75rem;
   border: none;
   border-radius: var(--border-radius-4);
-  padding: 0.75rem;
-  cursor: pointer;
-  z-index: 1001;
+
+  background-color: var(--color-gold-rush2);
+
   transition: var(--transition-1);
 }
 
@@ -69,59 +78,69 @@
 }
 
 .hamburger {
-  color: var(--color-blackPearl5);
   font-size: 1.25rem;
   font-weight: bold;
+  color: var(--color-blackPearl5);
 }
 
 /* Mobile navigation overlay */
 .mobileMenuOverlay {
-  display: none;
   position: fixed;
+  z-index: 1000;
   top: 0;
-  left: 0;
   right: 0;
   bottom: 0;
+  left: 0;
+
+  display: none;
+
   background-color: var(--color-black2);
-  z-index: 1000;
 }
 
 .mobileNav {
   position: fixed;
   top: 0;
   left: 0;
+
+  overflow-y: auto;
+
   width: 280px;
   height: 100vh;
-  background-color: var(--color-blackPearl5);
-  border-right: 1px solid var(--color-gold-rush2);
   padding: 2rem 1.5rem;
-  overflow-y: auto;
+  border-right: 1px solid var(--color-gold-rush2);
+
+  background-color: var(--color-blackPearl5);
   box-shadow: 2px 0 10px var(--color-black);
 }
 
 .mobileNavHeader {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+
   margin-bottom: 2rem;
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--color-gold-rush);
 }
 
 .closeButton {
-  background: none;
-  border: none;
-  color: var(--color-white);
-  font-size: 1.5rem;
   cursor: pointer;
+
   padding: 0.25rem;
+  border: none;
   border-radius: var(--border-radius-4);
+
+  font-size: 1.5rem;
+  color: var(--color-white);
+
+  background: none;
+
   transition: var(--transition-1);
 }
 
 .closeButton:hover {
-  background-color: var(--color-gold-rush-hover);
   color: var(--color-blackPearl5);
+  background-color: var(--color-gold-rush-hover);
 }
 
 .mobileNavLinks {
@@ -131,35 +150,40 @@
 }
 
 .mobileNavLink {
+  cursor: pointer;
+
   display: flex;
-  align-items: center;
   gap: 1rem;
+  align-items: center;
+
   padding: 1rem;
-  background-color: transparent;
   border: 1px solid var(--color-blackPearl3);
   border-radius: var(--border-radius-6);
+
   text-decoration: none;
+
+  background-color: transparent;
+
   transition: var(--transition-1);
-  cursor: pointer;
 }
 
 .mobileNavLink:hover {
-  background-color: var(--color-gold-rush-hover);
   border-color: var(--color-gold-rush2);
+  background-color: var(--color-gold-rush-hover);
 }
 
 .activeMobileLink {
-  background-color: var(--color-gold-rush2);
   border-color: var(--color-gold-rush2);
+  background-color: var(--color-gold-rush2);
   box-shadow: 0 2px 8px var(--color-gold-rush);
 }
 
 /* Main content area */
 .content {
+  overflow-y: auto;
   flex: 1;
   padding: 2rem;
   background-color: var(--color-blackPearl6);
-  overflow-y: auto;
 }
 
 /* Loading spinner */
@@ -167,9 +191,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
+
   height: 200px;
-  color: var(--color-gold-rush2);
+
   font: var(--font-roboto-18-semibold);
+  color: var(--color-gold-rush2);
 }
 
 /* Responsive design */
@@ -180,16 +206,17 @@
 
   .sidebar {
     width: auto;
-    background-color: transparent;
     border-right: none;
+    background-color: transparent;
   }
 
   .mobileMenuButton {
-    display: block;
     position: fixed;
+    z-index: 1001;
     top: 1rem;
     left: 1rem;
-    z-index: 1001;
+
+    display: block;
   }
 
   .mobileMenuOverlay {
