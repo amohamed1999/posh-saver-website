@@ -269,7 +269,7 @@ button {
 .gingerBeer {
   color: var(--color-ginger-beer);
 }
-.borderDark {
+.black5 {
   color: var(--color-black-5);
 }
 .mushroomRisotto {
@@ -448,6 +448,6 @@ button {
 .bgmediumGray {
   background-color: var(--color-medium-gray);
 }
-.bgBorderDark {
+.bgBlack5 {
   color: var(--color-black-5);
 }
