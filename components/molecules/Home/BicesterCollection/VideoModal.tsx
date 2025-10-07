@@ -14,12 +14,15 @@ const VideoModal = () => {
 
     const handleToggle = (event: Event) => {
       const target = event.target as HTMLElement;
-      if (target.matches(":popover-open")) {
-        // Modal opened, trigger autoplay
-        if (videoRef.current) {
-          videoRef.current.currentTime = 0;
-          videoRef.current.play();
-        }
+      const isOpen = target.matches(":popover-open");
+
+      if (isOpen && videoRef.current) {
+        // Modal opened by user interaction, trigger autoplay
+        videoRef.current.currentTime = 0;
+        videoRef.current.play().catch((error) => {
+          // Handle autoplay failure silently (browser policies)
+          console.warn("Autoplay failed:", error);
+        });
       }
     };
 
@@ -32,6 +35,15 @@ const VideoModal = () => {
         modal.removeEventListener("toggle", handleToggle);
       }
     };
+  }, []);
+
+  // Reset modal state when component mounts to prevent unwanted auto-play
+  useEffect(() => {
+    const modal = document.getElementById("bicesterCollection");
+    if (modal && modal.matches(":popover-open")) {
+      // Close any existing popover that might be open from previous navigation
+      modal.hidePopover();
+    }
   }, []);
 
   return (
@@ -68,7 +80,6 @@ const VideoModal = () => {
             <video
               ref={videoRef}
               src="/assets/videos/bicester.mp4"
-              autoPlay
               controls
               preload="metadata"
               controlsList="nodownload"
