@@ -11,7 +11,7 @@ async function QuotationOrConfirmationTable({
   isConfirmation,
   page,
 }: {
-  isConfirmation: boolean;
+  isConfirmation?: boolean;
   quotations: PaginatedResponse<GeneralQuotationGetReq>;
   page: number;
 }) {

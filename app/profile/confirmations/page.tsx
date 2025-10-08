@@ -2,7 +2,7 @@ import { getCustomers } from "@/actions/Customers";
 import { getGeneralQuotations } from "@/actions/Quotation";
 import QuotationOrConfirmationTable from "@/components/molecules/Profile/QuotationOrConfirmationTable";
 
-export default async function Confirmations({
+export default async function Page({
   searchParams,
 }: {
   searchParams?: Promise<{ page?: string }>;
