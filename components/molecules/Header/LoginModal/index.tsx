@@ -9,7 +9,7 @@ import {
 import Text from "../../../atoms/Text";
 import styles from "./styles.module.css";
 import ModalContainer from "../../../atoms/ModalContainer";
-import { customerLogin, sendOtpToCustomer } from "@/actions/auth";
+import { customerLogin, sendOtpToCustomer } from "@/actions/Auth";
 import showToast from "@/utils/showToast";
 import Loader from "@/components/atoms/Loader";
 import { useRouter } from "next/navigation";

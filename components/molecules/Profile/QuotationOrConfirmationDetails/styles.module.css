@@ -1,0 +1,98 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 946px;
+}
+
+.main .viewContainer {
+  width: 100%;
+  padding: 24px;
+
+  background: var(--Dark);
+  border-radius: 15px;
+  box-shadow: 0 0 6px 2px var(--Gold);
+}
+
+.main .viewContainer .confirmationTextContainer {
+  padding: 15px 20px;
+  border: 1px solid var(--LightGrey);
+  border-radius: 15px;
+}
+
+.main .viewContainer .customerInfo {
+  display: flex;
+  flex-direction: column;
+  margin-top: 12px;
+}
+
+.main .cancellationRequest {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 20px;
+  padding-block: 12px;
+  padding-inline: 20px;
+
+  color: var(--Gold);
+
+  background-color: transparent;
+  border: 1px solid var(--Gold);
+  border-radius: 10px;
+
+  transition: 0.3s all;
+}
+
+.main .cancellationRequest:hover {
+  color: var(--White);
+  background-color: var(--Gold);
+}
+
+@media screen and (max-width: 500px) {
+  .main .cancellationRequest {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 1270px) {
+  .main {
+    width: unset;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1270px) {
+  .main {
+    padding-inline-end: 20px;
+  }
+}
+
+.flightInfoGroupContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.flightInfoGroupContainer * {
+  line-height: 1;
+}
+
+.airportDetailsColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.underlineSeparator {
+  width: 60px;
+  height: 16px;
+  border-bottom: 2px solid var(--White);
+}
+
+/* small helper for the modal image referenced in the component */
+.modalImg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
