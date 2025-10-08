@@ -144,6 +144,12 @@ export const serverFetch = async (
     ...fetchOptions
   } = options;
 
+  // If the caller provided a FormData body, avoid forcing a Content-Type so
+  // the browser/node runtime can set the multipart boundary automatically.
+  // ...(options.body instanceof FormData
+  //   ? {}
+  //   : { "Content-Type": "application/json" }),
+
   // Default configurations optimized for Next.js server-side usage
   const defaultOptions: RequestInit = {
     // Set default headers for better compatibility

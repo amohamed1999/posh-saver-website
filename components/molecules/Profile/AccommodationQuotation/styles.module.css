@@ -1,0 +1,91 @@
+/* Converted from styles.module.scss to plain CSS module */
+
+.confirmationNumber {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+.viewContainer {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid var(--color-medium-gray);
+  border-radius: 15px;
+}
+.viewContainer .confirmationTextContainer {
+  padding: 15px 20px;
+  border: 1px solid var(--color-medium-gray);
+  border-radius: 15px;
+}
+.customerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+.viewContainer .passengerContainer {
+  padding: 10px;
+  border: 1px solid var(--color-medium-gray);
+  border-radius: 15px;
+}
+.viewContainer .passengerContainer .passengerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 24px;
+}
+.viewContainer .passengerContainer .passengerInfo * {
+  line-height: 1;
+}
+.viewContainer .routesContainer {
+  margin-top: 16px;
+  padding: 20px 10px;
+}
+.viewContainer .flightBorder {
+  border: 1px solid var(--color-medium-gray) !important;
+  border-radius: 15px !important;
+}
+
+.flightInfoGroupContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.flightInfoGroupContainer * {
+  line-height: 1;
+}
+.underlineSeparator {
+  width: 60px;
+  height: 16px;
+  border-bottom: 2px solid var(--color-white);
+}
+.roomText_container {
+  display: flex;
+  flex-direction: column;
+  line-height: 40px;
+  padding-block: 10px;
+  padding-inline: 20px;
+  border: 1px solid var(--color-medium-gray);
+  border-radius: 15px;
+}
+
+/* utility helpers used in component instead of bootstrap */
+.rowBetween {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+
+.ps4 {
+  padding-left: 16px;
+}
+
+.mt3 {
+  margin-top: 12px;
+}
+
+.text {
+  line-height: 40px;
+}

@@ -40,8 +40,7 @@ async function QuotationOrConfirmationTable({
                 <tr key={index}>
                   <td>
                     <Link
-                      href={`$?`}
-                      // href={`${currentPath}?${searchParams.toString()}&${isConfirmation ? "c" : "q"}id=${data.id}`}
+                      href={`/profile/${isConfirmation ? "confirmations" : "quotations"}/${data.id}`}
                     >
                       {data.quotation_id}
                     </Link>

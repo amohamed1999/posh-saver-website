@@ -1,0 +1,57 @@
+/* Converted from styles.module.scss to plain CSS module */
+
+.messageImgageContainer {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+
+.messageImage {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+html[data-theme="etisalat"] .messageImage {
+  width: 100px;
+  height: 100px;
+}
+
+.messageImageOverlay {
+  cursor: pointer;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+
+  color: var(--White);
+
+  opacity: 0;
+  background-color: #00000080;
+
+  transition: opacity 0.3s ease;
+}
+.messageImageOverlay:hover {
+  opacity: 1;
+}
+
+.downloadButton {
+  background-color: transparent;
+  border: none;
+}
+
+/* Utility helpers to replace Bootstrap utilities */
+.alignItemsCenter {
+  display: flex;
+  align-items: center;
+}
+.p2 {
+  padding: 8px;
+}

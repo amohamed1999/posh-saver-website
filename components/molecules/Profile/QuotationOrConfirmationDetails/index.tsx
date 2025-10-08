@@ -1,337 +1,311 @@
-"use client";
-
-import {
-  useApproveQuotationWalletDeductionMutation,
-  useGetGeneralQuotationQuery,
-  useRequestcancelationQuotationMutation,
-} from "../../../apis/services/generalQuotations";
-import { useState } from "react";
 import styles from "./styles.module.css";
-import Image from "next/image";
-import downloadIcon from "/public/Images/downloadIcon.svg";
-import TextAtom from "../../atoms/TextAtom/TextAtom";
-import { saveAs } from "file-saver";
 import dayjs from "dayjs";
-import AccommodationQuotationView from "../AccommodationQuotation/page";
+import Link from "next/link";
+import { GeneralQuotationGetReq } from "@/actions/Quotation/types";
+import Text from "@/components/atoms/Text";
+import { saveAs } from "file-saver";
+import AccommodationQuotationView from "../AccommodationQuotation";
+import { Company } from "@/actions/Companies/types";
+import { GeneratePdfButton } from "../PDF/GeneratePdfButton";
 import FlightQuotationView from "../FlightQuotation/page";
 import GeneralQuotationView from "../GeneralQuotation/page";
-import PdfDocument from "../PDF/PdfDocument";
-import { pdf } from "@react-pdf/renderer";
-import { useGetCompanyQuery } from "../../../apis/services/companies";
-import { useSearchParams } from "next/navigation";
-import MsgImage from "../chat/MsgImage";
-import ModalWrapper from "../../molecules/ModalWrapper";
-import handleErrors from "../../../utils/handleErrors";
-import Link from "next/link";
-import ErrorBoundary from "../../atoms/ErrorBoudary";
+import MsgImage from "../MsgImage";
+import RequestCancelationButton from "../PDF/RequestCancelationButton";
+import ApproveWalletDeductionButton from "../ApproveWalletDeductionButton";
 
 export default function QuotationOrConfirmationDetails({
-  params: { confirmationID, quotationID },
+  data,
+  isConfirmation,
+  id,
+  company,
 }: {
-  params: { confirmationID?: string; quotationID?: string };
+  data: GeneralQuotationGetReq;
+  isConfirmation?: boolean;
+  id: number;
+  company?: Company;
 }) {
-  const searchParams = useSearchParams();
-  const [modalImg, setModalImg] = useState<string | null>(null);
+  // const [RequestCancellation] = useRequestcancelationQuotationMutation();
 
-  const hasProviderEtisalat = searchParams.get("provider") === "etisalat";
-
-  const { data: quotation, refetch } = useGetGeneralQuotationQuery(
-    (confirmationID || quotationID) ?? ""
-  );
-  const { data: company } = useGetCompanyQuery(
-    String(quotation?.customer.company) || "",
-    { skip: !quotation }
-  );
-  const [RequestCancellation] = useRequestcancelationQuotationMutation();
-
-  const accommodationTotals: number = quotation
-    ? quotation?.accomodation_quotations?.reduce((acc, cur) => {
+  const accommodationTotals: number = data
+    ? data?.accomodation_quotations?.reduce((acc, cur) => {
         return acc + Number(cur.total);
       }, 0)
     : 0;
-  const flightTotals: number = quotation
-    ? quotation?.flight_quotations?.reduce((acc, cur) => {
+  const flightTotals: number = data
+    ? data?.flight_quotations?.reduce((acc, cur) => {
         return acc + Number(cur.total);
       }, 0)
     : 0;
-  const generalTotals: number = quotation
-    ? quotation?.quotations?.reduce((acc, cur) => {
+  const generalTotals: number = data
+    ? data?.quotations?.reduce((acc, cur) => {
         return acc + Number(cur.total);
       }, 0)
     : 0;
-
-  const total = accommodationTotals + flightTotals + generalTotals;
 
   const isWalletDeducted =
     accommodationTotals === 0 && flightTotals === 0 && generalTotals === 0;
 
   const CurrencyFormatter = new Intl.NumberFormat("en-US", {
     style: "currency",
-    currency: quotation?.currency ?? "GBP",
+    currency: data?.currency ?? "GBP",
   });
 
-  const generatePDF = async (fileName: string) => {
-    const FILE_NAME = [];
-
-    FILE_NAME.push(
-      `${quotation?.customer.first_name} ${quotation?.customer.last_name}`
-    );
-
-    if (quotation?.quotations) {
-      // eslint-disable-next-line no-unused-expressions
-      quotation?.quotations?.length > 0 && FILE_NAME.push("General");
-    }
-    if (quotation?.accomodation_quotations) {
-      // eslint-disable-next-line no-unused-expressions
-      quotation?.accomodation_quotations?.length > 0 &&
-        FILE_NAME.push("Accommodation");
-    }
-    if (quotation?.flight_quotations) {
-      // eslint-disable-next-line no-unused-expressions
-      quotation?.flight_quotations?.length > 0 && FILE_NAME.push("Flight");
-    }
-
-    const blob = await pdf(
-      <PdfDocument
-        generalQuotation={quotation}
-        total={total}
-        companyLogo={(company?.logo as string) || ""}
-        isConfirmation={!!confirmationID}
-      />
-    ).toBlob();
-    saveAs(blob, `${FILE_NAME.join(" ")} ${fileName} `);
-  };
-  const handlerequestCancelation = (ID: string) => {
-    RequestCancellation(ID)
-      .unwrap()
-      .then(() => {
-        refetch();
-      })
-      .catch(handleErrors);
-  };
   const handleSaveFile = (fileTarget: string) => {
     if (fileTarget)
       saveAs(fileTarget, fileTarget?.split("/")?.at(-1)?.split(".")?.[0]);
   };
 
-  const [approveWalletDeduction, { isLoading: isApproveWalletLoading }] =
-    useApproveQuotationWalletDeductionMutation();
-
-  const handleApproveWalletDeduction = () => {
-    approveWalletDeduction(quotationID as string)
-      .unwrap()
-      .then(() => {
-        refetch();
-      })
-      .catch(handleErrors);
-  };
-
   return (
-    <ErrorBoundary>
-      <div className={styles.main}>
-        {!hasProviderEtisalat && (
-          <div className="d-flex justify-content-between ">
-            <TextAtom fontSize="Headline18">
-              {confirmationID ? "Confirmation" : "Quotation"}
-            </TextAtom>
-            <button
-              className="d-flex align-items-center gap-2 bg-transparent border-0"
-              onClick={() =>
-                generatePDF(confirmationID ? "Confirmation" : "Quotation")
-              }
+    <div className={styles.main}>
+      <div className={styles.rowBetween}>
+        <Text variant="roboto18Semibold" className={styles.line40}>
+          {isConfirmation ? "Confirmation" : "Quotation"}
+        </Text>
+
+        {/* <GeneratePdfButton
+          data={data}
+          company={company}
+          isConfirmation={isConfirmation}
+        /> */}
+      </div>
+      <div className={styles.viewContainer}>
+        <div className={styles.confirmationTextContainer}>
+          <Text
+            color="white"
+            variant="roboto18Semibold"
+            className={styles.line40}
+          >
+            {isConfirmation ? "Confirmation" : "Quotation"} Details
+          </Text>
+        </div>
+
+        <div className={styles.customerInfo}>
+          <div className={styles.rowBetween}>
+            <Text
+              color="white"
+              variant="roboto16Regular"
+              className={styles.line40}
             >
-              <Image alt="download Icon" src={downloadIcon} />
-              <TextAtom color="Gold" fontSize="Paragraph14">
-                Download {confirmationID ? "Confirmation" : "Quotation"}
-              </TextAtom>
-            </button>
-          </div>
-        )}
-        <div className={styles.viewContainer}>
-          <div className={styles.confirmationTextContainer}>
-            <TextAtom color="DarkText" fontSize="Headline18">
-              {confirmationID ? "Confirmation" : "Quotation"} Details
-            </TextAtom>
+              {data?.customer?.first_name} {data?.customer?.last_name}
+            </Text>
+            <Text
+              className={styles.line40}
+              color="white"
+              variant="roboto14Regular"
+            >
+              {dayjs(data?.created_on).format("DD/MM/YYYY")}
+            </Text>
           </div>
 
-          <div className={styles.customerInfo}>
-            <div className="d-flex justify-content-between gap-2">
-              <TextAtom color="DarkText" fontSize="Headline16">
-                {quotation?.customer?.first_name}{" "}
-                {quotation?.customer?.last_name}
-              </TextAtom>
-              <TextAtom color="DarkText" fontSize="Paragraph14">
-                {dayjs(quotation?.created_on).format("DD/MM/YYYY")}
-              </TextAtom>
-            </div>
-            <div className="d-flex justify-content-between gap-2">
-              <TextAtom color="DarkText" fontSize="Headline16">
-                Reference
-              </TextAtom>
-              <TextAtom color="DarkText" fontSize="Paragraph14">
-                {quotation?.quotation_id}
-              </TextAtom>
-            </div>
-            <div className="d-flex justify-content-between gap-2">
-              <TextAtom color="DarkText" fontSize="Headline16">
-                MemberShip
-              </TextAtom>
-              <TextAtom color="DarkText" fontSize="Paragraph14">
-                {quotation?.membership_name}
-              </TextAtom>
-            </div>
-
-            <div className="d-flex justify-content-between gap-2">
-              <TextAtom color="DarkText" fontSize="Headline16">
-                Quotation Status
-              </TextAtom>
-              <TextAtom color="DarkText" fontSize="Paragraph14">
-                {quotation?.status?.toUpperCase()}
-              </TextAtom>
-            </div>
-
-            {quotationID &&
-              !quotation?.is_approved &&
-              quotation?.payment_link && (
-                <div className="d-flex justify-content-between gap-2">
-                  <TextAtom color="DarkText" fontSize="Headline16">
-                    Payment Link
-                  </TextAtom>
-                  <Link
-                    target="_blank"
-                    href={quotation?.payment_link}
-                    style={{
-                      color: "Gold",
-                      fontSize: "Headline18",
-                    }}
-                  >
-                    Click Here To Open
-                  </Link>
-                </div>
-              )}
-
-            {quotationID &&
-            quotation?.is_approved &&
-            quotation?.status !== "cancelled" ? (
-              <div>
-                <TextAtom color="Gold" fontSize="Headline16">
-                  This quotation is paid
-                </TextAtom>
-              </div>
-            ) : null}
+          <div className={styles.rowBetween}>
+            <Text
+              className={styles.line40}
+              color="white"
+              variant="roboto16Regular"
+            >
+              Reference
+            </Text>
+            <Text
+              color="white"
+              className={styles.line40}
+              variant="roboto14Regular"
+            >
+              {data?.quotation_id}
+            </Text>
           </div>
-          {quotation?.accomodation_quotations
-            ? quotation?.accomodation_quotations?.map((data, index) => (
-                <AccommodationQuotationView
-                  key={`accommodation${data.name}${+index}`}
-                  data={data}
-                />
-              ))
-            : null}
 
-          {quotation?.flight_quotations
-            ? quotation?.flight_quotations.map((flight, index) => (
-                <FlightQuotationView
-                  key={`flight${flight.confirmation_number}${+index}`}
-                  generalQuotation={quotation}
-                  flight={flight}
-                />
-              ))
-            : null}
-          {quotation?.quotations
-            ? quotation?.quotations.map((generalData, index) => (
-                <GeneralQuotationView
-                  key={`generalTypeOfQoutations${
-                    generalData.quotation_type_name
-                  }${+index}`}
-                  generalQuotation={quotation}
-                  generalData={generalData}
-                />
-              ))
-            : null}
+          <div className={styles.rowBetween}>
+            <Text
+              className={styles.line40}
+              color="white"
+              variant="roboto16Regular"
+            >
+              MemberShip
+            </Text>
+            <Text
+              className={styles.line40}
+              color="white"
+              variant="roboto14Regular"
+            >
+              {data?.membership_name}
+            </Text>
+          </div>
 
-          {quotationID && (
-            <div className="mt-3">
-              <TextAtom color="DarkText" fontSize="Headline18">
-                Quotation Total
-              </TextAtom>
-              <div className="d-flex justify-content-between gap-2 align-items-center">
-                <TextAtom color="DarkText" fontSize="Paragraph16">
-                  Total
-                </TextAtom>
-                <TextAtom color="DarkText" fontSize="Paragraph16">
-                  {CurrencyFormatter.format(Number(quotation?.total))}
-                </TextAtom>
-              </div>
+          <div className={styles.rowBetween}>
+            <Text
+              className={styles.line40}
+              color="white"
+              variant="roboto16Regular"
+            >
+              Quotation Status
+            </Text>
+            <Text
+              className={styles.line40}
+              color="white"
+              variant="roboto14Regular"
+            >
+              {data?.status?.toUpperCase()}
+            </Text>
+          </div>
+
+          {!isConfirmation && !data?.is_approved && data?.payment_link && (
+            <div className={styles.rowBetween}>
+              <Text
+                className={styles.line40}
+                color="white"
+                variant="roboto16Regular"
+              >
+                Payment Link
+              </Text>
+              <Link
+                target="_blank"
+                className={styles.line40}
+                href={data?.payment_link}
+                style={{
+                  color: "Gold",
+                  fontSize: "Headline18",
+                }}
+              >
+                Click Here To Open
+              </Link>
             </div>
           )}
 
-          {quotation?.cancellation_request_status === null &&
-          quotation?.is_approved === true &&
-          quotation?.status !== "cancelled" ? (
-            <button
-              className={`align-items-center  ${styles.cancellationRequest}`}
-              onClick={() =>
-                handlerequestCancelation(String(confirmationID || quotationID))
-              }
-            >
-              Request Cancellation
-            </button>
-          ) : null}
-
-          {quotation?.cancellation_request_status !== null ? (
-            <div className="flex-column">
-              <div className="d-flex justify-content-between gap-2 ">
-                <TextAtom color="DarkText" fontSize="Paragraph16">
-                  Cancellation Request Status
-                </TextAtom>
-                <TextAtom color="DarkText" fontSize="Paragraph16">
-                  {quotation?.cancellation_request_status?.toUpperCase()}
-                </TextAtom>
-              </div>
-              {quotation?.is_refund_triggered ? (
-                <TextAtom color="DarkText" fontSize="Paragraph16">
-                  Refund has been issued!
-                </TextAtom>
-              ) : null}
-
-              {quotation?.refund_proof_for_client && (
-                <div className="d-flex flex-wrap gap-2">
-                  <MsgImage
-                    messageImage={quotation?.refund_proof_for_client}
-                    msgImageModal={() =>
-                      setModalImg(quotation?.refund_proof_for_client || null)
-                    }
-                    handleSaveFile={handleSaveFile}
-                  />
-                </div>
-              )}
+          {!isConfirmation &&
+          data?.is_approved &&
+          data?.status !== "cancelled" ? (
+            <div>
+              <Text
+                className={styles.line40}
+                color="goldRush2"
+                variant="roboto16Regular"
+              >
+                This quotation is paid
+              </Text>
             </div>
           ) : null}
+        </div>
 
-          {quotationID &&
-            !quotation?.payment_link &&
-            isWalletDeducted &&
-            quotation?.status === "pending" && (
-              <button
-                className={`${styles.cancellationRequest} w-100`}
-                onClick={handleApproveWalletDeduction}
-                disabled={isApproveWalletLoading}
+        {data?.accomodation_quotations
+          ? data?.accomodation_quotations?.map((data, index) => (
+              <AccommodationQuotationView
+                key={`accommodation${data.name}${+index}`}
+                data={data}
+              />
+            ))
+          : null}
+
+        {data?.flight_quotations
+          ? data?.flight_quotations.map((flight, index) => (
+              <FlightQuotationView
+                key={`flight${flight.confirmation_number}${+index}`}
+                generalQuotation={data}
+                flight={flight}
+              />
+            ))
+          : null}
+
+        {data?.quotations
+          ? data?.quotations.map((generalData, index) => (
+              <GeneralQuotationView
+                key={`generalTypeOfQoutations${
+                  generalData.quotation_type_name
+                }${+index}`}
+                generalQuotation={data}
+                generalData={generalData}
+              />
+            ))
+          : null}
+
+        {!isConfirmation && (
+          <div className={styles.mt3}>
+            <Text
+              className={styles.line40}
+              color="white"
+              variant="roboto16Regular"
+            >
+              Quotation Total
+            </Text>
+            <div className={`${styles.rowBetween} ${styles.alignItemsCenter}`}>
+              <Text
+                className={styles.line40}
+                color="white"
+                variant="roboto16Regular"
               >
-                Approve Wallet Deduction
-              </button>
+                Total
+              </Text>
+              <Text
+                className={styles.line40}
+                color="white"
+                variant="roboto16Regular"
+              >
+                {CurrencyFormatter.format(Number(data?.total))}
+              </Text>
+            </div>
+          </div>
+        )}
+
+        {data?.cancellation_request_status === null &&
+        data?.is_approved === true &&
+        data?.status !== "cancelled" ? (
+          <RequestCancelationButton id={String(id)} />
+        ) : null}
+
+        {data?.cancellation_request_status !== null ? (
+          <div className={styles.flexColumn}>
+            <div className={styles.rowBetween}>
+              <Text
+                className={styles.line40}
+                color="white"
+                variant="roboto16Regular"
+              >
+                Cancellation Request Status
+              </Text>
+              <Text
+                className={styles.line40}
+                color="white"
+                variant="roboto16Regular"
+              >
+                {data?.cancellation_request_status?.toUpperCase()}
+              </Text>
+            </div>
+            {data?.is_refund_triggered ? (
+              <Text
+                className={styles.line40}
+                color="white"
+                variant="roboto16Regular"
+              >
+                Refund has been issued!
+              </Text>
+            ) : null}
+
+            {data?.refund_proof_for_client && (
+              <div className={styles.flexWrapGap}>
+                <MsgImage
+                  messageImage={data?.refund_proof_for_client}
+                  msgImageModal={() =>
+                    setModalImg(data?.refund_proof_for_client || null)
+                  }
+                  handleSaveFile={handleSaveFile}
+                />
+              </div>
             )}
-          <ModalWrapper
-            size="large"
-            isVisible={!!modalImg}
-            setIsVisible={() => setModalImg(null)}
-          >
+          </div>
+        ) : null}
+
+        {!isConfirmation &&
+          !data?.payment_link &&
+          isWalletDeducted &&
+          data?.status === "pending" && (
+            <ApproveWalletDeductionButton id={String(id)} />
+          )}
+
+        {/* <ModalContainer id="imageModal">
             {modalImg && (
               <img src={modalImg} alt="image" className={styles.modalImg} />
             )}
-          </ModalWrapper>
-        </div>
+          </ModalContainer> */}
       </div>
-    </ErrorBoundary>
+    </div>
   );
 }

@@ -10,21 +10,21 @@
   width: 100%;
   padding: 24px;
 
-  background: var(--Dark);
+  background: var(--color-black-pearl-6);
   border-radius: 15px;
-  box-shadow: 0 0 6px 2px var(--Gold);
+  box-shadow: 0 0 6px 2px var(--color-gold-rush-2);
 }
 
 .main .viewContainer .confirmationTextContainer {
   padding: 15px 20px;
-  border: 1px solid var(--LightGrey);
+  border: 1px solid var(--color-medium-gray);
   border-radius: 15px;
 }
 
 .main .viewContainer .customerInfo {
   display: flex;
   flex-direction: column;
-  margin-top: 12px;
+  margin-block: 24px;
 }
 
 .main .cancellationRequest {
@@ -36,18 +36,18 @@
   padding-block: 12px;
   padding-inline: 20px;
 
-  color: var(--Gold);
+  color: var(--color-gold-rush-2);
 
   background-color: transparent;
-  border: 1px solid var(--Gold);
+  border: 1px solid var(--color-gold-rush-2);
   border-radius: 10px;
 
   transition: 0.3s all;
 }
 
 .main .cancellationRequest:hover {
-  color: var(--White);
-  background-color: var(--Gold);
+  color: var(--color-white);
+  background-color: var(--color-gold-rush-2);
 }
 
 @media screen and (max-width: 500px) {
@@ -87,7 +87,7 @@
 .underlineSeparator {
   width: 60px;
   height: 16px;
-  border-bottom: 2px solid var(--White);
+  border-bottom: 2px solid var(--color-white);
 }
 
 /* small helper for the modal image referenced in the component */
@@ -95,4 +95,38 @@
   max-width: 100%;
   height: auto;
   display: block;
+}
+
+.rowBetween {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+
+.mt3 {
+  margin-top: 12px;
+}
+
+.flexColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+.flexWrapGap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.alignItemsCenter {
+  align-items: center;
+}
+
+.line40 {
+  line-height: 40px;
 }
