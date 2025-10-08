@@ -109,6 +109,29 @@ export function mockDelay(ms: number = 3000) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
+/**
+ * Builds a query object from parameters, converting all values to strings
+ * @param baseParams - Base query parameters that are always included
+ * @param params - Dynamic parameters to add if they exist
+ * @returns Query object ready for URLSearchParams
+ */
+export function buildQueryObj<T extends Record<string, any>>(
+  baseParams: Record<string, any> = {},
+  params?: T
+): Record<string, string> {
+  const queryObj: Record<string, string> = { ...baseParams };
+
+  if (params) {
+    Object.entries(params).forEach(([key, value]) => {
+      if (value !== undefined && value !== null) {
+        queryObj[key] = String(value);
+      }
+    });
+  }
+
+  return queryObj;
+}
+
 interface ServerFetchOptions extends RequestInit {
   cache?: "default" | "no-store" | "force-cache";
   revalidate?: number;

@@ -1,47 +1,34 @@
-"use client";
-
 import { notFound } from "next/navigation";
-import {
-  membershipTiers,
-  MembershipTier,
-} from "@/constants/dummyData/membershipData";
 import Text from "@/components/atoms/Text";
 import styles from "./styles.module.css";
 import Image from "next/image";
 import JoinNowModal from "@/components/atoms/JoinNowModal";
+import { getMembership } from "@/actions/Memberships";
 
 interface MembershipDetailPageProps {
   params: {
-    slug: string;
+    membershipId: string;
   };
 }
 
-export default function MembershipDetailPage({
+export default async function MembershipDetailPage({
   params,
 }: MembershipDetailPageProps) {
-  const { slug } = params;
-
-  // Find the membership tier based on the slug
-  const membershipTier: MembershipTier | undefined = membershipTiers.find(
-    (tier) => tier.slug === slug
-  );
+  const { membershipId } = params;
+  const membershipTier = await getMembership(membershipId);
 
   // If no matching tier found, show 404
   if (!membershipTier) {
     notFound();
   }
 
-  const handleJoinNow = () => {
-    // TODO: Implement join functionality
-  };
-
   return (
     <div className={styles.container}>
       {/* Left Side - Membership Card Image */}
       <div className={styles.imageContainer}>
         <Image
-          src={membershipTier.backgroundImage}
-          alt={`${membershipTier.title} membership card`}
+          src={membershipTier.website_image || "/assets/images/black.png"}
+          alt={`${membershipTier.name} membership card`}
           width={251}
           height={401}
           objectFit="cover"
@@ -146,11 +133,7 @@ export default function MembershipDetailPage({
         </div>
 
         {/* Join Now Button */}
-        <button
-          popoverTarget="joinNow"
-          className={styles.joinButton}
-          onClick={handleJoinNow}
-        >
+        <button popoverTarget="joinNow" className={styles.joinButton}>
           <Text
             variant="roboto15Semibold"
             color="white"

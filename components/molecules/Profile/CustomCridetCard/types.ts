@@ -1,4 +1,4 @@
-import { Membership } from "@/actions/Memberships/memberships";
+import { Membership } from "@/actions/Memberships/types";
 
 export interface CustomCridetCardProps {
   containerStyle?: string;

@@ -81,7 +81,7 @@ import xSilver from "../public/assets/images/silver-numbers/x.png";
 import ySilver from "../public/assets/images/silver-numbers/y.png";
 import zSilver from "../public/assets/images/silver-numbers/z.png";
 
-import { Membership } from "@/actions/Memberships/memberships";
+import { Membership } from "@/actions/Memberships/types";
 const CARD_LETTERS: Record<
   Membership["letters_type"],
   Record<string, StaticImageData>

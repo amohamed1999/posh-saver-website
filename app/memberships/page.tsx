@@ -1,9 +1,10 @@
 import { MembershipCard } from "@/components/molecules";
 import Text from "@/components/atoms/Text";
-import { membershipTiers } from "@/constants/dummyData/membershipData";
 import styles from "./styles.module.css";
+import { getMembershipTypes } from "@/actions/Memberships";
 
-export default function MembershipsPage() {
+export default async function MembershipsPage() {
+  const membershipTiers = await getMembershipTypes();
   return (
     <>
       {/* Header Section */}
@@ -22,14 +23,16 @@ export default function MembershipsPage() {
       {/* Membership Cards Section */}
       <section className={styles.cardsSection}>
         <div className={styles.cardsContainer}>
-          {membershipTiers.map((tier) => (
+          {membershipTiers.results.map((tier) => (
             <div key={tier.id} className={styles.cardWrapper}>
               <MembershipCard
-                title={tier.title}
-                description={tier.description}
-                backgroundImage={tier.backgroundImage}
+                title={tier.name}
+                description={tier.website_description}
+                backgroundImage={
+                  tier.website_image || "/assets/images/black.png"
+                }
                 price={tier.price}
-                slug={tier.slug}
+                slug={String(tier.id)}
               />
             </div>
           ))}

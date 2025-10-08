@@ -22,20 +22,10 @@ export default function CardContainer({ userData }: CardContainerProps) {
     <div className={styles.cardContainer}>
       <CustomCridetCard
         letterType={userData?.results?.[0]?.cards[0]?.membership?.letters_type}
-        bgColor={userData?.results?.[0]?.cards[0]?.membership?.template_color}
-        bgImage={userData?.results?.[0]?.cards[0]?.membership?.template_image}
-        textColor1={
-          userData?.results?.[0]?.cards[0]?.membership?.template_text_color_1
-        }
-        textColor2={
-          userData?.results?.[0]?.cards[0]?.membership?.template_text_color_2
-        }
-        shadowColor={
-          userData?.results?.[0]?.cards[0]?.membership?.template_shadow_color
-        }
-        shadowWidth={Number(
-          userData?.results?.[0]?.cards[0]?.membership?.template_shadow_width
-        )}
+        textColor1={"rgb(255, 220, 96)"}
+        textColor2={"rgb(255, 255, 255)"}
+        shadowColor={"rgba(0, 0, 0, 0.769)"}
+        shadowWidth={0}
         cardHolder={`${userData?.results?.[0]?.first_name} ${userData?.results?.[0]?.last_name}`}
         expiaryDate={dayjs(
           userData?.results?.[0]?.cards[0]?.expiry_date

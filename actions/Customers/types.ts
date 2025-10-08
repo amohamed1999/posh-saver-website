@@ -1,4 +1,4 @@
-import { CompanyMembership, Membership } from "../Memberships/memberships";
+import { CompanyMembership, Membership } from "../Memberships/types";
 import { WalletItem } from "../Wallet/wallet";
 
 export interface Card {

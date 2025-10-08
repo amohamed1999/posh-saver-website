@@ -1,6 +1,6 @@
 "use server";
 
-import { serverFetch } from "../utils";
+import { serverFetch, buildQueryObj } from "../utils";
 import {
   Card,
   CardPostRequest,
@@ -14,13 +14,7 @@ import { PaginatedResponse } from "../general";
 export async function getCustomers(
   params: GetCustomersParams
 ): Promise<PaginatedResponse<Customer>> {
-  // Manually build query string, ensuring all values are strings
-  const queryObj: Record<string, string> = { ordering: "-id" };
-  Object.entries(params).forEach(([key, value]) => {
-    if (value !== undefined && value !== null) {
-      queryObj[key] = String(value);
-    }
-  });
+  const queryObj = buildQueryObj({ ordering: "-id" }, params);
   const query = new URLSearchParams(queryObj).toString();
   const url = `/customers/?${query}`;
   const response = await serverFetch(url, {
