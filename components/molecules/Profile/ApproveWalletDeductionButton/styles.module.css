@@ -1,0 +1,27 @@
+.cancellationRequest {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 20px;
+  padding-block: 12px;
+  padding-inline: 20px;
+
+  color: var(--color-gold-rush-2);
+
+  background-color: transparent;
+  border: 1px solid var(--color-gold-rush-2);
+  border-radius: 10px;
+
+  transition: 0.3s all;
+}
+
+.cancellationRequest:hover {
+  color: var(--color-white);
+  background-color: var(--color-gold-rush-2);
+}
+@media screen and (max-width: 500px) {
+  .cancellationRequest {
+    width: 100%;
+  }
+}

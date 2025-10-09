@@ -1,0 +1,31 @@
+.tableFooterBtnsContainer {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.tableFooterBtnsContainer * {
+  color: var(--color-black);
+}
+
+.tableFooterBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  text-decoration: none;
+
+  background-color: var(--color-white);
+  border: none;
+}
+
+.tableFooterBtnActive {
+  background-color: var(--color-gold-rush-2);
+}
+
+.tableFooterBtnActive * {
+  color: var(--color-white);
+}

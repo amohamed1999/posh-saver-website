@@ -1,0 +1,132 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 946px;
+}
+
+.main .viewContainer {
+  width: 100%;
+  padding: 24px;
+
+  background: var(--color-black-pearl-6);
+  border-radius: 15px;
+  box-shadow: 0 0 6px 2px var(--color-gold-rush-2);
+}
+
+.main .viewContainer .confirmationTextContainer {
+  padding: 15px 20px;
+  border: 1px solid var(--color-medium-gray);
+  border-radius: 15px;
+}
+
+.main .viewContainer .customerInfo {
+  display: flex;
+  flex-direction: column;
+  margin-block: 24px;
+}
+
+.main .cancellationRequest {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 20px;
+  padding-block: 12px;
+  padding-inline: 20px;
+
+  color: var(--color-gold-rush-2);
+
+  background-color: transparent;
+  border: 1px solid var(--color-gold-rush-2);
+  border-radius: 10px;
+
+  transition: 0.3s all;
+}
+
+.main .cancellationRequest:hover {
+  color: var(--color-white);
+  background-color: var(--color-gold-rush-2);
+}
+
+@media screen and (max-width: 500px) {
+  .main .cancellationRequest {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 1270px) {
+  .main {
+    width: unset;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1270px) {
+  .main {
+    padding-inline-end: 20px;
+  }
+}
+
+.flightInfoGroupContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.flightInfoGroupContainer * {
+  line-height: 1;
+}
+
+.airportDetailsColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.underlineSeparator {
+  width: 60px;
+  height: 16px;
+  border-bottom: 2px solid var(--color-white);
+}
+
+/* small helper for the modal image referenced in the component */
+.modalImg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.rowBetween {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+
+.mt3 {
+  margin-top: 12px;
+}
+
+.flexColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+.flexWrapGap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.alignItemsCenter {
+  align-items: center;
+}
+
+.line40 {
+  line-height: 40px;
+}

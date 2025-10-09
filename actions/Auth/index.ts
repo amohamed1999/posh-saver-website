@@ -1,7 +1,7 @@
 "use server";
 
 import { cookies } from "next/headers";
-import { mockDelay, serverFetch, storeSecureSession } from "./utils";
+import { mockDelay, serverFetch, storeSecureSession } from "../utils";
 import { redirect } from "next/navigation";
 
 export async function sendOtpToCustomer(email: string) {
