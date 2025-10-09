@@ -135,9 +135,14 @@
   text-align: center;
 }
 
-.bottomText {
+.bottomText,
+.price {
   line-height: 1em;
   text-align: center;
+}
+
+.price {
+  font-weight: 600 !important;
 }
 
 /* Responsive Design */

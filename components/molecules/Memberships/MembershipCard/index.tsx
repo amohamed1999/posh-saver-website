@@ -40,7 +40,7 @@ const MembershipCard = ({
                     color="goldRush2"
                     className={styles.title}
                   >
-                    {title}
+                    {title.toUpperCase()}
                   </Text>
                 </div>
 
@@ -78,7 +78,7 @@ const MembershipCard = ({
       <Text
         variant="poppins30Regular"
         color="goldRush2"
-        className={styles.bottomText}
+        className={styles.price}
       >
         {new Intl.NumberFormat("en-US", {
           style: "currency",

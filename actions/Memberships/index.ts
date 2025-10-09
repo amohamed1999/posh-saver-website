@@ -28,7 +28,7 @@ export async function getMemberships(
 }
 
 export async function getMembership(id: string): Promise<Membership> {
-  const response = await serverFetch(`/membership/${id}/`, {
+  const response = await serverFetch(`/website-membership/${id}/`, {
     method: "GET",
   });
   if (!response.ok) {
@@ -92,15 +92,16 @@ export async function getMembershipTypes(
   params?: GetMembershipsParams
 ): Promise<PaginatedResponse<Membership>> {
   const queryObj = buildQueryObj(
-    { company_slug: "poshsaver", page_size: 100 },
+    { company_slug: "poshsaver", page_size: 5, ordering: "-id" },
     params
   );
   const query = new URLSearchParams(queryObj).toString();
-  const url = `/membership/gto_memberships/?${query}`;
+  const url = `/website-membership/?${query}`;
   const response = await serverFetch(url, {
     method: "GET",
   });
   if (!response.ok) {
+    console.error(response);
     throw new Error("Failed to fetch membership types");
   }
   return response.json();

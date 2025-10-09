@@ -45,7 +45,7 @@ export interface Membership {
   status: boolean;
   notes: string;
   letters_type: "silver" | "gold";
-  website_description: string;
+  website_benefits: string;
   website_image: string;
 }
 

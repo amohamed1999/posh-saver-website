@@ -27,7 +27,7 @@ export default async function MembershipsPage() {
             <div key={tier.id} className={styles.cardWrapper}>
               <MembershipCard
                 title={tier.name}
-                description={tier.website_description}
+                description={tier.notes}
                 backgroundImage={
                   tier.website_image || "/assets/images/black.png"
                 }
