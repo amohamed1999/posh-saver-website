@@ -52,11 +52,7 @@ export default function DropdownInput({
       className={`${containerStyle} ${prefixIcon ? styles.withPrefix : ""}`}
     >
       {!!label && (
-        <Text
-          variant="opensans14Regular"
-          color="carbon"
-          className={styles.label}
-        >
+        <Text variant="roboto14Regular" color="white" className={styles.label}>
           {label} {required && "*"}
         </Text>
       )}

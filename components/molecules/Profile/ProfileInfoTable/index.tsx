@@ -373,7 +373,9 @@ export default function ProfileInfoTable({
       ))}
       {isEditVisible && (
         <ModalContainer id="edit-profile-modal">
-          {accountData.find((item) => item.label === editTarget)?.editeInputs}
+          <div className={styles.parentInput}>
+            {accountData.find((item) => item.label === editTarget)?.editeInputs}
+          </div>
         </ModalContainer>
       )}
     </div>

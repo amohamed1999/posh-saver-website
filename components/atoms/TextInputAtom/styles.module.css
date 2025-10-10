@@ -52,8 +52,8 @@
   resize: none;
 
   width: 100%;
-  padding: 15px 19px;
-  border: none !important;
+  padding: 12px 16px;
+  border: 1px solid var(--color-black-5);
   border-radius: 10px;
 
   color: var(--color-gold-rush-2);
@@ -102,4 +102,26 @@
 
 .errorMsg p {
   line-height: 1;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.textInput {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--color-black-5);
+  border-radius: 8px;
+
+  font-size: 14px;
+  color: var(--color-gold-rush-2);
+
+  background-color: var(--color-black-pearl-2);
+  outline: none;
+}
+
+.textInput::placeholder {
+  /* color: var(--color-gold-rush2); */
 }

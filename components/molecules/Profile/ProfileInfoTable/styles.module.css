@@ -59,6 +59,7 @@
   flex-direction: column;
   gap: 8px;
   width: 100%;
+  margin-top: 16px;
 }
 .rowGap3 {
   display: flex;
@@ -81,4 +82,12 @@
 }
 .fieldSingle {
   width: 100%;
+}
+.parentInput {
+  width: 100%;
+  max-width: 476px;
+  padding: 20px;
+  border-radius: 10px;
+
+  background-color: var(--color-black-pearl-2);
 }

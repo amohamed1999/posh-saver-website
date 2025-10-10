@@ -34,7 +34,13 @@ export default function TextInputAtom({
     <>
       <div className={`${styles.container} ${containerStyle}`}>
         {!!label && (
-          <span className="d-block mb-2 Label100 DarkText">{label}</span>
+          <Text
+            variant="roboto14Regular"
+            color="white"
+            className={styles.label}
+          >
+            {label}
+          </Text>
         )}
 
         <div
@@ -73,7 +79,7 @@ export default function TextInputAtom({
               disabled={status === "disabled"}
               type={type}
               name={name}
-              className="TextPrimaryBlack"
+              className={styles.textInput}
               placeholder={placeholder}
               value={value}
               onChange={onChange}
