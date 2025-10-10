@@ -17,11 +17,11 @@ export default function MsgImage({
         popoverTargetAction="show"
         className={styles.messageImgageContainer}
         onClick={() => {
-                    messageImage && msgImageModal?.(messageImage);
+          messageImage && msgImageModal?.(messageImage);
         }}
       >
         <div className={styles.messageImageOverlay}>
-          <Icon size={48} name="close" />
+          <Icon size={48} name="angleDownGold" />
         </div>
         <img src={messageImage} className={styles.messageImage} />
       </button>

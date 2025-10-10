@@ -3,29 +3,25 @@ import dayjs from "dayjs";
 import Link from "next/link";
 import { GeneralQuotationGetReq } from "@/actions/Quotation/types";
 import Text from "@/components/atoms/Text";
-import { saveAs } from "file-saver";
 import AccommodationQuotationView from "../AccommodationQuotation";
 import { Company } from "@/actions/Companies/types";
-import { GeneratePdfButton } from "../PDF/GeneratePdfButton";
 import FlightQuotationView from "../FlightQuotation/page";
 import GeneralQuotationView from "../GeneralQuotation/page";
-import MsgImage from "../MsgImage";
 import RequestCancelationButton from "../PDF/RequestCancelationButton";
 import ApproveWalletDeductionButton from "../ApproveWalletDeductionButton";
+import ModalContainer from "@/components/atoms/ModalContainer";
+import RefundProofForClient from "./RefundProofForClient";
 
 export default function QuotationOrConfirmationDetails({
   data,
   isConfirmation,
   id,
-  company,
 }: {
   data: GeneralQuotationGetReq;
   isConfirmation?: boolean;
   id: number;
   company?: Company;
 }) {
-  // const [RequestCancellation] = useRequestcancelationQuotationMutation();
-
   const accommodationTotals: number = data
     ? data?.accomodation_quotations?.reduce((acc, cur) => {
         return acc + Number(cur.total);
@@ -50,10 +46,7 @@ export default function QuotationOrConfirmationDetails({
     currency: data?.currency ?? "GBP",
   });
 
-  const handleSaveFile = (fileTarget: string) => {
-    if (fileTarget)
-      saveAs(fileTarget, fileTarget?.split("/")?.at(-1)?.split(".")?.[0]);
-  };
+  console.log(data);
 
   return (
     <div className={styles.main}>
@@ -281,13 +274,7 @@ export default function QuotationOrConfirmationDetails({
 
             {data?.refund_proof_for_client && (
               <div className={styles.flexWrapGap}>
-                <MsgImage
-                  messageImage={data?.refund_proof_for_client}
-                  msgImageModal={() =>
-                    setModalImg(data?.refund_proof_for_client || null)
-                  }
-                  handleSaveFile={handleSaveFile}
-                />
+                <RefundProofForClient proof={data.refund_proof_for_client} />
               </div>
             )}
           </div>
@@ -299,12 +286,6 @@ export default function QuotationOrConfirmationDetails({
           data?.status === "pending" && (
             <ApproveWalletDeductionButton id={String(id)} />
           )}
-
-        {/* <ModalContainer id="imageModal">
-            {modalImg && (
-              <img src={modalImg} alt="image" className={styles.modalImg} />
-            )}
-          </ModalContainer> */}
       </div>
     </div>
   );

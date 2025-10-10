@@ -93,14 +93,18 @@ const AccommodationQuotationView = ({
         {data?.rooms?.map((room: any, idx: number) => (
           <div className={`${styles.routesContainer}`} key={idx}>
             <div className={styles.roomText_container}>
-              <Text color="white" variant="roboto18Semibold">
+              <Text
+                color="white"
+                variant="roboto18Semibold"
+                className={styles.text}
+              >
                 {data?.rooms?.length} Room
               </Text>
             </div>
             <Text
               color="white"
               variant="roboto14Regular"
-              className={styles.mt3}
+              className={styles.text}
             >
               {room.type}
             </Text>
@@ -109,11 +113,15 @@ const AccommodationQuotationView = ({
                 <Text
                   color="white"
                   variant="roboto14Regular"
-                  className={styles.mt3}
+                  className={styles.text}
                 >
                   Adults
                 </Text>
-                <Text color="white" variant="roboto14Regular">
+                <Text
+                  color="white"
+                  variant="roboto14Regular"
+                  className={styles.text}
+                >
                   {room.adults}
                 </Text>
               </div>
@@ -121,10 +129,18 @@ const AccommodationQuotationView = ({
                 room?.children !== null &&
                 room?.children !== "0" && (
                   <div className={styles.rowBetween}>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       Children
                     </Text>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       {room.children}
                     </Text>
                   </div>
@@ -134,10 +150,18 @@ const AccommodationQuotationView = ({
                 room?.children_age !== "0" &&
                 room?.children_age !== "" && (
                   <div className={styles.rowBetween}>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       Age
                     </Text>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       {room.children_age}
                     </Text>
                   </div>
@@ -146,27 +170,51 @@ const AccommodationQuotationView = ({
               {current_path.includes("quotation") && (
                 <>
                   <div className={styles.rowBetween}>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       Room Price
                     </Text>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       {CurrencyFormatter.format(Number(room?.price))}
                     </Text>
                   </div>
                   <div className={styles.rowBetween}>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       Room Discount
                     </Text>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       {room.discount}%
                     </Text>
                   </div>
                   <div className={styles.rowBetween}>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       Credit (can Be Used On any Future Refundable Hotel
                       Bookings)
                     </Text>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       {room.discount_credit}%
                       {` (Equivalent To ${CurrencyFormatter.format(
                         (Number(room.discount_credit) / 100) *
@@ -175,10 +223,18 @@ const AccommodationQuotationView = ({
                     </Text>
                   </div>
                   <div className={styles.rowBetween}>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       Taxes
                     </Text>
-                    <Text color="white" variant="roboto14Regular">
+                    <Text
+                      color="white"
+                      variant="roboto14Regular"
+                      className={styles.text}
+                    >
                       {CurrencyFormatter.format(Number(room?.taxes_fee))}
                     </Text>
                   </div>
@@ -191,7 +247,11 @@ const AccommodationQuotationView = ({
         {current_path.includes("quotation") && (
           <>
             <div className={`${styles.roomText_container} mt-3`}>
-              <Text color="white" variant="roboto18Semibold">
+              <Text
+                color="white"
+                variant="roboto18Semibold"
+                className={styles.text}
+              >
                 Price
               </Text>
             </div>
@@ -278,7 +338,11 @@ const AccommodationQuotationView = ({
               )}
 
               <div className={styles.rowBetween}>
-                <Text color="white" variant="roboto14Regular">
+                <Text
+                  color="white"
+                  variant="roboto14Regular"
+                  className={styles.text}
+                >
                   Total
                 </Text>
                 <Text color="white" variant="roboto14Regular">
