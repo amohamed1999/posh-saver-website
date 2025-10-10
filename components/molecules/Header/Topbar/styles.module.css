@@ -30,14 +30,18 @@
   transition: all 0.3s;
 }
 
-.row:hover img {
+/* .row:hover img {
   filter: invert(1);
   transition: all 0.3s;
-}
+} */
 
 @media (max-width: 768px) {
   .container {
     justify-content: space-around;
     padding-inline-end: unset;
   }
+}
+
+.profileIcon {
+  filter: invert(1);
 }

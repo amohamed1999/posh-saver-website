@@ -66,12 +66,13 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
     width: number;
     height: number;
     href: string;
+    className?: string;
     popoverTarget?: string;
     onclick?: () => Promise<void>;
   }> = [
     {
       title: "My Wallet",
-      iconName: "about",
+      iconName: "walletLogo",
       alt: "walletIcon",
       width: 16.53,
       height: 14.98,
@@ -79,18 +80,19 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
     },
     {
       title: "Profile",
-      iconName: "globe",
+      iconName: "profileIcon",
       alt: "profileIcon",
       width: 16.52,
       height: 16.52,
       href: "/profile",
+      className: styles.profileIcon,
     },
     {
       title: "Logout",
-      iconName: "close",
+      iconName: "loginIcon",
       alt: "logoutIcon",
-      width: 12,
-      height: 12,
+      width: 16.52,
+      height: 16.52,
       href: "/logout",
       onclick: logout,
     },
@@ -144,7 +146,12 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
                 router.refresh();
               }}
             >
-              <Icon name={ele.iconName} width={ele.width} height={ele.height} />
+              <Icon
+                name={ele.iconName}
+                width={ele.width}
+                height={ele.height}
+                className={ele.className}
+              />
               <Text variant="roboto14Regular" color="carbon">
                 {ele.title}
               </Text>

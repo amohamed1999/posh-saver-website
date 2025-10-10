@@ -365,7 +365,7 @@ export default function ProfileInfoTable({
                 setEditTarget(data.label);
               }}
             >
-              <Icon name="close" />
+              <Icon name="editIcon" />
             </button>
           </div>
           {idx !== accountData.length - 1 && <div className={styles.line} />}

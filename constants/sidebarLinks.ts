@@ -4,21 +4,21 @@ export const SIDEBAR_LINKS: SidebarLink[] = [
   {
     href: "/profile",
     title: "Profile",
-    icon: "attraction",
+    icon: "profileIcon",
   },
   {
     href: "/profile/quotations",
     title: "Quotations",
-    icon: "attraction",
+    icon: "quotationsIcon",
   },
   {
     href: "/profile/confirmations",
     title: "Confirmations",
-    icon: "attraction",
+    icon: "confirmation",
   },
   {
     href: "/profile/my-wallet",
     title: "My Wallet",
-    icon: "attraction",
+    icon: "walletIcon",
   },
 ];
