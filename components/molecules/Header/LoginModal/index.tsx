@@ -292,6 +292,7 @@ function Form() {
           reset();
           hideModalButtonRef?.current?.click();
           router.push("/profile");
+          router.refresh();
         } else {
           showToast({ toastType: "danger", title: result.message });
           console.error(result.error);

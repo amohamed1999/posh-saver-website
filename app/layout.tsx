@@ -3,6 +3,9 @@ import "./globals.css";
 import localFont from "next/font/local";
 import { Header, Footer } from "../components/molecules";
 import ToastProvider from "@/components/molecules/General/ToastProvider";
+import { getCustomers } from "@/actions/Customers";
+import { cookies } from "next/headers";
+import { Customer } from "@/actions/Customers/types";
 
 const OpenSans = localFont({
   src: "../public/fonts/Open_Sans/OpenSans-VariableFont_wdth,wght.ttf",
@@ -77,18 +80,25 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const cookieStore = await cookies();
+  let data: Customer | null = null;
+
+  if (cookieStore.get("access_token")) {
+    data = (await getCustomers({ page_size: 1 })).results?.[0];
+  }
+
   return (
     <html lang="en">
       <body
         className={`${OpenSans.variable} ${BigShouldersText.variable} ${Roboto.variable} ${RobotoSlab.variable} ${PoppinsRegular.variable} ${PoppinsMedium.variable} ${PoppinsThin.variable} ${Montserrat.variable}`}
       >
         <ToastProvider>
-          <Header />
+          <Header userData={data} />
           {children}
           <Footer />
         </ToastProvider>

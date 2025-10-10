@@ -1,21 +1,16 @@
 "use client";
-// import { useEffect } from "react";
 import Text from "../../../atoms/Text";
 import Icon from "../../../atoms/Icon";
 import styles from "./styles.module.css";
 import LoginModal from "@/components/molecules/Header/LoginModal";
 import Link from "next/link";
-// import { useAppSelector } from "@/reducers/hooks";
-// import useAutoLogin from "@/hooks/useAutoLogin";
-// import DropdownInput from "../../../atoms/DropdownInput";
-// import { useGetCurrenciesQuery } from "../../../apis/services/currency";
-// import logoutHandler from "../../../utils/logoutHandler";
-// import { setCurrency } from "../../../reducers/appReducer";
-// import { useDispatch } from "react-redux";
-// import { useSearchParams } from "next/navigation";
-// import showToast from "@/utils/showToast";
+import { Customer } from "@/actions/Customers/types";
+import { logout } from "@/actions/Auth";
+import { useRouter } from "next/navigation";
 
-const Topbar = () => {
+export default function Topbar({ userData }: { userData?: Customer | null }) {
+  const router = useRouter();
+
   // useAutoLogin();
   // const dispatch = useDispatch();
   // const searchParams = useSearchParams();
@@ -64,18 +59,6 @@ const Topbar = () => {
   // }
   // }, [searchParams]);
 
-  // const { data: currenciesData, isLoading: isCurrenciesLoading } =
-  //   useGetCurrenciesQuery();
-
-  // const user = useAppSelector((state: any) => state.auth.userData);
-  const user = false
-    ? {
-        id: 1,
-        first_name: "John",
-        last_name: "Doe",
-      }
-    : null;
-
   const LOGGEDIN_TOPBAR_LINKS: Array<{
     title: string;
     iconName: keyof typeof import("../../../atoms/Icon/list").default;
@@ -84,16 +67,16 @@ const Topbar = () => {
     height: number;
     href: string;
     popoverTarget?: string;
+    onclick?: () => Promise<void>;
   }> = [
-    // {
-    //   title: "My Wallet",
-    //   iconName: "about",
-    //   alt: "walletIcon",
-    //   width: 16.53,
-    //   height: 14.98,
-    //   href: "/profile/my-wallet",
-    //   onClick: undefined,
-    // },
+    {
+      title: "My Wallet",
+      iconName: "about",
+      alt: "walletIcon",
+      width: 16.53,
+      height: 14.98,
+      href: "/profile/my-wallet",
+    },
     {
       title: "Profile",
       iconName: "globe",
@@ -106,11 +89,13 @@ const Topbar = () => {
       title: "Logout",
       iconName: "close",
       alt: "logoutIcon",
-      width: 16.52,
-      height: 16.52,
+      width: 12,
+      height: 12,
       href: "/logout",
+      onclick: logout,
     },
   ];
+
   const TOPBAR_LINKS: Array<{
     title: string;
     iconName: keyof typeof import("../../../atoms/Icon/list").default;
@@ -137,17 +122,28 @@ const Topbar = () => {
       href: "/memberships",
     },
   ];
+
   return (
     <div className={styles.container}>
-      {user?.id ? (
+      {userData?.id ? (
         <>
           <Link href="/profile" className={styles.row}>
             <Text variant="roboto14Regular" color="carbon">
-              {user.first_name} {user.last_name}
+              {userData?.first_name} {userData?.last_name}
             </Text>
           </Link>
           {LOGGEDIN_TOPBAR_LINKS.map((ele, index) => (
-            <Link href={ele.href} key={index} className={styles.row}>
+            <Link
+              href={ele.href}
+              key={index}
+              className={styles.row}
+              onClick={async (e) => {
+                e.preventDefault();
+                await ele.onclick?.();
+                router.push("/");
+                router.refresh();
+              }}
+            >
               <Icon name={ele.iconName} width={ele.width} height={ele.height} />
               <Text variant="roboto14Regular" color="carbon">
                 {ele.title}
@@ -190,11 +186,10 @@ const Topbar = () => {
               </button>
             );
           })}
+
           <LoginModal />
         </>
       )}
     </div>
   );
-};
-
-export default Topbar;
+}

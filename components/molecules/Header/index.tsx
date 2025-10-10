@@ -6,6 +6,7 @@ import Link from "next/link";
 import MobileNav from "./MobileNav";
 import DesktopNav from "./DesktopNav";
 import Topbar from "./Topbar";
+import { Customer } from "@/actions/Customers/types";
 
 export const defaultNavigationItems: NavigationItem[] = [
   { id: "about", label: "About", href: "/about" },
@@ -92,10 +93,10 @@ export const defaultNavigationItems: NavigationItem[] = [
   { id: "edusaving", label: "EDUSAVING", href: "/edusaving" },
 ];
 
-export default function Header() {
+export default function Header({ userData }: { userData?: Customer | null }) {
   return (
     <header className={styles.header}>
-      <Topbar />
+      <Topbar userData={userData} />
       {/* Logo Section */}
       <Link href="/" className={styles.logoSection}>
         <Image
