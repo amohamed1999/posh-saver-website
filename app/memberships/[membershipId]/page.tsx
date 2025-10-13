@@ -4,6 +4,7 @@ import styles from "./styles.module.css";
 import Image from "next/image";
 import JoinNowModal from "@/components/atoms/JoinNowModal";
 import { getMembership } from "@/actions/Memberships";
+import { getAllCountries } from "@/actions/Countries";
 
 interface MembershipDetailPageProps {
   params: {
@@ -15,6 +16,7 @@ export default async function MembershipDetailPage({
   params,
 }: MembershipDetailPageProps) {
   const { membershipId } = params;
+  const countries = await getAllCountries();
   const membershipTier = await getMembership(membershipId);
 
   // If no matching tier found, show 404
@@ -72,7 +74,7 @@ export default async function MembershipDetailPage({
             Join Now
           </Text>
         </button>
-        <JoinNowModal />
+        <JoinNowModal countries={countries} />
       </div>
     </div>
   );

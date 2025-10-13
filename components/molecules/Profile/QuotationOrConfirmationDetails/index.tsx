@@ -46,8 +46,6 @@ export default function QuotationOrConfirmationDetails({
     currency: data?.currency ?? "GBP",
   });
 
-  console.log(data);
-
   return (
     <div className={styles.main}>
       <div className={styles.rowBetween}>

@@ -5,8 +5,10 @@ import attractions from "@/public/assets/icons/attractions.svg";
 import chatIcon from "@/public/assets/icons/chatIcon.svg";
 import close from "@/public/assets/icons/close.svg";
 import confirmation from "@/public/assets/icons/confirmation.svg";
+import country_icon from "@/public/assets/icons/country-icon.svg";
 import cruise from "@/public/assets/icons/cruise.svg";
 import editIcon from "@/public/assets/icons/editIcon.svg";
+import email_icon from "@/public/assets/icons/email-icon.svg";
 import entertainment from "@/public/assets/icons/entertainment.svg";
 import file from "@/public/assets/icons/file.svg";
 import flight from "@/public/assets/icons/flight.svg";
@@ -24,6 +26,7 @@ import howToRedeem1 from "@/public/assets/icons/howToRedeem1.svg";
 import howToRedeem4 from "@/public/assets/icons/howToRedeem4.svg";
 import join_now_gold from "@/public/assets/icons/join-now-gold.svg";
 import join_now_icon from "@/public/assets/icons/join-now-icon.svg";
+import location_icon from "@/public/assets/icons/location-icon.svg";
 import login_gold from "@/public/assets/icons/login-gold.svg";
 import login_icon from "@/public/assets/icons/login-icon.svg";
 import menu from "@/public/assets/icons/menu.svg";
@@ -60,8 +63,10 @@ const iconList = {
   chatIcon: chatIcon,
   close: close,
   confirmation: confirmation,
+  countryIcon: country_icon,
   cruise: cruise,
   editIcon: editIcon,
+  emailIcon: email_icon,
   entertainment: entertainment,
   file: file,
   flight: flight,
@@ -79,6 +84,7 @@ const iconList = {
   howToRedeem4: howToRedeem4,
   joinNowGold: join_now_gold,
   joinNowIcon: join_now_icon,
+  locationIcon: location_icon,
   loginGold: login_gold,
   loginIcon: login_icon,
   menu: menu,

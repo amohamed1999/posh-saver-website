@@ -38,6 +38,8 @@ const COLORS = {
   black4: "#000000",
   gray: "#7A7A7A",
   black5: "#333",
+  red: "#9d0000",
+  lightRed: "#fe506ca1",
 };
 
 export default COLORS;

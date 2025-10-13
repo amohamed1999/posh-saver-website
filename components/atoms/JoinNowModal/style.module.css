@@ -41,7 +41,7 @@
 .container {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 16px;
 }
 
 .containerInputs {
@@ -79,45 +79,12 @@
   background-color: var(--color-black-pearl-5);
 }
 
-.codeInput {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  width: 50px;
-  height: 50px;
-  padding: 10px;
-  border: 2px solid var(--LightGrey);
-  border-radius: 8px;
-
-  font-size: 24px;
-  font-weight: 600;
-  line-height: 24px;
-  color: var(--LightGrey);
-  text-align: center;
-
-  background-color: transparent;
-  outline: none;
-
-  /* Chrome, Safari, Edge, Opera */
-  &::-webkit-outer-spin-button,
-  &::-webkit-inner-spin-button {
-    margin: 0 !important;
-    -webkit-appearance: none !important;
-  }
-
-  &:focus,
-  &:active {
-    border: 2px solid var(--Gold);
-  }
-
-  /* Firefox */
-  &[type="number"] {
-    -moz-appearance: textfield;
-  }
-}
 .countryAndResdintialContainer {
   @media screen and (max-width: 600px) {
     flex-wrap: wrap;
   }
+}
+
+.prefixIcon {
+  filter: invert(1);
 }

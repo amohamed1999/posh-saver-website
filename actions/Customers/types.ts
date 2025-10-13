@@ -105,6 +105,7 @@ export interface CustomerRegisterPostRerquest
     | "country_name"
     | "residential_country_name"
   > {
+  user_type: "poshsaver";
   voucher_code?: string;
   currency?: string;
   membership_id?: string;

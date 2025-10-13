@@ -33,4 +33,5 @@ export interface DropdownInputAtomProps {
   errorMsg?: string;
   prefixIcon?: keyof typeof iconList;
   prefixIconSize?: number;
+  prefixIconClassName?: string;
 }

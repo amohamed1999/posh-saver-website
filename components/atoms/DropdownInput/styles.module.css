@@ -118,15 +118,9 @@
 }
 
 .errorMsg {
-  display: flex;
-  gap: 4px;
-
   margin-top: 4px;
   padding-block: 4px;
   padding-inline-start: 4px;
-  border-radius: 4px;
-
-  background-color: var(--color-danger-100);
 }
 
 .tags :global(.ant-select-selection-wrap) {

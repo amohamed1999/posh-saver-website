@@ -3,92 +3,83 @@ import { useState } from "react";
 import Text from "@/components/atoms/Text";
 import styles from "./style.module.css";
 import { Controller, useForm, useWatch } from "react-hook-form";
-// import { JoinNowModalProps } from "./types";
 import TextInputAtom from "@/components/atoms/TextInputAtom";
 import DropdownInput from "../DropdownInput";
-// import JOIN_NOW_ICON from "/public/Images/join-now-icon.svg";
-// import EMAIL_ICON from "/public/Images/email-icon.svg";
-// import COUNTRY_ICON from "/public/Images/country-icon.svg";
-// import LOCATION_ICON from "/public/Images/location-icon.svg";
 import ModalContainer from "../ModalContainer";
 import {
   getCountries,
   getCountryCallingCode,
   isValidPhoneNumber,
 } from "react-phone-number-input";
-// import { useGetAllCountriesQuery } from "../../../apis/services/countries";
-// import { AllCountriesItem } from "../../../apis/types/countries";
-// import handleErrors from "../../../utils/handleErrors";
-// import { useCustomerRegisterMutation } from "../../../apis/services/customers";
-// import { useAppSelector } from "../../../reducers/hooks";
-// import showToast from "../../../utils/showToast";
-// import { useRouter } from "next/navigation";
+import { AllCountriesItem } from "@/actions/Countries/types";
+import { customerRegister } from "@/actions/Customers";
+import { useParams } from "next/navigation";
+import showToast from "@/utils/showToast";
 
-const StepTwo = () => {
-  // const router = useRouter();
-  // const { data: countries } = useGetAllCountriesQuery()
+interface RegisterFormValues {
+  title: string;
+  firstName: string;
+  lastName: string;
+  email: string;
+  phoneNumber: string;
+  mobile_code: string;
+  mobile_code_char: string;
+  country: number;
+  residence: number;
+  voucher_code?: string;
+}
+
+const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
+  const { membershipId } = useParams<{ membershipId: string }>();
   const {
     control,
     formState: { errors },
     setValue,
-    // handleSubmit,
-  } = useForm({
+    handleSubmit,
+  } = useForm<RegisterFormValues>({
     defaultValues: {
-      title: undefined,
-      firstName: "",
-      lastName: "",
-      email: "",
       mobile_code: "+44",
-      phoneNumber: undefined,
-      country: undefined,
-      residence: undefined,
       mobile_code_char: "GB",
-      voucher_code: "",
     },
   });
-  // const currency = useAppSelector((state) => state.app.currency)
-  // const membershipId = useAppSelector((state) => state.app.membershipId)
   const countriesNamesShort = getCountries();
   const countryShortNameWatcher = useWatch({
     control,
     name: "mobile_code",
   });
 
-  // const [customerRegister] = useCustomerRegisterMutation()
-  const onSubmit = (data: any) => {
-    console.error(data);
-    // customerRegister({
-    //   first_name: data.firstName,
-    //   title: data.title,
-    //   last_name: data.lastName,
-    //   email: data.email,
-    //   mobile: data.mobile_code + data.phoneNumber,
-    //   mobile_code: data.mobile_code,
-    //   mobile_code_char: data.mobile_code_char,
-    //   country: data.country,
-    //   residential_country: data.residence,
-    //   currency: currency,
-    //   membership_id: String(membershipId),
-    //   voucher_code: data.voucher_code || null,
-    // })
-    //   .unwrap()
-    //   .then((user) => {
-    //     if (user?.payment_link) {
-    //       window.location.href = user?.payment_link;
-    //     } else {
-    //       router.replace("/");
-    //     }
-    //     showToast({
-    //       toastType: "success",
-    //       title: "You have successfully registered, Please Login!",
-    //       showCloseIcon: true,
-    //     });
-    //   })
-    //   .catch(handleErrors);
-  };
+  const onSubmit = handleSubmit(async (data) => {
+    try {
+      const user = await customerRegister({
+        first_name: data.firstName,
+        title: data.title,
+        last_name: data.lastName,
+        email: data.email,
+        mobile: data.mobile_code + data.phoneNumber,
+        mobile_code: data.mobile_code,
+        mobile_code_char: data.mobile_code_char,
+        country: data.country,
+        residential_country: data.residence,
+        // TODO: should be dynamic based on user selection
+        currency: "GBP",
+        membership_id: String(membershipId),
+        voucher_code: data?.voucher_code,
+        user_type: "poshsaver",
+      });
+
+      if (user?.payment_link) window.location.href = user?.payment_link;
+      showToast({
+        toastType: "success",
+        title: "You have successfully registered, Please Login!",
+        showCloseIcon: true,
+      });
+    } catch (error) {
+      console.log(error);
+    }
+  });
 
   return (
-    <form className={styles.joinModel} action={onSubmit}>
+    <form className={styles.joinModel} onSubmit={onSubmit}>
       <div className={styles.headerTitle}>
         <Text
           variant="roboto23Semibold"
@@ -110,7 +101,8 @@ const StepTwo = () => {
             }}
             render={({ field }) => (
               <DropdownInput
-                // prefixIcon={JOIN_NOW_ICON}
+                prefixIcon="joinNowIcon"
+                prefixIconClassName={styles.prefixIcon}
                 options={[
                   { label: "Mr", value: "Mr" },
                   { label: "Mrs", value: "Mrs" },
@@ -136,7 +128,8 @@ const StepTwo = () => {
               }}
               render={({ field }) => (
                 <TextInputAtom
-                  // prefixIcon={JOIN_NOW_ICON}
+                  prefixIcon="joinNowIcon"
+                  prefixIconClassName={styles.prefixIcon}
                   placeholder="First Name"
                   onChange={field.onChange}
                   value={field.value}
@@ -155,7 +148,8 @@ const StepTwo = () => {
               }}
               render={({ field }) => (
                 <TextInputAtom
-                  // prefixIcon={JOIN_NOW_ICON}
+                  prefixIconClassName={styles.prefixIcon}
+                  prefixIcon="joinNowIcon"
                   placeholder="Last Name"
                   onChange={field.onChange}
                   value={field.value}
@@ -183,7 +177,8 @@ const StepTwo = () => {
             }}
             render={({ field }) => (
               <TextInputAtom
-                // prefixIcon={EMAIL_ICON}
+                prefixIconClassName={styles.prefixIcon}
+                prefixIcon="emailIcon"
                 placeholder="Email"
                 onChange={field.onChange}
                 value={field.value}
@@ -224,7 +219,7 @@ const StepTwo = () => {
                           `+${getCountryCallingCode(e)}`
                         );
                       }}
-                      size="small"
+                      size="large"
                       containerStyle={styles.textAndSelectDropdown}
                       options={countriesNamesShort.map((item) => ({
                         value: item,
@@ -268,7 +263,8 @@ const StepTwo = () => {
               }}
               render={({ field }) => (
                 <DropdownInput
-                  // prefixIcon={COUNTRY_ICON}
+                  prefixIconClassName={styles.prefixIcon}
+                  prefixIcon="countryIcon"
                   showSearch
                   onFilter={(search, item) =>
                     (item?.label?.toLowerCase() ?? "").includes(
@@ -276,15 +272,14 @@ const StepTwo = () => {
                     )
                   }
                   options={
-                    // countries?.map((item: AllCountriesItem) => ({
-                    //   value: String(item.id),
-                    //   label: item.name,
-                    // })) ??
-                    []
+                    countries?.map((item: AllCountriesItem) => ({
+                      value: String(item.id),
+                      label: item.name,
+                    })) ?? []
                   }
                   placeholder="Country"
                   onChange={field.onChange}
-                  value={field.value}
+                  value={field.value?.toString()}
                   status={errors?.country?.message ? "error" : ""}
                   errorMsg={errors?.country?.message as string}
                 />
@@ -300,7 +295,8 @@ const StepTwo = () => {
               }}
               render={({ field }) => (
                 <DropdownInput
-                  // prefixIcon={LOCATION_ICON}
+                  prefixIcon="locationIcon"
+                  prefixIconClassName={styles.prefixIcon}
                   showSearch
                   onFilter={(search, item) =>
                     (item?.label?.toLowerCase() ?? "").includes(
@@ -308,15 +304,14 @@ const StepTwo = () => {
                     )
                   }
                   options={
-                    // countries?.map((item: AllCountriesItem) => ({
-                    //   value: String(item.id),
-                    //   label: item.name,
-                    // })) ??
-                    []
+                    countries?.map((item: AllCountriesItem) => ({
+                      value: String(item.id),
+                      label: item.name,
+                    })) ?? []
                   }
                   placeholder="Residence"
                   onChange={field.onChange}
-                  value={field.value}
+                  value={field.value?.toString()}
                   status={errors?.residence?.message ? "error" : ""}
                   errorMsg={errors?.residence?.message as string}
                 />
@@ -351,10 +346,14 @@ const StepTwo = () => {
   );
 };
 
-export default function JoinNowModal() {
+export default function JoinNowModal({
+  countries,
+}: {
+  countries: AllCountriesItem[];
+}) {
   const [currentStep, setCurrentStep] = useState(0);
 
-  const STEPS = [<StepTwo key="stepTwo" />];
+  const STEPS = [<StepTwo key="stepTwo" countries={countries} />];
 
   return (
     <ModalContainer id="joinNow" onClose={() => setCurrentStep(0)}>

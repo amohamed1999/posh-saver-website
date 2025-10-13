@@ -6,58 +6,58 @@ import LoginModal from "@/components/molecules/Header/LoginModal";
 import Link from "next/link";
 import { Customer } from "@/actions/Customers/types";
 import { logout } from "@/actions/Auth";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
+import { useEffect } from "react";
+import showToast from "@/utils/showToast";
 
 export default function Topbar({ userData }: { userData?: Customer | null }) {
   const router = useRouter();
 
-  // useAutoLogin();
-  // const dispatch = useDispatch();
-  // const searchParams = useSearchParams();
+  const searchParams = useSearchParams();
 
-  // useEffect(() => {
-  //   if (
-  //     searchParams.has("payment") &&
-  //     searchParams.get("payment") === "success"
-  //   ) {
-  //     showToast({
-  //       toastType: "success",
-  //       title: "Registeration Successful! Please Login",
-  //       showCloseIcon: true,
-  //     });
-  //   }
+  useEffect(() => {
+    if (
+      searchParams.has("payment") &&
+      searchParams.get("payment") === "success"
+    ) {
+      showToast({
+        toastType: "success",
+        title: "Registeration Successful! Please Login",
+        showCloseIcon: true,
+      });
+    }
 
-  //   if (
-  //     searchParams.has("paymentStatus") &&
-  //     searchParams.get("paymentStatus") === "CANCELLED"
-  //   ) {
-  //     showToast({
-  //       toastType: "danger",
-  //       title: "Quotation payment cancelled!",
-  //       showCloseIcon: true,
-  //     });
-  //   } else if (
-  //     searchParams.has("payment_quotation") &&
-  //     searchParams.get("payment_quotation") === "success"
-  //   ) {
-  //     showToast({
-  //       toastType: "success",
-  //       title: "Quotation Payment Successful!",
-  //       showCloseIcon: true,
-  //     });
-  //   }
+    if (
+      searchParams.has("paymentStatus") &&
+      searchParams.get("paymentStatus") === "CANCELLED"
+    ) {
+      showToast({
+        toastType: "danger",
+        title: "Quotation payment cancelled!",
+        showCloseIcon: true,
+      });
+    } else if (
+      searchParams.has("payment_quotation") &&
+      searchParams.get("payment_quotation") === "success"
+    ) {
+      showToast({
+        toastType: "success",
+        title: "Quotation Payment Successful!",
+        showCloseIcon: true,
+      });
+    }
 
-  // if (
-  //   searchParams.has('payment_renewal') &&
-  //   searchParams.get('payment_renewal') === 'success'
-  // ) {
-  //   showToast({
-  //     toastType: 'success',
-  //     title: `Card Renewal Successful!`,
-  //     showCloseIcon: true,
-  //   })
-  // }
-  // }, [searchParams]);
+    if (
+      searchParams.has("payment_renewal") &&
+      searchParams.get("payment_renewal") === "success"
+    ) {
+      showToast({
+        toastType: "success",
+        title: `Card Renewal Successful!`,
+        showCloseIcon: true,
+      });
+    }
+  }, [searchParams]);
 
   const LOGGEDIN_TOPBAR_LINKS: Array<{
     title: string;

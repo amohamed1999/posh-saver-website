@@ -28,6 +28,7 @@ export default function DropdownInput({
   errorMsg,
   prefixIcon,
   prefixIconSize = 16.52,
+  prefixIconClassName,
   ...props
 }: DropdownInputAtomProps) {
   const id = `selectInput${Math.random()}`;
@@ -65,7 +66,7 @@ export default function DropdownInput({
             name={prefixIcon}
             width={prefixIconSize}
             height={prefixIconSize}
-            className={styles.prefixIcon}
+            className={`${styles.prefixIcon} ${prefixIconClassName}`}
           />
         )}
 
@@ -102,8 +103,7 @@ export default function DropdownInput({
 
       {errorMsg && (
         <div className={styles.errorMsg}>
-          <Icon name="file" size={16} />
-          <Text variant="opensans14Regular" color="carbon">
+          <Text variant="roboto16Regular" color="red">
             {errorMsg}
           </Text>
         </div>

@@ -97,11 +97,9 @@
 }
 
 .errorMsg {
-  margin-bottom: 16px;
-}
-
-.errorMsg p {
-  line-height: 1;
+  margin-top: 4px;
+  padding-block: 4px;
+  padding-inline-start: 4px;
 }
 
 .label {
@@ -120,8 +118,4 @@
 
   background-color: var(--color-black-pearl-2);
   outline: none;
-}
-
-.textInput::placeholder {
-  /* color: var(--color-gold-rush2); */
 }

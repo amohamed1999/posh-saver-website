@@ -1,5 +1,6 @@
 import { ChangeEventHandler } from "react";
 import { UseFormRegisterReturn } from "react-hook-form";
+import iconList from "../Icon/list";
 
 export interface TextInputAtomProps {
   name?: string;
@@ -14,5 +15,6 @@ export interface TextInputAtomProps {
   status?: "default" | "error" | "disabled";
   errorMsg?: string;
   reactHookFormProps?: UseFormRegisterReturn;
-  prefixIcon?: string;
+  prefixIcon?: keyof typeof iconList;
+  prefixIconClassName?: string;
 }

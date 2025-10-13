@@ -4,6 +4,7 @@ import { TextInputAtomProps } from "./types";
 import styles from "./styles.module.css";
 import Image from "next/image";
 import Text from "../Text";
+import Icon from "../Icon";
 
 export default function TextInputAtom({
   containerStyle,
@@ -18,6 +19,7 @@ export default function TextInputAtom({
   errorMsg,
   reactHookFormProps,
   prefixIcon,
+  prefixIconClassName,
 }: TextInputAtomProps) {
   const inputRef = useRef<HTMLInputElement | null>(null);
 
@@ -47,12 +49,11 @@ export default function TextInputAtom({
           className={`${styles.inputContent} ${styles[status]} ${inputStyle} ${prefixIcon ? styles.withPrefix : ""}`}
         >
           {prefixIcon && (
-            <Image
-              alt="prefixIcon"
-              src={prefixIcon}
-              width={16.52}
-              height={16.52}
-              className={styles.prefixIcon}
+            <Icon
+              name={prefixIcon}
+              width={16.25}
+              height={16.25}
+              className={`${styles.prefixIcon} ${prefixIconClassName}`}
             />
           )}
           {type === "textarea" ? (
@@ -90,7 +91,9 @@ export default function TextInputAtom({
       </div>
       {errorMsg && (
         <div className={styles.errorMsg}>
-          <Text variant="roboto14Regular">{errorMsg}</Text>
+          <Text variant="roboto16Regular" color="red">
+            {errorMsg}
+          </Text>
         </div>
       )}
     </>
