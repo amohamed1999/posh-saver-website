@@ -2,7 +2,6 @@
 import { useEffect, useRef } from "react";
 import { TextInputAtomProps } from "./types";
 import styles from "./styles.module.css";
-import Image from "next/image";
 import Text from "../Text";
 import Icon from "../Icon";
 

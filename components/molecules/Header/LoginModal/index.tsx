@@ -319,7 +319,9 @@ function Form() {
       <div className={styles.parentInput}>
         <form action={onSubmit} noValidate>
           {isSubmitting ? (
-            <Loader size="Medium" containerStyle="" />
+            <div className={styles.loaderContainer}>
+              <Loader size="Medium" containerStyle="" />
+            </div>
           ) : (
             <>
               {isStepOne && <StepOne />}

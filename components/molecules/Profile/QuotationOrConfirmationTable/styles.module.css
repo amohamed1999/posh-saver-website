@@ -2,6 +2,7 @@
   display: flex;
   flex-direction: column;
   gap: 36px;
+
   width: 100%;
   max-width: 946px;
 }
@@ -14,8 +15,8 @@
 }
 
 .tableContainer {
-  background: var(--color-black-pearl-6);
   border-radius: 10px;
+  background: var(--color-black-pearl-6);
   box-shadow: 0 0 6px 2px var(--color-gold-rush-2);
 }
 
@@ -27,16 +28,18 @@
 
 .tableContainer table {
   border-collapse: collapse;
+
   width: 100%;
-  color: var(--color-black);
   border-style: hidden;
   border-radius: 10px;
+
+  color: var(--color-black);
 }
 
 .tableContainer table tr td {
-  color: var(--color-white);
   padding: 20px;
   border: 1px solid var(--color-medium-gray);
+  color: var(--color-white);
 }
 
 .tableContainer table tr td:first-child a {
@@ -46,12 +49,12 @@
 .tableContainer table tr td .greenCircle {
   width: 8px;
   height: 8px;
-  background-color: var(--color-gold-rush-2);
   border-radius: 50%;
+  background-color: var(--color-gold-rush-2);
 }
 
 .tableContainer table tr th {
-  color: var(--color-white);
   padding: 20px;
   border: 1px solid var(--color-medium-gray);
+  color: var(--color-white);
 }

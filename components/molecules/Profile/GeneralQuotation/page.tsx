@@ -281,7 +281,6 @@ const GeneralQuotationView = ({
               key={`general-quotation-image-modal-${generalData.id}`}
               id={`general-quotation-image-modal-${generalData.id}`}
               onClose={() => {
-                
                 setModalImg(null);
               }}
             >

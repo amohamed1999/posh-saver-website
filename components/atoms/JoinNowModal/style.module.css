@@ -61,6 +61,10 @@
   display: flex;
   gap: 8px;
   align-items: flex-start;
+
+  .textAndSelectDropdown {
+    padding-inline-start: 16px;
+  }
 }
 
 .number {

@@ -12,10 +12,10 @@
     "prepare": "husky",
     "check-types": "tsc --pretty --noEmit",
     "check-format": "prettier --check .",
-    "check-lint": "eslint . --ext ts --ext tsx --ext js --ignore-pattern 'node_modules/**' --ignore-pattern '.next/**' --ignore-pattern 'out/**' --ignore-pattern 'build/**' --ignore-pattern 'next-env.d.ts'",
+    "check-lint": "eslint . --ext ts --ext tsx --ext js --ignore-pattern \"node_modules/**\" --ignore-pattern \".next/**\" --ignore-pattern \"out/**\" --ignore-pattern \"build/**\" --ignore-pattern \"**/next-env.d.ts\"",
     "format": "prettier --write .",
     "test-all": "npm run check-format && npm run check-lint && npm run check-types && npm run build",
-    "fix-lint": "node ./node_modules/eslint/bin/eslint.js --fix ./**/*.{ts,tsx}",
+    "fix-lint": "node ./node_modules/eslint/bin/eslint.js --fix ./**/*.{ts,tsx} --ignore-pattern \"node_modules/**\" --ignore-pattern \".next/**\" --ignore-pattern \"out/**\" --ignore-pattern \"build/**\" --ignore-pattern \"**/next-env.d.ts\"",
     "fix-style": "node ./node_modules/stylelint/bin/stylelint.mjs --fix ./**/*.{module.css,css}",
     "remove-logs": "node ./scripts/remove-logs.js"
   },

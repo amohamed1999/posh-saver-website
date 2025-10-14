@@ -20,8 +20,7 @@ const FlightQuotationView = ({
   });
 
   const sortedParams = flight?.parameters?.length
-    ? // eslint-disable-next-line no-unsafe-optional-chaining
-      [...flight?.parameters].sort((a: any, b: any) => a.order - b.order)
+    ? [...flight?.parameters].sort((a: any, b: any) => a.order - b.order)
     : [];
 
   return (

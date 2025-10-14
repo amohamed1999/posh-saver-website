@@ -46,9 +46,9 @@
 /* Utility helpers to replace Bootstrap utilities */
 .rowBetween {
   display: flex;
-  justify-content: space-between;
   gap: 8px;
   align-items: center;
+  justify-content: space-between;
 }
 .flexColumn {
   display: flex;

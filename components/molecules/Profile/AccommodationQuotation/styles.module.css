@@ -63,19 +63,21 @@
 .roomText_container {
   display: flex;
   flex-direction: column;
-  line-height: 40px;
+
   padding-block: 10px;
   padding-inline: 20px;
   border: 1px solid var(--color-medium-gray);
   border-radius: 15px;
+
+  line-height: 40px;
 }
 
 /* utility helpers used in component instead of bootstrap */
 .rowBetween {
   display: flex;
-  justify-content: space-between;
   gap: 8px;
   align-items: center;
+  justify-content: space-between;
 }
 
 .ps4 {

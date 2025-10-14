@@ -1,4 +1,3 @@
-/* eslint-disable jsx-a11y/anchor-is-valid */
 import { Text, View, StyleSheet, Image } from "@react-pdf/renderer";
 import dayjs from "dayjs";
 import COLORS from "../COLORS";

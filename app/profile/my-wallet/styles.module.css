@@ -4,10 +4,12 @@
 
   table {
     border-collapse: collapse;
+
     width: 100%;
-    color: var(--color-white);
     border-style: hidden;
     border-radius: var(--border-radius-6);
+
+    color: var(--color-white);
 
     tr {
       td {
@@ -41,10 +43,10 @@
   }
 
   .transactionsContainer {
-    margin-top: 50px;
     display: flex;
     flex-direction: column;
     gap: 16px;
+    margin-top: 50px;
 
     table {
       background: var(--color-black-pearl);
@@ -86,8 +88,8 @@
   .greenText,
   .redText {
     display: flex;
-    align-items: center;
     gap: 8px;
+    align-items: center;
   }
 
   .greenText {
@@ -117,11 +119,13 @@
     }
 
     .editIconContainer {
+      cursor: pointer;
+
       display: flex;
       align-items: center;
       justify-content: center;
+
       width: fit-content;
-      cursor: pointer;
     }
   }
 
@@ -130,10 +134,10 @@
   }
 
   .collapseContainer {
-    margin-top: 16px;
     display: flex;
     flex-direction: column;
     gap: 16px;
+    margin-top: 16px;
 
     /* Hide default details marker (arrow) */
     &::-webkit-details-marker {
@@ -141,8 +145,8 @@
     }
 
     &::marker {
-      display: none;
       content: none;
+      display: none;
     }
   }
 
@@ -181,7 +185,7 @@
 
   .tableHeader {
     display: flex;
-    align-items: center;
     gap: 8px;
+    align-items: center;
   }
 }

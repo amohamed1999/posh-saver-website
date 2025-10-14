@@ -92,7 +92,7 @@ export async function getMembershipTypes(
   params?: GetMembershipsParams
 ): Promise<PaginatedResponse<Membership>> {
   const queryObj = buildQueryObj(
-    { company_slug: "poshsaver", page_size: 5, ordering: "-id" },
+    { company_slug: "poshsaver", page_size: 100, ordering: "-price" },
     params
   );
   const query = new URLSearchParams(queryObj).toString();

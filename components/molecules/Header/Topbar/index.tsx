@@ -9,6 +9,7 @@ import { logout } from "@/actions/Auth";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect } from "react";
 import showToast from "@/utils/showToast";
+import { TopbarLinks } from "./types";
 
 export default function Topbar({ userData }: { userData?: Customer | null }) {
   const router = useRouter();
@@ -59,17 +60,7 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
     }
   }, [searchParams]);
 
-  const LOGGEDIN_TOPBAR_LINKS: Array<{
-    title: string;
-    iconName: keyof typeof import("../../../atoms/Icon/list").default;
-    alt: string;
-    width: number;
-    height: number;
-    href: string;
-    className?: string;
-    popoverTarget?: string;
-    onclick?: () => Promise<void>;
-  }> = [
+  const LOGGEDIN_TOPBAR_LINKS: TopbarLinks = [
     {
       title: "My Wallet",
       iconName: "walletLogo",
@@ -98,18 +89,10 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
     },
   ];
 
-  const TOPBAR_LINKS: Array<{
-    title: string;
-    iconName: keyof typeof import("../../../atoms/Icon/list").default;
-    alt: string;
-    width: number;
-    height: number;
-    href?: string;
-    popoverTarget?: string;
-  }> = [
+  const TOPBAR_LINKS: TopbarLinks = [
     {
       title: "Login",
-      iconName: "globe",
+      iconName: "loginIcon",
       alt: "loginIcon",
       width: 16.52,
       height: 16.52,
@@ -117,11 +100,12 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
     },
     {
       title: "Join Now",
-      iconName: "file",
+      iconName: "profileIcon",
       alt: "joinIcon",
       width: 16.52,
       height: 16.52,
       href: "/memberships",
+      className: styles.profileIcon,
     },
   ];
 
@@ -136,7 +120,7 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
           </Link>
           {LOGGEDIN_TOPBAR_LINKS.map((ele, index) => (
             <Link
-              href={ele.href}
+              href={ele.href || ""}
               key={index}
               className={styles.row}
               onClick={async (e) => {
@@ -168,6 +152,7 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
                     name={ele.iconName}
                     width={ele.width}
                     height={ele.height}
+                    className={ele.className}
                   />
                   <Text variant="roboto14Regular" color="carbon">
                     {ele.title}
@@ -186,6 +171,7 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
                   name={ele.iconName}
                   width={ele.width}
                   height={ele.height}
+                  className={ele.className}
                 />
                 <Text variant="roboto14Regular" color="carbon">
                   {ele.title}

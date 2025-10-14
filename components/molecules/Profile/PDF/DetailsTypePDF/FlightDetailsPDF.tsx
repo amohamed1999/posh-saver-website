@@ -1,4 +1,3 @@
-/* eslint-disable jsx-a11y/anchor-is-valid */
 import { Text, View, StyleSheet } from "@react-pdf/renderer";
 import dayjs from "dayjs";
 import COLORS from "../COLORS";
@@ -86,7 +85,6 @@ export default function FlightDetailsPDF({
     <View>
       {flight?.parameters &&
         flight?.parameters?.length > 0 &&
-        // eslint-disable-next-line no-unsafe-optional-chaining
         [...flight?.parameters]
           .sort((a: any, b: any) => a.order - b.order)
           .map((item) => (

@@ -11,7 +11,7 @@ export default function Loader({ containerStyle, size }: LoaderProps) {
 
   return (
     <div className={`${styles.container} ${containerStyle}`}>
-      <Icon name="globe" size={sizes[size]} color="goldRush" />
+      <Icon name="loader" size={sizes[size]} color="goldRush" />
     </div>
   );
 }

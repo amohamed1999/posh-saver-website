@@ -9,7 +9,6 @@ import FlightQuotationView from "../FlightQuotation/page";
 import GeneralQuotationView from "../GeneralQuotation/page";
 import RequestCancelationButton from "../PDF/RequestCancelationButton";
 import ApproveWalletDeductionButton from "../ApproveWalletDeductionButton";
-import ModalContainer from "@/components/atoms/ModalContainer";
 import RefundProofForClient from "./RefundProofForClient";
 
 export default function QuotationOrConfirmationDetails({

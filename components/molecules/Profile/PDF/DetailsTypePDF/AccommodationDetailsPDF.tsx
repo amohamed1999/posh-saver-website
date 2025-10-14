@@ -1,4 +1,3 @@
-/* eslint-disable jsx-a11y/anchor-is-valid */
 import { Text, View, StyleSheet } from "@react-pdf/renderer";
 import dayjs from "dayjs";
 import { AccommodationQuotation } from "@/actions/AccommodationQuotation/types";
@@ -201,7 +200,6 @@ export default function AccommodationDetailsPDF({
 
             {data.parameters &&
               data.parameters.length > 0 &&
-              // eslint-disable-next-line no-unsafe-optional-chaining
               [...data?.parameters]
                 .sort((a: any, b: any) => a.order - b.order)
                 .map((item) => (

@@ -15,11 +15,11 @@
 
   width: 32px;
   height: 32px;
+  border: none;
 
   text-decoration: none;
 
   background-color: var(--color-white);
-  border: none;
 }
 
 .tableFooterBtnActive {

@@ -26,6 +26,7 @@ import howToRedeem1 from "@/public/assets/icons/howToRedeem1.svg";
 import howToRedeem4 from "@/public/assets/icons/howToRedeem4.svg";
 import join_now_gold from "@/public/assets/icons/join-now-gold.svg";
 import join_now_icon from "@/public/assets/icons/join-now-icon.svg";
+import loader from "@/public/assets/icons/loader.svg";
 import location_icon from "@/public/assets/icons/location-icon.svg";
 import login_gold from "@/public/assets/icons/login-gold.svg";
 import login_icon from "@/public/assets/icons/login-icon.svg";
@@ -84,6 +85,7 @@ const iconList = {
   howToRedeem4: howToRedeem4,
   joinNowGold: join_now_gold,
   joinNowIcon: join_now_icon,
+  loader: loader,
   locationIcon: location_icon,
   loginGold: login_gold,
   loginIcon: login_icon,

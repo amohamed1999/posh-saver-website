@@ -43,8 +43,8 @@ html[data-theme="etisalat"] .messageImage {
 }
 
 .downloadButton {
-  background-color: transparent;
   border: none;
+  background-color: transparent;
 }
 
 /* Utility helpers to replace Bootstrap utilities */

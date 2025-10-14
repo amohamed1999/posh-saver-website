@@ -60,7 +60,6 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
         mobile_code_char: data.mobile_code_char,
         country: data.country,
         residential_country: data.residence,
-        // TODO: should be dynamic based on user selection
         currency: "GBP",
         membership_id: String(membershipId),
         voucher_code: data?.voucher_code,
@@ -74,7 +73,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
         showCloseIcon: true,
       });
     } catch (error) {
-      console.log(error);
+      console.error(error);
     }
   });
 
@@ -167,7 +166,6 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
             name="email"
             rules={{
               validate: (value) =>
-                // eslint-disable-next-line no-control-regex
                 /(?:[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*|"(?:[\x01-\x08\x0b\x0c\x0e-\x1f\x21\x23-\x5b\x5d-\x7f]|\\[\x01-\x09\x0b\x0c\x0e-\x7f])*")@(?:(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?|\[(?:(?:(2(5[0-5]|[0-4][0-9])|1[0-9][0-9]|[1-9]?[0-9]))\.){3}(?:(2(5[0-5]|[0-4][0-9])|1[0-9][0-9]|[1-9]?[0-9])|[a-z0-9-]*[a-z0-9]:(?:[\x01-\x08\x0b\x0c\x0e-\x1f\x21-\x5a\x53-\x7f]|\\[\x01-\x09\x0b\x0c\x0e-\x7f])+)\])/.test(
                   value
                 )
@@ -220,7 +218,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
                         );
                       }}
                       size="large"
-                      containerStyle={styles.textAndSelectDropdown}
+                      className={styles.textAndSelectDropdown}
                       options={countriesNamesShort.map((item) => ({
                         value: item,
                         label: `${item} +${getCountryCallingCode(item)}`,

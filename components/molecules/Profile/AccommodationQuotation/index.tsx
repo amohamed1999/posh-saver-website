@@ -17,8 +17,7 @@ const AccommodationQuotationView = ({
   });
 
   const sortedParams = data?.parameters?.length
-    ? // eslint-disable-next-line no-unsafe-optional-chaining
-      [...data?.parameters].sort((a: any, b: any) => a.order - b.order)
+    ? [...data?.parameters].sort((a: any, b: any) => a.order - b.order)
     : [];
 
   return (

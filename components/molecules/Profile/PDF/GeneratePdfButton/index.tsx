@@ -24,16 +24,13 @@ export function GeneratePdfButton({
     FILE_NAME.push(`${data?.customer.first_name} ${data?.customer.last_name}`);
 
     if (data?.quotations) {
-      // eslint-disable-next-line no-unused-expressions
       data?.quotations?.length > 0 && FILE_NAME.push("General");
     }
     if (data?.accomodation_quotations) {
-      // eslint-disable-next-line no-unused-expressions
       data?.accomodation_quotations?.length > 0 &&
         FILE_NAME.push("Accommodation");
     }
     if (data?.flight_quotations) {
-      // eslint-disable-next-line no-unused-expressions
       data?.flight_quotations?.length > 0 && FILE_NAME.push("Flight");
     }
 
