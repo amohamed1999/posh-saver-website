@@ -52,7 +52,7 @@ export async function storeSecureSession(name: string, token: string) {
       value: token,
       expires: new Date(exp * 1000),
       httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
+      secure: true,
       path: "/",
       sameSite: "lax",
     });

@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
+    "build": "cp .env.staging .env && next build --turbopack",
     "start": "next start",
     "start_staging": "next start --port 4016",
     "start_prerelease": "next start --port 4017",
