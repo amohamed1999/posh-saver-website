@@ -2,7 +2,7 @@ stages:
   - build
   - deploy
 
-build:
+build-staging:
   image: node:24.6.0
   stage: build
   cache:
@@ -11,6 +11,8 @@ build:
 
   before_script:
     - npm install -f
+    - echo "DOMAIN_URL=$DOMAIN_URL_STAGING" >> .env
+    - echo "NEXT_PUBLIC_WHATSAPP_LINK=$NEXT_PUBLIC_WHATSAPP_LINK_STAGING" >> .env
 
   script:
     - npm run build
@@ -21,7 +23,6 @@ build:
 
   only:
     - staging
-    - prerelease
 
   timeout: 15 minutes
   when: manual
