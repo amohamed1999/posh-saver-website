@@ -10,3 +10,5 @@ export interface IconProps {
   className?: string;
   onClick?: () => void;
 }
+
+export type IconName = keyof typeof iconList;

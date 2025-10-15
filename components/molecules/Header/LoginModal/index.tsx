@@ -275,6 +275,7 @@ function Form() {
       try {
         await sendOtpToCustomer(data.emailOrPhone.split(" ").join(""));
         setUserEmail(String(data.emailOrPhone));
+        showToast({ toastType: "info", title: "OTP sent successfully" });
       } catch (error) {
         console.error(error);
         showToast({ toastType: "danger", title: error as string });

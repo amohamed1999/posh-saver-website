@@ -1,4 +1,4 @@
-import iconList from "../Icon/list";
+import { IconName } from "../Icon/types";
 import { MenuProps } from "antd";
 
 export interface NavMenuProps {
@@ -12,6 +12,6 @@ export interface NavMenuProps {
   isDisabled?: boolean;
   required?: boolean;
   errorMsg?: string;
-  prefixIcon?: keyof typeof iconList;
+  prefixIcon?: IconName;
   prefixIconSize?: number;
 }

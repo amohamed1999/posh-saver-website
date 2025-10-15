@@ -7,6 +7,7 @@ import close from "@/public/assets/icons/close.svg";
 import confirmation from "@/public/assets/icons/confirmation.svg";
 import country_icon from "@/public/assets/icons/country-icon.svg";
 import cruise from "@/public/assets/icons/cruise.svg";
+import danger from "@/public/assets/icons/danger.svg";
 import editIcon from "@/public/assets/icons/editIcon.svg";
 import email_icon from "@/public/assets/icons/email-icon.svg";
 import entertainment from "@/public/assets/icons/entertainment.svg";
@@ -24,6 +25,7 @@ import how_to_earn_credit_4 from "@/public/assets/icons/how-to-earn-credit-4.svg
 import how_to_earn_credit_arrow from "@/public/assets/icons/how-to-earn-credit-arrow.svg";
 import howToRedeem1 from "@/public/assets/icons/howToRedeem1.svg";
 import howToRedeem4 from "@/public/assets/icons/howToRedeem4.svg";
+import info from "@/public/assets/icons/info.svg";
 import join_now_gold from "@/public/assets/icons/join-now-gold.svg";
 import join_now_icon from "@/public/assets/icons/join-now-icon.svg";
 import loader from "@/public/assets/icons/loader.svg";
@@ -44,12 +46,14 @@ import step2 from "@/public/assets/icons/step2.svg";
 import step3 from "@/public/assets/icons/step3.svg";
 import step4 from "@/public/assets/icons/step4.svg";
 import step5 from "@/public/assets/icons/step5.svg";
+import success from "@/public/assets/icons/success.svg";
 import theme_park from "@/public/assets/icons/theme-park.svg";
 import themepark from "@/public/assets/icons/themepark.svg";
 import train from "@/public/assets/icons/train.svg";
 import vercel from "@/public/assets/icons/vercel.svg";
 import wallet_logo from "@/public/assets/icons/wallet-logo.svg";
 import walletIcon from "@/public/assets/icons/walletIcon.svg";
+import warning from "@/public/assets/icons/warning.svg";
 import whatsApp from "@/public/assets/icons/whatsApp.svg";
 import whenToReceiveCredit2 from "@/public/assets/icons/whenToReceiveCredit2.svg";
 import whenToReceiveCredit3 from "@/public/assets/icons/whenToReceiveCredit3.svg";
@@ -66,6 +70,7 @@ const iconList = {
   confirmation: confirmation,
   countryIcon: country_icon,
   cruise: cruise,
+  danger: danger,
   editIcon: editIcon,
   emailIcon: email_icon,
   entertainment: entertainment,
@@ -83,6 +88,7 @@ const iconList = {
   howToEarnCreditArrow: how_to_earn_credit_arrow,
   howToRedeem1: howToRedeem1,
   howToRedeem4: howToRedeem4,
+  info: info,
   joinNowGold: join_now_gold,
   joinNowIcon: join_now_icon,
   loader: loader,
@@ -103,12 +109,14 @@ const iconList = {
   step3: step3,
   step4: step4,
   step5: step5,
+  success: success,
   themePark: theme_park,
   themepark: themepark,
   train: train,
   vercel: vercel,
   walletLogo: wallet_logo,
   walletIcon: walletIcon,
+  warning: warning,
   whatsApp: whatsApp,
   whenToReceiveCredit2: whenToReceiveCredit2,
   whenToReceiveCredit3: whenToReceiveCredit3,

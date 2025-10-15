@@ -1,5 +1,5 @@
 import { KeyboardEventHandler, UIEvent } from "react";
-import iconList from "../Icon/list";
+import { IconName } from "../Icon/types";
 
 export type optionType = {
   value: number | string;
@@ -31,7 +31,7 @@ export interface DropdownInputAtomProps {
   onInputKeyDown?: KeyboardEventHandler<HTMLInputElement | HTMLTextAreaElement>;
   required?: boolean;
   errorMsg?: string;
-  prefixIcon?: keyof typeof iconList;
+  prefixIcon?: IconName;
   prefixIconSize?: number;
   prefixIconClassName?: string;
 }

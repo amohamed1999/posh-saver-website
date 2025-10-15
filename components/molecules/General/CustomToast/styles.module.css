@@ -2,6 +2,7 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+  width: 100%;
 }
 
 .header {
@@ -24,7 +25,6 @@
 
 .msg {
   margin: 0;
-  padding-inline-start: 32px;
   color: var(--color-trout);
 }
 
@@ -35,4 +35,29 @@
 .closeBtn {
   cursor: pointer;
   margin-inline-start: auto;
+  filter: invert(1);
+}
+
+:global(.Toastify__toast-container) {
+  width: 100% !important;
+  max-width: 568px !important;
+}
+
+:global(.Toastify__toast) {
+  width: 100% !important;
+  border-radius: 8px !important;
+  box-shadow: 0px 4px 14px 0px rgba(0, 0, 0, 0.15) !important;
+}
+
+:global(.dangerToast) {
+  background-color: #fef1f2 !important;
+}
+:global(.warningToast) {
+  background-color: #fff8eb !important;
+}
+:global(.infoToast) {
+  background-color: #f8f2e1 !important;
+}
+:global(.successToast) {
+  background-color: #edfdf8 !important  ;
 }

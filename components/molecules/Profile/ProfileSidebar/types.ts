@@ -1,9 +1,9 @@
-import iconList from "@/components/atoms/Icon/list";
+import { IconName } from "@/components/atoms/Icon/types";
 
 export interface SidebarLink {
   href: string;
   title: string;
-  icon: keyof typeof iconList;
+  icon: IconName;
 }
 
 export interface ProfileSidebarProps {

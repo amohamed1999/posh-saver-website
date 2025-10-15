@@ -3,13 +3,13 @@ import styles from "./styles.module.css";
 import Icon from "@/components/atoms/Icon";
 import Text from "@/components/atoms/Text";
 import { Step } from "../types";
-import iconList from "@/components/atoms/Icon/list";
+import { IconName } from "@/components/atoms/Icon/types";
 
 function Card({ icon, text, title }: Step) {
   return (
     <div className={styles.container}>
       <Icon
-        name={icon as keyof typeof iconList}
+        name={icon as IconName}
         width={icon === "party" ? 120 : 45}
         height={icon === "party" ? 120 : 45}
       />

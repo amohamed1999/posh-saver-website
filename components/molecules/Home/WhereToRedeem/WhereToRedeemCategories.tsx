@@ -3,7 +3,7 @@ import styles from "./styles.module.css";
 import Icon from "@/components/atoms/Icon";
 import { whereToRedeemData } from "@/constants/dummyData/homeData";
 import Text from "@/components/atoms/Text";
-import iconList from "@/components/atoms/Icon/list";
+import { IconName } from "@/components/atoms/Icon/types";
 
 export default function WhereToRedeemCategories() {
   return (
@@ -17,7 +17,7 @@ export default function WhereToRedeemCategories() {
           >
             <div className={styles.iconContainer}>
               <Icon
-                name={category.icon as keyof typeof iconList}
+                name={category.icon as IconName}
                 size={35}
                 color="goldRush2"
               />
@@ -41,7 +41,7 @@ export default function WhereToRedeemCategories() {
           >
             <div className={styles.mobileIconContainer}>
               <Icon
-                name={category.icon as keyof typeof iconList}
+                name={category.icon as IconName}
                 size={30}
                 color="goldRush2"
               />
