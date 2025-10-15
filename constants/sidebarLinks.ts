@@ -21,4 +21,9 @@ export const SIDEBAR_LINKS: SidebarLink[] = [
     title: "My Wallet",
     icon: "walletIcon",
   },
+  {
+    href: "/profile/chat",
+    title: "Chat",
+    icon: "chatIcon",
+  },
 ];
