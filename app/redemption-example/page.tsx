@@ -1,4 +1,4 @@
-import RedemptionExample from "@/components/molecules/RedemptionExample";
+import RedemptionExample from "@/components/organisms/RedemptionExample";
 function redemptionExample() {
   return (
     <main>

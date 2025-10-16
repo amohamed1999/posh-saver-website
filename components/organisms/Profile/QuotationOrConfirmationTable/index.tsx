@@ -2,7 +2,7 @@ import Link from "next/link";
 import styles from "./styles.module.css";
 import dayjs from "dayjs";
 import Text from "@/components/atoms/Text";
-import Pagination from "../../General/Pagination";
+import Pagination from "@/components/molecules/General/Pagination";
 import { GeneralQuotationGetReq } from "@/actions/Quotation/types";
 import { PaginatedResponse } from "@/actions/general";
 

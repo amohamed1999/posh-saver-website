@@ -1,4 +1,4 @@
-import Where_To_Redeem from "@/components/molecules/WhereToRedeem";
+import Where_To_Redeem from "@/components/organisms/WhereToRedeem";
 export default function WhereToRedeem() {
   return (
     <main>

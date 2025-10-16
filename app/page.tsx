@@ -1,12 +1,10 @@
-import {
-  MainBanner,
-  SavingsSpotlight,
-  BicesterCollection,
-  WhereToRedeem,
-} from "@/components/molecules";
-import EarnAndSave from "@/components/molecules/Home/EarnAndSave";
-import EarnCreditGlobally from "@/components/molecules/Home/EarnCreditGlobally";
-import HowItWork from "@/components/molecules/Home/HowItWork";
+import MainBanner from "@/components/organisms/Home/MainBanner";
+import SavingsSpotlight from "@/components/organisms/Home/SavingsSpotlight";
+import BicesterCollection from "@/components/organisms/Home/BicesterCollection";
+import WhereToRedeem from "@/components/organisms/Home/WhereToRedeem";
+import EarnAndSave from "@/components/organisms/Home/EarnAndSave";
+import EarnCreditGlobally from "@/components/organisms/Home/EarnCreditGlobally";
+import HowItWork from "@/components/organisms/Home/HowItWork";
 
 export default function Home() {
   return (

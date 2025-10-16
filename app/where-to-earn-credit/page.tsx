@@ -1,8 +1,8 @@
-import Video from "@/components/molecules/WhereToEarnCredit/VideoComponent";
+import Video from "@/components/organisms/WhereToEarnCredit/VideoComponent";
 import React from "react";
 import styles from "./styles.module.css";
-import Content from "@/components/molecules/WhereToEarnCredit/Content";
-import Brands from "@/components/molecules/WhereToEarnCredit/Brands";
+import Content from "@/components/organisms/WhereToEarnCredit/Content";
+import Brands from "@/components/organisms/WhereToEarnCredit/Brands";
 import { brands } from "@/constants/dummyData/WhereToEarnCredit";
 function Page() {
   return (

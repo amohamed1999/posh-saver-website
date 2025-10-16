@@ -1,9 +1,9 @@
 import Text from "@/components/atoms/Text";
 import React from "react";
 import styles from "./styles.module.css";
-import StepCards from "@/components/molecules/HowToEarnCredit/StepCards";
+import StepCards from "@/components/organisms/HowToEarnCredit/StepCards";
 import { Notes, steps } from "@/constants/dummyData/HowToEarnCredit";
-import NoteCard from "@/components/molecules/HowToEarnCredit/NoteCard";
+import NoteCard from "@/components/organisms/HowToEarnCredit/NoteCard";
 
 function Page() {
   return (

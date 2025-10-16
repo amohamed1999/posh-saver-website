@@ -1,10 +1,7 @@
-import MembershipComparison from "../../components/molecules/MembershipComparison";
-function membershipComparison() {
-  return (
-    <main>
-      <MembershipComparison />
-    </main>
-  );
+import MembershipComparisonOrganism from "@/components/organisms/MembershipComparison";
+
+function MembershipComparison() {
+  return <MembershipComparisonOrganism />;
 }
 
-export default membershipComparison;
+export default MembershipComparison;

@@ -1,7 +1,7 @@
 import React from "react";
 import styles from "./styles.module.css";
 import Text from "@/components/atoms/Text";
-import Card from "@/components/molecules/WhenToReceiveCredit/Card";
+import Card from "@/components/organisms/WhenToReceiveCredit/Card";
 import { dataReceive } from "@/constants/dummyData/WhenToReceiveCredit";
 
 function page() {

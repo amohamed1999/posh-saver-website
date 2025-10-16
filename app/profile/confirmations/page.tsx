@@ -1,6 +1,6 @@
 import { getCustomers } from "@/actions/Customers";
 import { getGeneralQuotations } from "@/actions/Quotation";
-import QuotationOrConfirmationTable from "@/components/molecules/Profile/QuotationOrConfirmationTable";
+import QuotationOrConfirmationTable from "@/components/organisms/Profile/QuotationOrConfirmationTable";
 
 export default async function Page({
   searchParams,

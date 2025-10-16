@@ -1,4 +1,4 @@
-import { SidebarLink } from "@/components/molecules/Profile/ProfileSidebar/types";
+import { SidebarLink } from "@/components/organisms/Profile/ProfileSidebar/types";
 
 export const SIDEBAR_LINKS: SidebarLink[] = [
   {

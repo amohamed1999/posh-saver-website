@@ -1,6 +1,6 @@
 import styles from "./styles.module.css";
 import Title from "../Title";
-import WhereToRedeemCategories from "../../Home/WhereToRedeem/WhereToRedeemCategories";
+import WhereToRedeemCategories from "../../../organisms/Home/WhereToRedeem/WhereToRedeemCategories";
 
 export default function WhereToRedeem() {
   return (

@@ -1,10 +1,6 @@
-import HowToRenew from "../../components/molecules/HowToRenew";
+import HowToRenew from "@/components/organisms/HowToRenew";
 function howWhenToRenewYourMembership() {
-  return (
-    <main>
-      <HowToRenew />
-    </main>
-  );
+  return <HowToRenew />;
 }
 
 export default howWhenToRenewYourMembership;

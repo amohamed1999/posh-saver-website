@@ -1,4 +1,5 @@
-import WhenToRenew from "../../components/molecules/WhenToRenewCom";
+import WhenToRenew from "@/components/organisms/WhenToRenewCom";
+
 function whenToRenew() {
   return (
     <main>

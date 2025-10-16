@@ -1,4 +1,5 @@
-import AboutTheBicesterCollectin from "@/components/molecules/AboutTheBicesterCollection";
+import AboutTheBicesterCollectin from "@/components/organisms/AboutTheBicesterCollection";
+
 function AboutTheBicesterCollection() {
   return <AboutTheBicesterCollectin />;
 }

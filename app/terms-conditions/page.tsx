@@ -1,4 +1,4 @@
-import TermsConditions from "@/components/molecules/TermsConditions";
+import TermsConditions from "@/components/organisms/TermsConditions";
 export default function termsConditions() {
   return (
     <main>

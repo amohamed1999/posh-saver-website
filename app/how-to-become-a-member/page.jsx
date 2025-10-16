@@ -1,10 +1,6 @@
-import HowToJoin from "../../components/molecules/HowToJoin";
+import HowToJoin from "@/components/organisms/HowToJoin";
 function howToBecomeAmember() {
-  return (
-    <main>
-      <HowToJoin />
-    </main>
-  );
+  return <HowToJoin />;
 }
 
 export default howToBecomeAmember;

@@ -1,10 +1,6 @@
-import EarningExample from "@/components/molecules/EarningExample";
+import EarningExample from "@/components/organisms/EarningExample";
 function Example() {
-  return (
-    <main>
-      <EarningExample />
-    </main>
-  );
+  return <EarningExample />;
 }
 
 export default Example;

@@ -1,11 +1,11 @@
-import EdusavingHeader from "@/components/molecules/Edusaving/EdusavingHeader";
-import HowItWorks from "@/components/molecules/Edusaving/HowItWorks";
+import EdusavingHeader from "@/components/organisms/Edusaving/EdusavingHeader";
+import HowItWorks from "@/components/organisms/Edusaving/HowItWorks";
 import Image from "next/image";
 import styles from "./styles.module.css";
-import RedeemGlobally from "@/components/molecules/Edusaving/RedeemGlobally";
-import WhereToRedeem from "@/components/molecules/Edusaving/WhereToRedeem";
-import ChooseMembership from "@/components/molecules/Edusaving/ChooseMembership";
-import EducationCategoryCoversEverything from "@/components/molecules/Edusaving/EducationCategoryCoversEverything";
+import RedeemGlobally from "@/components/organisms/Edusaving/RedeemGlobally";
+import WhereToRedeem from "@/components/organisms/Edusaving/WhereToRedeem";
+import ChooseMembership from "@/components/organisms/Edusaving/ChooseMembership";
+import EducationCategoryCoversEverything from "@/components/organisms/Edusaving/EducationCategoryCoversEverything";
 
 export default function Edusaving() {
   return (

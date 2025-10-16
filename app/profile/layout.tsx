@@ -1,5 +1,5 @@
 import { protectedRoute } from "@/actions/utils";
-import ProfileSidebar from "@/components/molecules/Profile/ProfileSidebar";
+import ProfileSidebar from "@/components/organisms/Profile/ProfileSidebar";
 
 export default async function Layout({
   children,

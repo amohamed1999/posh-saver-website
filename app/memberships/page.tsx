@@ -1,4 +1,4 @@
-import { MembershipCard } from "@/components/molecules";
+import MembershipCard from "@/components/organisms/MembershipCard";
 import Text from "@/components/atoms/Text";
 import styles from "./styles.module.css";
 import { getMembershipTypes } from "@/actions/Memberships";

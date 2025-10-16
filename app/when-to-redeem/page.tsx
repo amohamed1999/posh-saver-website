@@ -1,4 +1,4 @@
-import WhenToRedeem from "@/components/molecules/WhenToRedeem";
+import WhenToRedeem from "@/components/organisms/WhenToRedeem";
 function whenToRedeem() {
   return (
     <main>

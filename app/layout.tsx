@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import localFont from "next/font/local";
-import { Header, Footer } from "../components/molecules";
 import ToastProvider from "@/components/molecules/General/ToastProvider";
 import { getCustomers } from "@/actions/Customers";
 import { cookies } from "next/headers";
 import { Customer } from "@/actions/Customers/types";
+import Header from "@/components/molecules/Header";
+import Footer from "@/components/molecules/Footer";
 
 const OpenSans = localFont({
   src: "../public/fonts/Open_Sans/OpenSans-VariableFont_wdth,wght.ttf",

@@ -1,4 +1,4 @@
-import ReceiptsNotAccepted from "@/components/molecules/ReceiptsNotAccepted";
+import ReceiptsNotAccepted from "@/components/organisms/ReceiptsNotAccepted";
 
 function UnacceptedReceipts() {
   return (

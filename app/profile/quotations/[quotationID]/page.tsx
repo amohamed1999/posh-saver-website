@@ -1,7 +1,7 @@
 import { getCompany } from "@/actions/Companies";
 import { Company } from "@/actions/Companies/types";
 import { getGeneralQuotation } from "@/actions/Quotation";
-import QuotationOrConfirmationDetails from "@/components/molecules/Profile/QuotationOrConfirmationDetails";
+import QuotationOrConfirmationDetails from "@/components/organisms/Profile/QuotationOrConfirmationDetails";
 
 export default async function Page({
   params,

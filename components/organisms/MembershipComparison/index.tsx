@@ -1,7 +1,8 @@
 import Text from "@/components/atoms/Text";
 import Image from "next/image";
 import style from "./style.module.css";
-function MembershipComparison() {
+
+function MembershipComparisonOrganism() {
   return (
     <div className={style.container}>
       <div className={style.text}>
@@ -21,4 +22,4 @@ function MembershipComparison() {
   );
 }
 
-export default MembershipComparison;
+export default MembershipComparisonOrganism;
