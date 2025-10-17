@@ -1,7 +1,7 @@
 import { cookies, headers } from "next/headers";
 import * as jose from "jose";
 import { cache } from "react";
-import { redirect } from "next/navigation";
+import { redirect, RedirectType } from "next/navigation";
 
 // JWT types
 interface JWTPayload {
@@ -78,7 +78,7 @@ export const getAccessToken = cache(async () => {
   }
 });
 
-export const isLoggedIn = cache(async () => {
+export const isLoggedIn = async () => {
   try {
     const cookieStore = await cookies();
     const accessToken = cookieStore.get("access_token")?.value;
@@ -98,12 +98,12 @@ export const isLoggedIn = cache(async () => {
     console.error("Error getting session:", error);
     return false;
   }
-});
+};
 
-export const protectedRoute = cache(async () => {
+export const protectedRoute = async () => {
   const isAuthenticated = await isLoggedIn();
-  if (!isAuthenticated) return redirect("/login");
-});
+  if (!isAuthenticated) return redirect("/", RedirectType.replace);
+};
 
 export function mockDelay(ms: number = 3000) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -169,15 +169,13 @@ export const serverFetch = async (
 
   // If the caller provided a FormData body, avoid forcing a Content-Type so
   // the browser/node runtime can set the multipart boundary automatically.
-  // ...(options.body instanceof FormData
-  //   ? {}
-  //   : { "Content-Type": "application/json" }),
+  const isFormData = options.body instanceof FormData;
 
   // Default configurations optimized for Next.js server-side usage
   const defaultOptions: RequestInit = {
     // Set default headers for better compatibility
     headers: {
-      "Content-Type": "application/json",
+      ...(isFormData ? {} : { "Content-Type": "application/json" }),
       ...customHeaders,
       Authorization: token ? `Token ${token}` : "",
     },

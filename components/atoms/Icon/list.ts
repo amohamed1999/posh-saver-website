@@ -8,6 +8,7 @@ import confirmation from "@/public/assets/icons/confirmation.svg";
 import country_icon from "@/public/assets/icons/country-icon.svg";
 import cruise from "@/public/assets/icons/cruise.svg";
 import danger from "@/public/assets/icons/danger.svg";
+import download from "@/public/assets/icons/download.svg";
 import editIcon from "@/public/assets/icons/editIcon.svg";
 import email_icon from "@/public/assets/icons/email-icon.svg";
 import entertainment from "@/public/assets/icons/entertainment.svg";
@@ -26,6 +27,7 @@ import how_to_earn_credit_arrow from "@/public/assets/icons/how-to-earn-credit-a
 import howToRedeem1 from "@/public/assets/icons/howToRedeem1.svg";
 import howToRedeem4 from "@/public/assets/icons/howToRedeem4.svg";
 import info from "@/public/assets/icons/info.svg";
+import invoice from "@/public/assets/icons/invoice.svg";
 import join_now_gold from "@/public/assets/icons/join-now-gold.svg";
 import join_now_icon from "@/public/assets/icons/join-now-icon.svg";
 import loader from "@/public/assets/icons/loader.svg";
@@ -59,6 +61,7 @@ import whenToReceiveCredit2 from "@/public/assets/icons/whenToReceiveCredit2.svg
 import whenToReceiveCredit3 from "@/public/assets/icons/whenToReceiveCredit3.svg";
 import whenToReceiveCredit4 from "@/public/assets/icons/whenToReceiveCredit4.svg";
 import window from "@/public/assets/icons/window.svg";
+import zoom from "@/public/assets/icons/zoom.svg";
 
 const iconList = {
   about: about,
@@ -71,6 +74,7 @@ const iconList = {
   countryIcon: country_icon,
   cruise: cruise,
   danger: danger,
+  download: download,
   editIcon: editIcon,
   emailIcon: email_icon,
   entertainment: entertainment,
@@ -89,6 +93,7 @@ const iconList = {
   howToRedeem1: howToRedeem1,
   howToRedeem4: howToRedeem4,
   info: info,
+  invoice: invoice,
   joinNowGold: join_now_gold,
   joinNowIcon: join_now_icon,
   loader: loader,
@@ -122,6 +127,7 @@ const iconList = {
   whenToReceiveCredit3: whenToReceiveCredit3,
   whenToReceiveCredit4: whenToReceiveCredit4,
   window: window,
+  zoom: zoom,
 };
 
 export default iconList;

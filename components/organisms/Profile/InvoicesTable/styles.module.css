@@ -1,0 +1,102 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+
+  width: 100%;
+  max-width: 946px;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.uploadBtn {
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+
+  background-color: var(--color-gold-rush-2);
+
+  transition: all 0.3s ease;
+}
+
+.uploadBtn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+  box-shadow: 0 4px 8px rgba(192, 173, 115, 0.3);
+}
+
+@media screen and (max-width: 1280px) {
+  .main {
+    gap: unset;
+    width: unset;
+  }
+}
+
+.tableContainer {
+  border-radius: 10px;
+  background: var(--color-black-pearl-6);
+  box-shadow: 0 0 6px 2px var(--color-gold-rush-2);
+}
+
+@media screen and (max-width: 830px) {
+  .tableContainer {
+    overflow-x: scroll;
+  }
+}
+
+.tableContainer table {
+  border-collapse: collapse;
+
+  width: 100%;
+  border-style: hidden;
+  border-radius: 10px;
+
+  color: var(--color-black);
+}
+
+.tableContainer table thead tr th {
+  padding: 20px;
+  border: 1px solid var(--color-medium-gray);
+
+  font-weight: 600;
+  color: var(--color-white);
+  text-align: left;
+}
+
+.tableContainer table tbody tr td {
+  padding: 20px;
+  border: 1px solid var(--color-medium-gray);
+  color: var(--color-white);
+}
+
+.tableContainer table tbody tr td:first-child a {
+  font-weight: 500;
+  color: var(--color-gold-rush-2);
+  text-decoration: none;
+}
+
+.tableContainer table tbody tr td:first-child a:hover {
+  text-decoration: underline;
+}
+
+.statusBadge {
+  display: inline-block;
+
+  padding: 4px 8px;
+  border-radius: 4px;
+
+  font-weight: 600;
+  text-transform: capitalize;
+}

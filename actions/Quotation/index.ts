@@ -1,6 +1,6 @@
 "use server";
 
-import { serverFetch } from "../utils";
+import { serverFetch, buildQueryObj } from "../utils";
 import { PaginatedResponse } from "../general";
 import {
   GeneralQuotation,
@@ -13,13 +13,7 @@ import { FlightQuotation } from "../FlightQuotation/types";
 export async function getGeneralQuotations(
   params: GetGeneralQuotationParams
 ): Promise<PaginatedResponse<GeneralQuotationGetReq>> {
-  const queryObj: Record<string, string> = { ordering: "-id" };
-  Object.entries(params).forEach(([key, value]) => {
-    if (value !== undefined && value !== null) {
-      queryObj[key] = String(value);
-    }
-  });
-
+  const queryObj = buildQueryObj({ ordering: "-id" }, params);
   const query = new URLSearchParams(queryObj).toString();
   const url = `/general-quotations/?${query}`;
 

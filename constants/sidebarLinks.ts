@@ -2,6 +2,11 @@ import { SidebarLink } from "@/components/organisms/Profile/ProfileSidebar/types
 
 export const SIDEBAR_LINKS: SidebarLink[] = [
   {
+    href: "/profile/invoices",
+    title: "Invoices",
+    icon: "invoice",
+  },
+  {
     href: "/profile",
     title: "Profile",
     icon: "profileIcon",

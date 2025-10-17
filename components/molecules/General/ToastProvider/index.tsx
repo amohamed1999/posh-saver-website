@@ -15,13 +15,8 @@ export default function ToastProvider({ children }: ToastProviderProps) {
         position="top-center"
         autoClose={3000}
         hideProgressBar
-        newestOnTop={false}
         closeOnClick
-        rtl={false}
-        pauseOnFocusLoss
         draggable
-        pauseOnHover
-        theme="light"
       />
     </>
   );

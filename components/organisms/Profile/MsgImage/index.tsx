@@ -21,7 +21,7 @@ export default function MsgImage({
         }}
       >
         <div className={styles.messageImageOverlay}>
-          <Icon size={48} name="angleDownGold" />
+          <Icon size={48} name="zoom" />
         </div>
         <img src={messageImage} className={styles.messageImage} />
       </button>
@@ -30,7 +30,7 @@ export default function MsgImage({
           onClick={() => handleSaveFile(messageImage)}
           className={styles.downloadButton}
         >
-          <Icon name="file" size={24} />
+          <Icon name="download" size={24} />
         </button>
       </div>
     </div>

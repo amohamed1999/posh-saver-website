@@ -6,13 +6,13 @@ import LoginModal from "@/components/molecules/Header/LoginModal";
 import Link from "next/link";
 import { Customer } from "@/actions/Customers/types";
 import { logout } from "@/actions/Auth";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { useEffect } from "react";
 import showToast from "@/utils/showToast";
 import { TopbarLinks } from "./types";
 
 export default function Topbar({ userData }: { userData?: Customer | null }) {
-  const router = useRouter();
+  // const router = useRouter();
 
   const searchParams = useSearchParams();
 
@@ -84,7 +84,7 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
       alt: "logoutIcon",
       width: 16.52,
       height: 16.52,
-      href: "/logout",
+      href: "logout",
       onclick: logout,
     },
   ];
@@ -120,15 +120,19 @@ export default function Topbar({ userData }: { userData?: Customer | null }) {
           </Link>
           {LOGGEDIN_TOPBAR_LINKS.map((ele, index) => (
             <Link
-              href={ele.href || ""}
+              href={(ele.href !== "logout" ? ele.href : "") ?? ""}
               key={index}
               className={styles.row}
-              onClick={async (e) => {
-                e.preventDefault();
-                await ele.onclick?.();
-                router.push("/");
-                router.refresh();
-              }}
+              onClick={
+                ele.href === "logout"
+                  ? async (e) => {
+                      e.preventDefault();
+                      await ele.onclick?.();
+                      // router.push("/");
+                      // router.refresh();
+                    }
+                  : undefined
+              }
             >
               <Icon
                 name={ele.iconName}

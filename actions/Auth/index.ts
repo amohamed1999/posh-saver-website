@@ -1,8 +1,8 @@
 "use server";
 
 import { cookies } from "next/headers";
-import { mockDelay, serverFetch, storeSecureSession } from "../utils";
-import { redirect } from "next/navigation";
+import { serverFetch, storeSecureSession } from "../utils";
+import { redirect, RedirectType } from "next/navigation";
 
 export async function sendOtpToCustomer(email: string) {
   const response = await serverFetch("/users/customer_otp/", {
@@ -58,11 +58,10 @@ export async function customerLogin(phone_or_email: string, otp: string) {
 }
 
 export async function logout() {
-  await mockDelay();
   const cookieStore = await cookies();
 
   cookieStore.delete("access_token");
   cookieStore.delete("refresh_token");
 
-  return redirect("/");
+  return redirect("/", RedirectType.replace);
 }
