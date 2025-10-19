@@ -26,7 +26,7 @@ interface RegisterFormValues {
   mobile_code_char: string;
   country: number;
   residence: number;
-  voucher_code?: string;
+  registration_invitation_code?: string;
 }
 
 const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
@@ -62,7 +62,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
         residential_country: data.residence,
         currency: "GBP",
         membership_id: String(membershipId),
-        voucher_code: data?.voucher_code,
+        registration_invitation_code: data.registration_invitation_code!,
         user_type: "poshsaver",
       });
 
@@ -321,14 +321,20 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
         <div className={styles.inputs}>
           <Controller
             control={control}
-            name="voucher_code"
+            name="registration_invitation_code"
             render={({ field }) => (
               <TextInputAtom
                 placeholder="Voucher"
                 onChange={field.onChange}
                 value={field.value}
-                status={errors?.voucher_code?.message ? "error" : "default"}
-                errorMsg={errors?.voucher_code?.message as string}
+                status={
+                  errors?.registration_invitation_code?.message
+                    ? "error"
+                    : "default"
+                }
+                errorMsg={
+                  errors?.registration_invitation_code?.message as string
+                }
               />
             )}
           />
