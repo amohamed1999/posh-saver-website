@@ -1,0 +1,22 @@
+
+.container{
+    background-color: var(--color-foggy-day);
+    height: 100%;
+    padding: 10px 0;
+}
+
+.parentContent{
+    max-width: 1140px;
+    margin-inline: auto;
+}
+
+.head{
+    margin-bottom:5px;
+}
+
+
+.pdf{
+    width: 100%;
+    height: 100vh; 
+    border: 1px solid #ccc;
+}
