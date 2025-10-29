@@ -10,6 +10,7 @@ import {
   GetCustomersParams,
 } from "./types";
 import { PaginatedResponse } from "../general";
+import { ServerFetchResponse } from "../utils/types";
 
 export async function getCustomers(
   params: GetCustomersParams
@@ -51,14 +52,21 @@ export async function addCustomer(
 
 export async function customerRegister(
   body: CustomerRegisterPostRerquest
-): Promise<Customer> {
+): Promise<Customer | ServerFetchResponse> {
   const response = await serverFetch("/customers/customer_register/", {
     method: "POST",
     body: JSON.stringify(body),
   });
+
+  console.error(await response.json());
   if (!response.ok) {
-    throw new Error("Failed to register customer");
+    return {
+      success: false,
+      message: "Failed to register customer",
+      error: await response.json(),
+    };
   }
+
   return response.json();
 }
 

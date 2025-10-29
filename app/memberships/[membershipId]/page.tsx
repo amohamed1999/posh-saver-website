@@ -7,15 +7,15 @@ import { getMembership } from "@/actions/Memberships";
 import { getAllCountries } from "@/actions/Countries";
 
 interface MembershipDetailPageProps {
-  params: {
+  params: Promise<{
     membershipId: string;
-  };
+  }>;
 }
 
 export default async function MembershipDetailPage({
   params,
 }: MembershipDetailPageProps) {
-  const { membershipId } = params;
+  const { membershipId } = await params;
   const countries = await getAllCountries();
   const membershipTier = await getMembership(membershipId);
 

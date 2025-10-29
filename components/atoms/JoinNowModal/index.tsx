@@ -13,8 +13,9 @@ import {
 } from "react-phone-number-input";
 import { AllCountriesItem } from "@/actions/Countries/types";
 import { customerRegister } from "@/actions/Customers";
-import { useParams } from "next/navigation";
+import { useParams, useRouter } from "next/navigation";
 import showToast from "@/utils/showToast";
+import { Customer } from "@/actions/Customers/types";
 
 interface RegisterFormValues {
   title: string;
@@ -30,6 +31,7 @@ interface RegisterFormValues {
 }
 
 const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
+  const router = useRouter();
   const { membershipId } = useParams<{ membershipId: string }>();
   const {
     control,
@@ -66,7 +68,9 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
         user_type: "poshsaver",
       });
 
-      if (user?.payment_link) window.location.href = user?.payment_link;
+      if ((user as Customer)?.payment_link && window?.location?.href)
+        router.replace((user as Customer)?.payment_link as string);
+
       showToast({
         toastType: "success",
         title: "You have successfully registered, Please Login!",
