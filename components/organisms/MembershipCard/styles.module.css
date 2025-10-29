@@ -98,8 +98,16 @@
 }
 
 .description {
-  line-height: 1.8em;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 15;
+  line-clamp: 15;
+
+  font-size: clamp(12px, 0.729vw, 14px);
+  line-height: clamp(12px, 0.729vw, 14px);
   text-align: left;
+  text-overflow: ellipsis;
 }
 
 .readMoreButton {
@@ -143,6 +151,13 @@
 
 .price {
   font-weight: 600 !important;
+}
+
+@media (max-width: 1200px) {
+  .description {
+    -webkit-line-clamp: 10;
+    line-clamp: 10;
+  }
 }
 
 /* Responsive Design */
