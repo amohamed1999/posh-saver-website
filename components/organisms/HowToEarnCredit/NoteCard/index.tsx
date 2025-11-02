@@ -44,7 +44,7 @@ function NoteCard({ title, list, AlphaList, heading }: NotesProps) {
           {heading}
         </Text>
         <div className={styles.btnContrainer}>
-          <Link href="/" className={styles.btn}>
+          <Link href="/unaccepted-receipts" className={styles.btn}>
             Unaccepted Receipts
           </Link>
         </div>
