@@ -7,6 +7,7 @@ import MobileNav from "./MobileNav";
 import DesktopNav from "./DesktopNav";
 import Topbar from "./Topbar";
 import { Customer } from "@/actions/Customers/types";
+import NavLink from "@/components/atoms/NavLink";
 
 export const defaultNavigationItems: NavigationItem[] = [
   { id: "about", label: "About", href: "/about" },
@@ -18,24 +19,67 @@ export const defaultNavigationItems: NavigationItem[] = [
     items: [
       {
         key: "MembershipTiers",
-        label: <Link href="/memberships">Membership Tiers</Link>,
+        label: (
+          <NavLink
+            href="/memberships"
+            label="Membership Tiers"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "MembershipComparison",
-        label: <Link href="/membership-comparison">Membership Comparison</Link>,
+        label: (
+          <NavLink
+            href="/membership-comparison"
+            label="Membership Comparison"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "HowToJoin",
-        label: <Link href="/how-to-become-a-member">How to Join?</Link>,
+        label: (
+          <NavLink
+            href="/how-to-become-a-member"
+            label="How to Join?"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "WhentoRenew?",
-        label: <Link href="/when-to-renew">When to Renew?</Link>,
+        label: (
+          <NavLink
+            href="/when-to-renew"
+            label="When to Renew?"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "HowWhenToRenewYourMembership",
         label: (
-          <Link href="/how-when-to-renew-your-membership">How to Renew?</Link>
+          <NavLink
+            href="/how-when-to-renew-your-membership"
+            label="How to Renew?"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
         ),
       },
     ],
@@ -47,23 +91,68 @@ export const defaultNavigationItems: NavigationItem[] = [
     items: [
       {
         key: "HowToEarnCredit",
-        label: <Link href="/how-to-earn-credit">How to Earn Credit?</Link>,
+        label: (
+          <NavLink
+            href="/how-to-earn-credit"
+            label="How to Earn Credit?"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "WhereToEarnCredit",
-        label: <Link href="/where-to-earn-credit">Where To Earn Credit?</Link>,
+        label: (
+          <NavLink
+            href="/where-to-earn-credit"
+            label="Where To Earn Credit?"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "WhenToEarnCredit",
-        label: <Link href="/when-to-receive-credit">When To Earn Credit?</Link>,
+        label: (
+          <NavLink
+            href="/when-to-receive-credit"
+            label="When To Earn Credit?"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "UnacceptedReceipts",
-        label: <Link href="/unaccepted-receipts">Unaccepted Receipts</Link>,
+        label: (
+          <NavLink
+            href="/unaccepted-receipts"
+            label="Unaccepted Receipts"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "EarningCreditExample",
-        label: <Link href="/example">Earning Credit Example</Link>,
+        label: (
+          <NavLink
+            href="/example"
+            label="Earning Credit Example"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
     ],
   },
@@ -74,19 +163,55 @@ export const defaultNavigationItems: NavigationItem[] = [
     items: [
       {
         key: "HowToRedeem",
-        label: <Link href="/how-to-redeem">How to Redeem?</Link>,
+        label: (
+          <NavLink
+            href="/how-to-redeem"
+            label="How to Redeem?"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "WhereToRedeem",
-        label: <Link href="/where-you-can-redeem">Where To Redeem?</Link>,
+        label: (
+          <NavLink
+            href="/where-you-can-redeem"
+            label="Where To Redeem?"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "WhenToRedeem",
-        label: <Link href="/when-to-redeem">When to Redeem?</Link>,
+        label: (
+          <NavLink
+            href="/when-to-redeem"
+            label="When to Redeem?"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
       {
         key: "RedemptionExample",
-        label: <Link href="/redemption-example">Redemption Example</Link>,
+        label: (
+          <NavLink
+            href="/redemption-example"
+            label="Redemption Example"
+            className={styles.subNavLink}
+            textClassName={styles.subNavLinkText}
+            popoverTarget="mobileMenu"
+            popoverTargetAction="hide"
+          />
+        ),
       },
     ],
   },

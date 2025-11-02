@@ -4,4 +4,6 @@ export interface NavLinkProps {
   isMenuLabel?: boolean;
   className?: string;
   textClassName?: string;
+  popoverTarget?: string;
+  popoverTargetAction?: "show" | "hide";
 }

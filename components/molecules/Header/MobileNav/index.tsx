@@ -48,10 +48,12 @@ export default function MobileNav() {
                 />
               ) : (
                 <NavLink
-                  href={navItem.href || "#"}
+                  href={navItem.href}
                   label={navItem.label}
                   className={styles.navLink}
                   textClassName={styles.navLinkText}
+                  popoverTarget={"mobileMenu"}
+                  popoverTargetAction="hide"
                 />
               )}
             </Fragment>

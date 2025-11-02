@@ -59,3 +59,33 @@
 
   background-color: var(--color-blackPearl6);
 }
+
+.subNavLink {
+  display: flex;
+  justify-content: center;
+  padding-block: 4px !important;
+  padding-inline: 0 !important;
+}
+
+.subNavLink:hover,
+.navLinksContainer :global(.ant-collapse-header):hover {
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+.subNavLinkText {
+  all: unset;
+  font: var(--font-opensans-12-regular) !important;
+  font-weight: 400 !important;
+  text-transform: unset !important;
+  &::after {
+    all: unset !important;
+  }
+}
+
+@media screen and (max-width: 1080px) {
+  .subNavLinkText {
+    color: var(--color-white) !important;
+  }
+}
