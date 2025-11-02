@@ -68,7 +68,7 @@
   justify-content: center;
 
   height: 100%;
-  padding: 35px;
+  padding: clamp(20px, 1.25vw, 35px);
 }
 
 .textContainer {
@@ -86,7 +86,8 @@
 }
 
 .title {
-  line-height: 1em;
+  font-size: clamp(14px, 1.042vw, 20px);
+  line-height: clamp(14px, 1.042vw, 20px);
   text-align: left;
 }
 
@@ -94,7 +95,6 @@
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  padding-bottom: 15.8px;
 }
 
 .description {
@@ -118,7 +118,7 @@
   align-self: flex-start;
   justify-content: center;
 
-  padding: 14px 26px;
+  padding: clamp(10px, 0.606vw, 12px) clamp(18px, 1.111vw, 20px);
   border: 2px solid var(--color-gold-rush-2);
   border-radius: 15px;
 
@@ -139,7 +139,8 @@
 }
 
 .readMoreText {
-  line-height: 1em;
+  font-size: clamp(10px, 0.606vw, 12px);
+  line-height: clamp(10px, 0.606vw, 12px);
   text-align: center;
 }
 
