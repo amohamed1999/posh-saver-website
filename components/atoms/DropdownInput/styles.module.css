@@ -88,6 +88,11 @@
   background: transparent !important;
 }
 
+.inputWithIconContainer :global(.ant-select-selector) {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
 .prefixIcon {
   position: absolute;
   z-index: 100;

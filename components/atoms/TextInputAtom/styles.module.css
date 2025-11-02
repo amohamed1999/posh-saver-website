@@ -70,7 +70,6 @@
 .inputContent textarea:focus,
 .inputContent textarea:focus-within,
 .inputContent textarea:focus-visible {
-  border: none !important;
   outline: none;
 }
 

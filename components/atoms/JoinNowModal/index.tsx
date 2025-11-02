@@ -27,7 +27,7 @@ interface RegisterFormValues {
   mobile_code_char: string;
   country: number;
   residence: number;
-  registration_invitation_code?: string;
+  registration_invitation_code: string;
 }
 
 const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
@@ -100,7 +100,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
             control={control}
             name="title"
             rules={{
-              required: "Title is required",
+              required: "Required",
             }}
             render={({ field }) => (
               <DropdownInput
@@ -127,7 +127,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
               control={control}
               name="firstName"
               rules={{
-                required: "First Name is required",
+                required: "Required",
               }}
               render={({ field }) => (
                 <TextInputAtom
@@ -147,7 +147,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
               control={control}
               name="lastName"
               rules={{
-                required: "Last Name is required",
+                required: "Required",
               }}
               render={({ field }) => (
                 <TextInputAtom
@@ -175,7 +175,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
                 )
                   ? true
                   : "Invalid Email",
-              required: "Email is required",
+              required: "Required",
             }}
             render={({ field }) => (
               <TextInputAtom
@@ -203,7 +203,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
                   ? "Invalid phone number"
                   : true;
               },
-              required: "Phone Number is required",
+              required: "Required",
             }}
             render={({ field }) => (
               <div className={styles.mobileCode}>
@@ -245,7 +245,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
                     onChange={(e) => {
                       field.onChange(e);
                     }}
-                    placeholder="Phone Number "
+                    placeholder="Phone Number"
                     status={errors?.phoneNumber?.message ? "error" : "default"}
                     errorMsg={errors?.phoneNumber?.message}
                   />
@@ -261,7 +261,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
               control={control}
               name="country"
               rules={{
-                required: "Country is required",
+                required: "Required",
               }}
               render={({ field }) => (
                 <DropdownInput
@@ -293,7 +293,7 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
               control={control}
               name="residence"
               rules={{
-                required: "Residence is required",
+                required: "Required",
               }}
               render={({ field }) => (
                 <DropdownInput
@@ -326,9 +326,12 @@ const StepTwo = ({ countries }: { countries: AllCountriesItem[] }) => {
           <Controller
             control={control}
             name="registration_invitation_code"
+            rules={{
+              required: "Required",
+            }}
             render={({ field }) => (
               <TextInputAtom
-                placeholder="Voucher"
+                placeholder="Invitation Code"
                 onChange={field.onChange}
                 value={field.value}
                 status={

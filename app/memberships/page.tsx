@@ -26,7 +26,9 @@ export default async function MembershipsPage() {
           {membershipTiers.results.map((tier) => (
             <div key={tier.id} className={styles.cardWrapper}>
               <MembershipCard
-                title={tier.name}
+                title={tier.name
+                  .replace("(POSH SAVER)", "")
+                  .replace("(POSH SAVER & EDUSAVING)", "")}
                 description={tier.notes}
                 backgroundImage={
                   tier.website_image || "/assets/images/black.png"
