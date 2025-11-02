@@ -21,7 +21,7 @@ const MainBanner = () => {
           {mainBannerData?.title}
         </Text>
 
-        <Link href={"#"} className={styles.linkBtn}>
+        <Link href={"/memberships"} className={styles.linkBtn}>
           <div className={styles.navigationText}>
             <Text
               variant="roboto20Semibold"
